@@ -11,9 +11,9 @@ class_name Level
 @export_file("*.tscn") var default_tower_holder: String
 
 @export_group("Music")
-## 准备阶段播放的音乐数据。
+## 准备阶段音乐。
 @export var preparation_music: AudioGroup
-## 战斗阶段播放的音乐数据。
+## 战斗阶段音乐。
 @export var battling_music: AudioGroup
 
 

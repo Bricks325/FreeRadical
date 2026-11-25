@@ -11,7 +11,7 @@ class_name WaveSpawnerComponentNodeConfig
 	set(v):
 		wave_group = v
 		emit_changed()
-## 波次间隔开始音效。
-@export var wave_timer_start_sfx: AudioGroup = null
-## 波次间隔结束音效。
-@export var wave_timer_finish_sfx: AudioGroup = null
+## 波次间隔开始时播放的音频。
+@export var wave_timer_start_audio: AudioGroup = null
+## 波次间隔结束时播放的音频。
+@export var wave_timer_finish_audio: AudioGroup = null

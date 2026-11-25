@@ -69,10 +69,10 @@ func _get_configuration_warnings() -> PackedStringArray:
 ## 设置所有士兵的集结点全局位置。
 func set_all_rally_center_global_position(
 		center_global_position: Vector2, 
-		play_sound: bool = true
+		play_audio: bool = true
 	) -> void:
-	if play_sound:
-		AudioManager.play_audio(config.rally_sfx)
+	if play_audio:
+		AudioManager.play_audio(config.rally_audio)
 		
 	var barrack_record: BarrackRecord = parent.get_node_or_null(StringConstants.BARRACK_RECORD_NODE_PATH)
 	barrack_record.rally_center_global_position = center_global_position

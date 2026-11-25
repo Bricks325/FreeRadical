@@ -101,8 +101,8 @@ func _death(damage: Damage, target: Entity, health_c: HealthComponent, _source: 
 	await get_tree().physics_frame
 
 	target.state &= ~Entity.State.INTERRUPT_WAIT
-	if health_c_config.death_sfx:
-		AudioManager.play_audio(health_c_config.death_sfx)
+	if health_c_config.death_audio:
+		AudioManager.play_audio(health_c_config.death_audio)
 	var death_animation: FacingAnimationSet = health_c_config.death_animation
 	if death_animation:
 		var animated_sprite_c: AnimatedSpriteComponent = target.get_node_or_null(StringConstants.ANIMATED_SPRITE_COMPONENT_NODE_PATH)

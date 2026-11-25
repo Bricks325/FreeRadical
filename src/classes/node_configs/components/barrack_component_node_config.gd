@@ -27,8 +27,8 @@ class_name BarrackComponentNodeConfig
 	set(v):
 		formation_radius = v
 		emit_changed()
-## 集结音效组。
-@export var rally_sfx: AudioGroup = null
+## 集结时播放的音频。
+@export var rally_audio: AudioGroup = null
 
 @export_group("Spawn")
 ## 士兵场景路径。

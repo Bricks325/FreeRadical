@@ -7,7 +7,7 @@ class_name TowerComponentNodeConfig
 
 
 ## 防御塔类型。
-@export var tower_type: TowerComponent.TowerType = TowerComponent.TowerType.NONE
+@export var tower_type: TowerComponent.Type = TowerComponent.Type.NONE
 
 @export_group("Shooter Alternation")
 ## 是否启用射手轮换释放技能。

@@ -10,7 +10,7 @@ class_name RallyComponentNodeConfig
 @export_custom(PROPERTY_HINT_NONE, "suffix: px/s") var speed: float = 100.0
 ## 是否可点击集结。
 @export var can_select_rally: bool = true
-## 移动动画组。
+## 移动时播放的动画。
 @export var motion_animation: FacingAnimationSet = null
-## 移动音效组。
-@export var motion_sfx: AudioGroup = null
+## 移动时播放的音频。
+@export var motion_audio: AudioGroup = null

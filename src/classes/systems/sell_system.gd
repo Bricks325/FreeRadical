@@ -15,8 +15,8 @@ func _on_update(_delta: float) -> void:
 		if sell_c_config.disabled:
 			continue
 		
-		if sell_c_config.sell_sfx:
-			AudioManager.play_audio(sell_c_config.sell_sfx)
+		if sell_c_config.sell_audio:
+			AudioManager.play_audio(sell_c_config.sell_audio)
 		
 		var new_entity: Entity = null
 		match sell_c_config.created_entity_type:

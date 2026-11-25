@@ -8,7 +8,7 @@ class_name BulletComponentNodeConfig
 
 ## 飞行轨迹资源。
 @export var trajectory: BulletTrajectory = null
-## 飞行动画组。
+## 飞行时播放的动画。
 @export var flight_animation: FacingAnimationSet = null
 ## 影响资源。
 @export var influence: Influence = null:

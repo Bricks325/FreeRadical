@@ -10,7 +10,7 @@ class_name MeleeComponentNodeConfig
 @export var passive_enabled: bool = false
 ## 移动速度。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px/s") var speed: float = 100.0
-## 移动动画组。
+## 移动时播放的动画。
 @export var motion_animation: FacingAnimationSet = null
 ## 近战位置偏移组。
 @export var block_position_offsets: FacingOffsetSet = null:

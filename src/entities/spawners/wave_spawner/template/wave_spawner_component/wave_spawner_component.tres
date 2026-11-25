@@ -16,5 +16,5 @@ metadata/_custom_type_script = "uid://b2b214g352w4u"
 [resource]
 resource_local_to_scene = true
 script = ExtResource("1_ac3qy")
-wave_timer_start_sfx = SubResource("Resource_ievru")
-wave_timer_finish_sfx = SubResource("Resource_frbui")
+wave_timer_start_audio = SubResource("Resource_ievru")
+wave_timer_finish_audio = SubResource("Resource_frbui")

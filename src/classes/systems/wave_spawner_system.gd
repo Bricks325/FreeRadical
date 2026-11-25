@@ -40,8 +40,8 @@ func _on_update(_delta: float) -> void:
 			wave.is_first_getted = false
 			Log.debug("开始波次计时: index=%d, duration=%.2f" % [wave_index, wave.interval])
 			
-			if wave_spawner_c_config.wave_timer_start_sfx:
-				AudioManager.play_audio(wave_spawner_c_config.wave_timer_start_sfx)
+			if wave_spawner_c_config.wave_timer_start_audio:
+				AudioManager.play_audio(wave_spawner_c_config.wave_timer_start_audio)
 
 			var wave_list: Array[Wave] = wave_spawner_c_config.wave_group.wave_list
 			for sub_wave: SubWave in wave_list[wave_index].sub_wave_list:
@@ -79,8 +79,8 @@ func _on_update(_delta: float) -> void:
 				wave.is_first_elapsed_time = false
 				Log.debug("发送波次: index=%d" % wave_index)
 				
-				if wave_spawner_c_config.wave_timer_finish_sfx:
-					AudioManager.play_audio(wave_spawner_c_config.wave_timer_finish_sfx)
+				if wave_spawner_c_config.wave_timer_finish_audio:
+					AudioManager.play_audio(wave_spawner_c_config.wave_timer_finish_audio)
 				WaveManager.wave_sended.emit(wave_index)
 
 			_process_sub_wave(wave)

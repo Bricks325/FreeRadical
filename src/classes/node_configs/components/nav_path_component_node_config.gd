@@ -10,7 +10,7 @@ class_name NavPathComponentNodeConfig
 @export var reversed_enabled: bool = false
 ## 移动速度。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px/s") var speed: float = 133.0
-## 移动动画组。
+## 移动时播放的动画。
 @export var motion_animation: FacingAnimationSet = null
 ## 是否强制与来源实体所在路径同步。
 @export var sync_source_path: bool = true

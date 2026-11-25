@@ -44,10 +44,10 @@ class_name HealthComponentNodeConfig
 @export_group("Death")
 ## 死亡给予玩家的赏金。
 @export var death_gold: float = 0.0
-## 死亡动画组。
+## 死亡时播放的动画。
 @export var death_animation: FacingAnimationSet = null
-## 死亡音效组。
-@export var death_sfx: AudioGroup = null
+## 死亡时播放的音频。
+@export var death_audio: AudioGroup = null
 ## 死亡后实体移除延迟（秒）。
 @export_custom(PROPERTY_HINT_NONE, "suffix: s") var death_remove_delay: float = 2.0
 

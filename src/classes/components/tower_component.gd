@@ -8,7 +8,7 @@ class_name TowerComponent
 
 
 ## 防御塔类型枚举。
-enum TowerType {
+enum Type {
 	## 防御塔类型：无。
 	NONE,
 	## 防御塔类型：箭塔。

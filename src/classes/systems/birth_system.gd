@@ -10,8 +10,8 @@ func _on_first_update(entity: Entity) -> void:
 	if not birth_c:
 		return
 	
-	if birth_c.config.birth_sfx:
-		AudioManager.play_audio(birth_c.config.birth_sfx)
+	if birth_c.config.birth_audio:
+		AudioManager.play_audio(birth_c.config.birth_audio)
 	var animated_sprite_c: AnimatedSpriteComponent = entity.get_node_or_null(StringConstants.ANIMATED_SPRITE_COMPONENT_NODE_PATH)
 	var birth_animation: FacingAnimationSet = birth_c.config.birth_animation
 	if not birth_animation:

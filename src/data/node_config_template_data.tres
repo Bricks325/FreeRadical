@@ -7,7 +7,7 @@
 [ext_resource type="Resource" uid="uid://ysy6bqbvt7n4" path="res://entities/enemies/enemy_ogre/template/node_config_template.tres" id="4_o33pj"]
 [ext_resource type="Resource" uid="uid://dtmeklt75aaau" path="res://entities/enemies/enemy_orc/template/node_config_template.tres" id="5_2rppp"]
 [ext_resource type="Resource" uid="uid://3u4getg4ii6g" path="res://entities/enemies/enemy_shaman/template/node_config_template.tres" id="6_6fcqv"]
-[ext_resource type="Resource" uid="uid://bm81ngdyrfyo6" path="res://entities/fx/explosion_air/template/node_config_template.tres" id="7_tyum2"]
+[ext_resource type="Resource" uid="uid://bm81ngdyrfyo6" path="res://entities/visual_effect/explosion_air/template/node_config_template.tres" id="7_tyum2"]
 [ext_resource type="Resource" uid="uid://bly1tgxv3xelr" path="res://entities/level_0/statue_decal/template/node_config_template.tres" id="8_y0umy"]
 [ext_resource type="Resource" uid="uid://prgfd10rfl6e" path="res://entities/modifiers/heal/template/node_config_template.tres" id="9_fteur"]
 [ext_resource type="Resource" uid="uid://i5o5hys3ir5c" path="res://entities/spawners/wave_spawner/template/node_config_template.tres" id="10_wixi5"]

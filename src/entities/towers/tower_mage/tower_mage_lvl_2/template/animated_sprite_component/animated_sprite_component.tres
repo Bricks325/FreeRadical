@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="AnimatedSpriteComponentNodeConfig" format=3 uid="uid://dk8qs33cfxd3c"]
 
-[ext_resource type="Resource" uid="uid://6v7qe326x75" path="res://entities/resources/animation_groups/any_idle_animation_group.tres" id="1_315cc"]
+[ext_resource type="Resource" uid="uid://6v7qe326x75" path="res://entities/resources/facing_animation_sets/idle_any.tres" id="1_315cc"]
 [ext_resource type="Script" uid="uid://4qeyoce8d6l0" path="res://classes/node_configs/components/animated_sprite_component_node_config.gd" id="1_f66y0"]
 [ext_resource type="Script" uid="uid://chrh45crbqevl" path="res://classes/facing_animation_sets/any_facing_animation_set.gd" id="4_scl3b"]
 [ext_resource type="Script" uid="uid://qu0synx4c136" path="res://classes/sync_animations_data.gd" id="5_hfkdo"]
