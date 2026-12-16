@@ -2,7 +2,7 @@
 extends EditorPlugin
 
 
-var dock: Control
+var dock: EditorDock
 
 
 func _enter_tree():

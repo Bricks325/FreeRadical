@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ActionTiming" format=3 uid="uid://bbe2angsmvg4h"]
+
+[ext_resource type="Script" uid="uid://b2b214g352w4u" path="res://classes/audio_group.gd" id="1_8teer"]
+[ext_resource type="Script" uid="uid://b203bpqhur2lb" path="res://classes/action_timing.gd" id="2_vw470"]
+
+[sub_resource type="Resource" id="Resource_c1l8u"]
+script = ExtResource("1_8teer")
+list = PackedStringArray("uid://dujpfua47py44")
+metadata/_custom_type_script = "uid://b2b214g352w4u"
+
+[resource]
+script = ExtResource("2_vw470")
+recovery_audio = SubResource("Resource_c1l8u")
+metadata/_custom_type_script = "uid://b203bpqhur2lb"

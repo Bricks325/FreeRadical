@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://cqfoiksymlyno"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_uvnsh"]
+[ext_resource type="Resource" uid="uid://bf7ccwaborlrs" path="res://scenes/entities/tower_holders/tower_holder_grass/template/sprite_component/sprite_component.tres" id="2_1slo7"]
+[ext_resource type="Resource" uid="uid://3nkxukhdp2w1" path="res://scenes/entities/tower_holders/tower_holder_grass/template/select_component/select_component.tres" id="3_gb7on"]
+[ext_resource type="Resource" uid="uid://dne3mxh644hck" path="res://scenes/entities/tower_holders/tower_holder_grass/template/upgrade_component/upgrade_component.tres" id="4_x765j"]
+
+[sub_resource type="Resource" id="Resource_tp1wu"]
+script = ExtResource("1_uvnsh")
+name = "SpriteComponent"
+config = ExtResource("2_1slo7")
+
+[sub_resource type="Resource" id="Resource_fpyor"]
+script = ExtResource("1_uvnsh")
+name = "SelectComponent"
+config = ExtResource("3_gb7on")
+
+[sub_resource type="Resource" id="Resource_ny55m"]
+script = ExtResource("1_uvnsh")
+name = "UpgradeComponent"
+config = ExtResource("4_x765j")
+
+[resource]
+script = ExtResource("1_uvnsh")
+children = Array[ExtResource("1_uvnsh")]([SubResource("Resource_tp1wu"), SubResource("Resource_fpyor"), SubResource("Resource_ny55m")])
+children_dict = Dictionary[String, ExtResource("1_uvnsh")]({
+"SelectComponent": SubResource("Resource_fpyor"),
+"SpriteComponent": SubResource("Resource_tp1wu"),
+"UpgradeComponent": SubResource("Resource_ny55m")
+})

@@ -1,1869 +1,1639 @@
 {
-    "map-1.dds": {
-        "atlas_texture": {
-            "levelSelect_Mode_notxt_0001": {
-                "quad": [
-                    253,
-                    2378,
-                    119,
-                    127
-                ],
-                "trim": [
-                    1,
-                    1,
-                    34,
-                    7
-                ],
-                "alias": []
-            },
-            "levelSelect_Mode_notxt_0002": {
-                "quad": [
-                    253,
-                    2507,
-                    119,
-                    127
-                ],
-                "trim": [
-                    1,
-                    1,
-                    34,
-                    7
-                ],
-                "alias": []
-            },
-            "levelSelect_Mode_notxt_0003": {
-                "quad": [
-                    253,
-                    1707,
-                    146,
-                    127
-                ],
-                "trim": [
-                    1,
-                    1,
-                    7,
-                    7
-                ],
-                "alias": []
-            },
-            "levelSelect_Mode_notxt_0004": {
-                "quad": [
-                    253,
-                    2636,
-                    119,
-                    134
-                ],
-                "trim": [
-                    1,
-                    1,
-                    34,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_Mode_notxt_0005": {
-                "quad": [
-                    253,
-                    2772,
-                    119,
-                    134
-                ],
-                "trim": [
-                    1,
-                    1,
-                    34,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_Mode_notxt_0006": {
-                "quad": [
-                    253,
-                    2908,
-                    119,
-                    134
-                ],
-                "trim": [
-                    1,
-                    1,
-                    34,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_Mode_notxt_0007": {
-                "quad": [
-                    253,
-                    1836,
-                    145,
-                    135
-                ],
-                "trim": [
-                    2,
-                    0,
-                    7,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_Mode_notxt_0008": {
-                "quad": [
-                    253,
-                    1973,
-                    120,
-                    133
-                ],
-                "trim": [
-                    1,
-                    1,
-                    33,
-                    1
-                ],
-                "alias": []
-            },
-            "levelSelect_Mode_notxt_0009": {
-                "quad": [
-                    253,
-                    2108,
-                    120,
-                    133
-                ],
-                "trim": [
-                    1,
-                    1,
-                    33,
-                    1
-                ],
-                "alias": []
-            },
-            "levelSelect_Mode_notxt_0010": {
-                "quad": [
-                    253,
-                    2243,
-                    120,
-                    133
-                ],
-                "trim": [
-                    1,
-                    1,
-                    33,
-                    1
-                ],
-                "alias": []
-            },
-            "levelSelect_Mode_notxt_0011": {
-                "quad": [
-                    253,
-                    1572,
-                    147,
-                    133
-                ],
-                "trim": [
-                    1,
-                    1,
-                    6,
-                    1
-                ],
-                "alias": []
-            },
-            "levelSelect_background": {
-                "quad": [
-                    3,
-                    3,
-                    1575,
-                    935
-                ],
-                "trim": [
-                    11,
-                    14,
-                    12,
-                    8
-                ],
-                "alias": []
-            },
-            "levelSelect_badges_0001": {
-                "quad": [
-                    161,
-                    3493,
-                    34,
-                    31
-                ],
-                "trim": [
-                    5,
-                    6,
-                    6,
-                    5
-                ],
-                "alias": []
-            },
-            "levelSelect_badges_0002": {
-                "quad": [
-                    161,
-                    3526,
-                    33,
-                    31
-                ],
-                "trim": [
-                    6,
-                    6,
-                    6,
-                    5
-                ],
-                "alias": []
-            },
-            "levelSelect_badges_0003": {
-                "quad": [
-                    206,
-                    1974,
-                    41,
-                    36
-                ],
-                "trim": [
-                    2,
-                    3,
-                    2,
-                    3
-                ],
-                "alias": []
-            },
-            "levelSelect_badges_0004": {
-                "quad": [
-                    206,
-                    1830,
-                    43,
-                    38
-                ],
-                "trim": [
-                    1,
-                    2,
-                    1,
-                    2
-                ],
-                "alias": []
-            },
-            "levelSelect_badges_0005": {
-                "quad": [
-                    161,
-                    3598,
-                    27,
-                    37
-                ],
-                "trim": [
-                    10,
-                    2,
-                    8,
-                    3
-                ],
-                "alias": []
-            },
-            "levelSelect_badges_0006": {
-                "quad": [
-                    161,
-                    3559,
-                    28,
-                    37
-                ],
-                "trim": [
-                    10,
-                    2,
-                    7,
-                    3
-                ],
-                "alias": []
-            },
-            "levelSelect_capitular_bg": {
-                "quad": [
-                    253,
-                    3044,
-                    113,
-                    132
-                ],
-                "trim": [
-                    2,
-                    3,
-                    2,
-                    3
-                ],
-                "alias": []
-            },
-            "levelSelect_closeBtn_0001": {
-                "quad": [
-                    78,
-                    4052,
-                    44,
-                    42
-                ],
-                "trim": [
-                    0,
-                    0,
-                    1,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_closeBtn_0002": {
-                "quad": [
-                    496,
-                    1340,
-                    44,
-                    42
-                ],
-                "trim": [
-                    0,
-                    0,
-                    1,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_closeBtn_0003": {
-                "quad": [
-                    206,
-                    2106,
-                    40,
-                    38
-                ],
-                "trim": [
-                    2,
-                    2,
-                    3,
-                    2
-                ],
-                "alias": []
-            },
-            "levelSelect_difficultyCompleted_0001": {
-                "quad": [
-                    253,
-                    3978,
-                    75,
-                    72
-                ],
-                "trim": [
-                    11,
-                    8,
-                    11,
-                    7
-                ],
-                "alias": []
-            },
-            "levelSelect_difficultyCompleted_0002": {
-                "quad": [
-                    408,
-                    1304,
-                    75,
-                    71
-                ],
-                "trim": [
-                    11,
-                    7,
-                    11,
-                    9
-                ],
-                "alias": []
-            },
-            "levelSelect_difficultyCompleted_0003": {
-                "quad": [
-                    253,
-                    3178,
-                    94,
-                    81
-                ],
-                "trim": [
-                    3,
-                    3,
-                    0,
-                    3
-                ],
-                "alias": []
-            },
-            "levelSelect_difficultyCompleted_0004": {
-                "quad": [
-                    253,
-                    3421,
-                    80,
-                    80
-                ],
-                "trim": [
-                    6,
-                    0,
-                    11,
-                    7
-                ],
-                "alias": []
-            },
-            "levelSelect_difficulty_0001": {
-                "quad": [
-                    253,
-                    3503,
-                    80,
-                    77
-                ],
-                "trim": [
-                    2,
-                    2,
-                    3,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_difficulty_0002": {
-                "quad": [
-                    253,
-                    3582,
-                    80,
-                    77
-                ],
-                "trim": [
-                    2,
-                    2,
-                    3,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_difficulty_0003": {
-                "quad": [
-                    253,
-                    3661,
-                    80,
-                    77
-                ],
-                "trim": [
-                    2,
-                    2,
-                    3,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_difficulty_0004": {
-                "quad": [
-                    253,
-                    3740,
-                    80,
-                    77
-                ],
-                "trim": [
-                    2,
-                    2,
-                    3,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_difficulty_0005": {
-                "quad": [
-                    253,
-                    3261,
-                    82,
-                    78
-                ],
-                "trim": [
-                    2,
-                    1,
-                    1,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_difficulty_0006": {
-                "quad": [
-                    253,
-                    3341,
-                    82,
-                    78
-                ],
-                "trim": [
-                    2,
-                    1,
-                    1,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_difficulty_0007": {
-                "quad": [
-                    253,
-                    3819,
-                    80,
-                    77
-                ],
-                "trim": [
-                    2,
-                    2,
-                    3,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_difficulty_0008": {
-                "quad": [
-                    253,
-                    3898,
-                    80,
-                    78
-                ],
-                "trim": [
-                    2,
-                    1,
-                    3,
-                    0
-                ],
-                "alias": []
-            },
-            "levelSelect_modeRules_0001": {
-                "quad": [
-                    496,
-                    1242,
-                    48,
-                    47
-                ],
-                "trim": [
-                    7,
-                    7,
-                    6,
-                    7
-                ],
-                "alias": []
-            },
-            "levelSelect_modeRules_0002": {
-                "quad": [
-                    496,
-                    1291,
-                    48,
-                    47
-                ],
-                "trim": [
-                    7,
-                    7,
-                    6,
-                    7
-                ],
-                "alias": []
-            },
-            "levelSelect_modeRules_0003": {
-                "quad": [
-                    206,
-                    1870,
-                    42,
-                    50
-                ],
-                "trim": [
-                    9,
-                    5,
-                    10,
-                    6
-                ],
-                "alias": []
-            },
-            "levelSelect_modeRules_0004": {
-                "quad": [
-                    206,
-                    1922,
-                    42,
-                    50
-                ],
-                "trim": [
-                    9,
-                    5,
-                    10,
-                    6
-                ],
-                "alias": []
-            },
-            "levelSelect_modeRules_0005": {
-                "quad": [
-                    206,
-                    2146,
-                    38,
-                    41
-                ],
-                "trim": [
-                    10,
-                    9,
-                    13,
-                    11
-                ],
-                "alias": []
-            },
-            "levelSelect_modeRules_0006": {
-                "quad": [
-                    206,
-                    2189,
-                    38,
-                    41
-                ],
-                "trim": [
-                    10,
-                    9,
-                    13,
-                    11
-                ],
-                "alias": []
-            },
-            "levelSelect_modeRules_0007": {
-                "quad": [
-                    206,
-                    2012,
-                    41,
-                    45
-                ],
-                "trim": [
-                    10,
-                    7,
-                    10,
-                    9
-                ],
-                "alias": []
-            },
-            "levelSelect_modeRules_0008": {
-                "quad": [
-                    206,
-                    2059,
-                    41,
-                    45
-                ],
-                "trim": [
-                    10,
-                    7,
-                    10,
-                    9
-                ],
-                "alias": []
-            },
-            "levelSelect_modeRules_0009": {
-                "quad": [
-                    408,
-                    4013,
-                    57,
-                    59
-                ],
-                "trim": [
-                    2,
-                    1,
-                    2,
-                    1
-                ],
-                "alias": []
-            },
-            "levelSelect_modeRules_0010": {
-                "quad": [
-                    408,
-                    1856,
-                    59,
-                    55
-                ],
-                "trim": [
-                    1,
-                    3,
-                    1,
-                    3
-                ],
-                "alias": []
-            },
-            "levelSelect_modeRules_0011": {
-                "quad": [
-                    496,
-                    1038,
-                    57,
-                    59
-                ],
-                "trim": [
-                    2,
-                    1,
-                    2,
-                    1
-                ],
-                "alias": []
-            },
-            "levelSelect_startMode_notxt_0001": {
-                "quad": [
-                    3,
-                    3516,
-                    153,
-                    132
-                ],
-                "trim": [
-                    6,
-                    6,
-                    3,
-                    13
-                ],
-                "alias": []
-            },
-            "levelSelect_startMode_notxt_0002": {
-                "quad": [
-                    3,
-                    3650,
-                    153,
-                    132
-                ],
-                "trim": [
-                    6,
-                    6,
-                    3,
-                    13
-                ],
-                "alias": []
-            },
-            "levelSelect_startMode_notxt_0003": {
-                "quad": [
-                    3,
-                    3784,
-                    153,
-                    132
-                ],
-                "trim": [
-                    6,
-                    6,
-                    3,
-                    13
-                ],
-                "alias": []
-            },
-            "levelSelect_startMode_notxt_0004": {
-                "quad": [
-                    3,
-                    3918,
-                    153,
-                    132
-                ],
-                "trim": [
-                    6,
-                    6,
-                    3,
-                    13
-                ],
-                "alias": []
-            },
-            "levelSelect_startMode_notxt_0005": {
-                "quad": [
-                    253,
-                    1304,
-                    153,
-                    132
-                ],
-                "trim": [
-                    6,
-                    6,
-                    3,
-                    13
-                ],
-                "alias": []
-            },
-            "levelSelect_startMode_notxt_0006": {
-                "quad": [
-                    253,
-                    1438,
-                    153,
-                    132
-                ],
-                "trim": [
-                    6,
-                    6,
-                    3,
-                    13
-                ],
-                "alias": []
-            },
-            "levelSelect_thumbFrame": {
-                "quad": [
-                    3,
-                    940,
-                    491,
-                    362
-                ],
-                "trim": [
-                    1,
-                    7,
-                    0,
-                    3
-                ],
-                "alias": []
-            },
-            "levelSelect_volutas_0001": {
-                "quad": [
-                    3,
-                    4052,
-                    73,
-                    22
-                ],
-                "trim": [
-                    2,
-                    2,
-                    84,
-                    2
-                ],
-                "alias": []
-            },
-            "levelSelect_volutas_0002": {
-                "quad": [
-                    253,
-                    4052,
-                    75,
-                    24
-                ],
-                "trim": [
-                    1,
-                    1,
-                    83,
-                    1
-                ],
-                "alias": []
-            },
-            "levelSelect_volutas_0003": {
-                "quad": [
-                    3,
-                    3493,
-                    156,
-                    21
-                ],
-                "trim": [
-                    2,
-                    2,
-                    1,
-                    3
-                ],
-                "alias": []
-            },
-            "mapButtons-notxt_0001": {
-                "quad": [
-                    3,
-                    1830,
-                    201,
-                    192
-                ],
-                "trim": [
-                    47,
-                    22,
-                    52,
-                    30
-                ],
-                "alias": []
-            },
-            "mapButtons-notxt_0002": {
-                "quad": [
-                    3,
-                    2024,
-                    201,
-                    196
-                ],
-                "trim": [
-                    47,
-                    18,
-                    52,
-                    30
-                ],
-                "alias": []
-            },
-            "mapButtons-notxt_0003": {
-                "quad": [
-                    3,
-                    2934,
-                    194,
-                    196
-                ],
-                "trim": [
-                    50,
-                    18,
-                    56,
-                    30
-                ],
-                "alias": []
-            },
-            "mapButtons-notxt_0004": {
-                "quad": [
-                    3,
-                    2222,
-                    201,
-                    171
-                ],
-                "trim": [
-                    47,
-                    43,
-                    52,
-                    30
-                ],
-                "alias": []
-            },
-            "mapButtons-notxt_0005": {
-                "quad": [
-                    3,
-                    2395,
-                    201,
-                    176
-                ],
-                "trim": [
-                    47,
-                    38,
-                    52,
-                    30
-                ],
-                "alias": []
-            },
-            "mapButtons-notxt_0006": {
-                "quad": [
-                    3,
-                    3132,
-                    194,
-                    176
-                ],
-                "trim": [
-                    50,
-                    38,
-                    56,
-                    30
-                ],
-                "alias": []
-            },
-            "mapButtons-notxt_0007": {
-                "quad": [
-                    3,
-                    1304,
-                    248,
-                    170
-                ],
-                "trim": [
-                    26,
-                    44,
-                    26,
-                    30
-                ],
-                "alias": []
-            },
-            "mapButtons-notxt_0008": {
-                "quad": [
-                    3,
-                    1476,
-                    246,
-                    175
-                ],
-                "trim": [
-                    27,
-                    39,
-                    27,
-                    30
-                ],
-                "alias": []
-            },
-            "mapButtons-notxt_0009": {
-                "quad": [
-                    3,
-                    1653,
-                    246,
-                    175
-                ],
-                "trim": [
-                    27,
-                    39,
-                    27,
-                    30
-                ],
-                "alias": []
-            },
-            "mapButtons-notxt_0010": {
-                "quad": [
-                    3,
-                    2573,
-                    201,
-                    176
-                ],
-                "trim": [
-                    47,
-                    38,
-                    52,
-                    30
-                ],
-                "alias": []
-            },
-            "mapButtons-notxt_0011": {
-                "quad": [
-                    3,
-                    2751,
-                    201,
-                    181
-                ],
-                "trim": [
-                    47,
-                    33,
-                    52,
-                    30
-                ],
-                "alias": []
-            },
-            "mapButtons-notxt_0012": {
-                "quad": [
-                    3,
-                    3310,
-                    194,
-                    181
-                ],
-                "trim": [
-                    50,
-                    33,
-                    56,
-                    30
-                ],
-                "alias": []
-            }
-        },
-        "sprite_frames": {
-            "flag_bullet_0001": {
-                "quad": [
-                    442,
-                    4088,
-                    10,
-                    6
-                ],
-                "trim": [
-                    2,
-                    2,
-                    1,
-                    1
-                ],
-                "alias": []
-            },
-            "flag_bullet_0002": {
-                "quad": [
-                    161,
-                    3740,
-                    11,
-                    7
-                ],
-                "trim": [
-                    1,
-                    1,
-                    1,
-                    1
-                ],
-                "alias": []
-            },
-            "flag_bullet_0003": {
-                "quad": [
-                    63,
-                    4076,
-                    13,
-                    8
-                ],
-                "trim": [
-                    0,
-                    1,
-                    0,
-                    0
-                ],
-                "alias": []
-            },
-            "flag_bullet_0004": {
-                "quad": [
-                    279,
-                    4078,
-                    13,
-                    9
-                ],
-                "trim": [
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                "alias": []
-            },
-            "flag_bullet_0005": {
-                "quad": [
-                    63,
-                    4086,
-                    13,
-                    8
-                ],
-                "trim": [
-                    0,
-                    1,
-                    0,
-                    0
-                ],
-                "alias": [
-                    "flag_bullet_0010"
-                ]
-            },
-            "flag_bullet_0006": {
-                "quad": [
-                    294,
-                    4078,
-                    13,
-                    8
-                ],
-                "trim": [
-                    0,
-                    1,
-                    0,
-                    0
-                ],
-                "alias": []
-            },
-            "flag_bullet_0007": {
-                "quad": [
-                    309,
-                    4078,
-                    13,
-                    8
-                ],
-                "trim": [
-                    0,
-                    1,
-                    0,
-                    0
-                ],
-                "alias": []
-            },
-            "flag_bullet_0008": {
-                "quad": [
-                    161,
-                    3637,
-                    13,
-                    8
-                ],
-                "trim": [
-                    0,
-                    1,
-                    0,
-                    0
-                ],
-                "alias": []
-            },
-            "flag_bullet_0009": {
-                "quad": [
-                    161,
-                    3647,
-                    13,
-                    8
-                ],
-                "trim": [
-                    0,
-                    1,
-                    0,
-                    0
-                ],
-                "alias": []
-            },
-            "flag_bullet_water_0001": {
-                "quad": [
-                    161,
-                    3758,
-                    10,
-                    7
-                ],
-                "trim": [
-                    1,
-                    1,
-                    2,
-                    1
-                ],
-                "alias": []
-            },
-            "flag_bullet_water_0002": {
-                "quad": [
-                    161,
-                    3749,
-                    11,
-                    7
-                ],
-                "trim": [
-                    1,
-                    1,
-                    1,
-                    1
-                ],
-                "alias": []
-            },
-            "flag_bullet_water_0003": {
-                "quad": [
-                    161,
-                    3657,
-                    13,
-                    8
-                ],
-                "trim": [
-                    0,
-                    0,
-                    0,
-                    1
-                ],
-                "alias": []
-            },
-            "flag_bullet_water_0004": {
-                "quad": [
-                    161,
-                    3667,
-                    13,
-                    9
-                ],
-                "trim": [
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                "alias": []
-            },
-            "flag_bullet_water_0005": {
-                "quad": [
-                    161,
-                    3678,
-                    13,
-                    9
-                ],
-                "trim": [
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                "alias": []
-            },
-            "flag_bullet_water_0006": {
-                "quad": [
-                    161,
-                    3689,
-                    13,
-                    8
-                ],
-                "trim": [
-                    0,
-                    0,
-                    0,
-                    1
-                ],
-                "alias": []
-            },
-            "flag_bullet_water_0007": {
-                "quad": [
-                    161,
-                    3699,
-                    13,
-                    7
-                ],
-                "trim": [
-                    0,
-                    1,
-                    0,
-                    1
-                ],
-                "alias": []
-            },
-            "flag_bullet_water_0008": {
-                "quad": [
-                    161,
-                    3708,
-                    13,
-                    8
-                ],
-                "trim": [
-                    0,
-                    0,
-                    0,
-                    1
-                ],
-                "alias": []
-            },
-            "flag_bullet_water_0009": {
-                "quad": [
-                    161,
-                    3718,
-                    13,
-                    9
-                ],
-                "trim": [
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                "alias": []
-            },
-            "flag_bullet_water_0010": {
-                "quad": [
-                    161,
-                    3729,
-                    13,
-                    9
-                ],
-                "trim": [
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                "alias": []
-            },
-            "map_flag_0001": {
-                "quad": [
-                    442,
-                    4074,
-                    21,
-                    12
-                ],
-                "trim": [
-                    47,
-                    130,
-                    49,
-                    18
-                ],
-                "alias": []
-            },
-            "map_flag_0002": {
-                "quad": [
-                    253,
-                    4078,
-                    24,
-                    14
-                ],
-                "trim": [
-                    46,
-                    129,
-                    47,
-                    17
-                ],
-                "alias": []
-            },
-            "map_flag_0003": {
-                "quad": [
-                    34,
-                    4076,
-                    27,
-                    14
-                ],
-                "trim": [
-                    44,
-                    129,
-                    46,
-                    17
-                ],
-                "alias": []
-            },
-            "map_flag_0004": {
-                "quad": [
-                    124,
-                    4071,
-                    29,
-                    17
-                ],
-                "trim": [
-                    43,
-                    127,
-                    45,
-                    16
-                ],
-                "alias": []
-            },
-            "map_flag_0005": {
-                "quad": [
-                    408,
-                    4074,
-                    32,
-                    18
-                ],
-                "trim": [
-                    42,
-                    126,
-                    43,
-                    16
-                ],
-                "alias": []
-            },
-            "map_flag_0006": {
-                "quad": [
-                    124,
-                    4052,
-                    30,
-                    17
-                ],
-                "trim": [
-                    43,
-                    127,
-                    44,
-                    16
-                ],
-                "alias": []
-            },
-            "map_flag_0007": {
-                "quad": [
-                    3,
-                    4076,
-                    29,
-                    17
-                ],
-                "trim": [
-                    43,
-                    127,
-                    45,
-                    16
-                ],
-                "alias": []
-            },
-            "map_flag_0008": {
-                "quad": [
-                    496,
-                    1099,
-                    57,
-                    141
-                ],
-                "trim": [
-                    26,
-                    2,
-                    34,
-                    17
-                ],
-                "alias": []
-            },
-            "map_flag_0009": {
-                "quad": [
-                    408,
-                    1913,
-                    59,
-                    122
-                ],
-                "trim": [
-                    25,
-                    22,
-                    33,
-                    16
-                ],
-                "alias": []
-            },
-            "map_flag_0010": {
-                "quad": [
-                    408,
-                    2037,
-                    59,
-                    103
-                ],
-                "trim": [
-                    25,
-                    42,
-                    33,
-                    15
-                ],
-                "alias": []
-            },
-            "map_flag_0011": {
-                "quad": [
-                    408,
-                    1377,
-                    62,
-                    88
-                ],
-                "trim": [
-                    23,
-                    57,
-                    32,
-                    15
-                ],
-                "alias": []
-            },
-            "map_flag_0012": {
-                "quad": [
-                    408,
-                    1467,
-                    61,
-                    91
-                ],
-                "trim": [
-                    24,
-                    54,
-                    32,
-                    15
-                ],
-                "alias": []
-            },
-            "map_flag_0013": {
-                "quad": [
-                    408,
-                    1756,
-                    60,
-                    98
-                ],
-                "trim": [
-                    25,
-                    47,
-                    32,
-                    15
-                ],
-                "alias": []
-            },
-            "map_flag_0014": {
-                "quad": [
-                    408,
-                    2142,
-                    59,
-                    105
-                ],
-                "trim": [
-                    25,
-                    40,
-                    33,
-                    15
-                ],
-                "alias": []
-            },
-            "map_flag_0015": {
-                "quad": [
-                    408,
-                    2249,
-                    59,
-                    101
-                ],
-                "trim": [
-                    25,
-                    44,
-                    33,
-                    15
-                ],
-                "alias": []
-            },
-            "map_flag_0016": {
-                "quad": [
-                    408,
-                    2352,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": []
-            },
-            "map_flag_0017": {
-                "quad": [
-                    408,
-                    2450,
-                    59,
-                    92
-                ],
-                "trim": [
-                    25,
-                    53,
-                    33,
-                    15
-                ],
-                "alias": []
-            },
-            "map_flag_0018": {
-                "quad": [
-                    408,
-                    2544,
-                    59,
-                    95
-                ],
-                "trim": [
-                    25,
-                    50,
-                    33,
-                    15
-                ],
-                "alias": []
-            },
-            "map_flag_0019": {
-                "quad": [
-                    408,
-                    2641,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": []
-            },
-            "map_flag_0020": {
-                "quad": [
-                    408,
-                    2739,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0021",
-                    "map_flag_0022"
-                ]
-            },
-            "map_flag_0023": {
-                "quad": [
-                    408,
-                    2837,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0024",
-                    "map_flag_0025"
-                ]
-            },
-            "map_flag_0026": {
-                "quad": [
-                    408,
-                    2935,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0027",
-                    "map_flag_0028"
-                ]
-            },
-            "map_flag_0029": {
-                "quad": [
-                    408,
-                    3033,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0030",
-                    "map_flag_0031"
-                ]
-            },
-            "map_flag_0032": {
-                "quad": [
-                    408,
-                    3131,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0033",
-                    "map_flag_0034"
-                ]
-            },
-            "map_flag_0035": {
-                "quad": [
-                    408,
-                    1560,
-                    61,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    31,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0036",
-                    "map_flag_0037"
-                ]
-            },
-            "map_flag_0038": {
-                "quad": [
-                    408,
-                    1658,
-                    61,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    31,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0039"
-                ]
-            },
-            "map_flag_0040": {
-                "quad": [
-                    408,
-                    3229,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0041",
-                    "map_flag_0042"
-                ]
-            },
-            "map_flag_0043": {
-                "quad": [
-                    408,
-                    3327,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0044",
-                    "map_flag_0045"
-                ]
-            },
-            "map_flag_0046": {
-                "quad": [
-                    408,
-                    3425,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0047",
-                    "map_flag_0048"
-                ]
-            },
-            "map_flag_0049": {
-                "quad": [
-                    408,
-                    3523,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0050",
-                    "map_flag_0051"
-                ]
-            },
-            "map_flag_0052": {
-                "quad": [
-                    408,
-                    3621,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0053",
-                    "map_flag_0054"
-                ]
-            },
-            "map_flag_0055": {
-                "quad": [
-                    408,
-                    3719,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0056",
-                    "map_flag_0057"
-                ]
-            },
-            "map_flag_0058": {
-                "quad": [
-                    408,
-                    3817,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0059",
-                    "map_flag_0060"
-                ]
-            },
-            "map_flag_0061": {
-                "quad": [
-                    408,
-                    3915,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": [
-                    "map_flag_0062",
-                    "map_flag_0063"
-                ]
-            },
-            "map_flag_0064": {
-                "quad": [
-                    496,
-                    940,
-                    59,
-                    96
-                ],
-                "trim": [
-                    25,
-                    49,
-                    33,
-                    15
-                ],
-                "alias": []
-            }
-        }
-    }
+	"map_01.png": {
+		"atlas_textures\\map_buttons\\achievement.png": {
+			"region": [
+				2073,
+				180,
+				201,
+				171
+			],
+			"margin": [
+				47,
+				43,
+				52,
+				30
+			],
+			"alias": []
+		},
+		"atlas_textures\\map_buttons\\achievement_down.png": {
+			"region": [
+				2276,
+				180,
+				194,
+				176
+			],
+			"margin": [
+				50,
+				38,
+				56,
+				30
+			],
+			"alias": []
+		},
+		"atlas_textures\\map_buttons\\achievement_hover.png": {
+			"region": [
+				3624,
+				3,
+				201,
+				176
+			],
+			"margin": [
+				47,
+				38,
+				52,
+				30
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\background.png": {
+			"region": [
+				3,
+				3,
+				1575,
+				935
+			],
+			"margin": [
+				11,
+				14,
+				12,
+				8
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\start_buttons\\campaign.png": {
+			"region": [
+				3624,
+				181,
+				153,
+				132
+			],
+			"margin": [
+				6,
+				6,
+				3,
+				13
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_mode_buttons\\campaign.png": {
+			"region": [
+				2765,
+				335,
+				119,
+				127
+			],
+			"margin": [
+				1,
+				1,
+				34,
+				7
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\badges\\campaign.png": {
+			"region": [
+				4056,
+				354,
+				34,
+				31
+			],
+			"margin": [
+				5,
+				6,
+				6,
+				5
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\start_buttons\\campaign_hover.png": {
+			"region": [
+				3779,
+				181,
+				153,
+				132
+			],
+			"margin": [
+				6,
+				6,
+				3,
+				13
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_mode_buttons\\campaign_hover.png": {
+			"region": [
+				3162,
+				338,
+				119,
+				127
+			],
+			"margin": [
+				1,
+				1,
+				34,
+				7
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_mode_buttons\\campaign_selected.png": {
+			"region": [
+				3725,
+				315,
+				146,
+				127
+			],
+			"margin": [
+				1,
+				1,
+				7,
+				7
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\rule_icons\\can_use_heros.png": {
+			"region": [
+				2720,
+				464,
+				57,
+				59
+			],
+			"margin": [
+				2,
+				1,
+				2,
+				1
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\rule_icons\\can_use_tower_archers.png": {
+			"region": [
+				2840,
+				464,
+				48,
+				47
+			],
+			"margin": [
+				7,
+				7,
+				6,
+				7
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\rule_icons\\can_use_tower_artilleries.png": {
+			"region": [
+				1982,
+				465,
+				41,
+				45
+			],
+			"margin": [
+				10,
+				7,
+				10,
+				9
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\rule_icons\\can_use_tower_barracks.png": {
+			"region": [
+				1846,
+				465,
+				42,
+				50
+			],
+			"margin": [
+				9,
+				5,
+				10,
+				6
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\rule_icons\\can_use_tower_mages.png": {
+			"region": [
+				2033,
+				367,
+				38,
+				41
+			],
+			"margin": [
+				10,
+				9,
+				13,
+				11
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\capitular_background.png": {
+			"region": [
+				2073,
+				353,
+				113,
+				132
+			],
+			"margin": [
+				2,
+				3,
+				2,
+				3
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_difficulty_buttons\\cleared_icon.png": {
+			"region": [
+				2890,
+				374,
+				27,
+				25
+			],
+			"margin": [
+				58,
+				50,
+				12,
+				12
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\close_button.png": {
+			"region": [
+				1890,
+				465,
+				44,
+				42
+			],
+			"margin": [
+				0,
+				0,
+				1,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\close_button_down.png": {
+			"region": [
+				2025,
+				465,
+				40,
+				38
+			],
+			"margin": [
+				2,
+				2,
+				3,
+				2
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\close_button_hover.png": {
+			"region": [
+				1936,
+				465,
+				44,
+				42
+			],
+			"margin": [
+				0,
+				0,
+				1,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\rule_icons\\disabled.png": {
+			"region": [
+				4056,
+				315,
+				34,
+				37
+			],
+			"margin": [
+				13,
+				12,
+				14,
+				12
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_difficulty_buttons\\easy.png": {
+			"region": [
+				2333,
+				358,
+				80,
+				77
+			],
+			"margin": [
+				2,
+				2,
+				3,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_difficulty_buttons\\easy_hover.png": {
+			"region": [
+				2556,
+				358,
+				80,
+				77
+			],
+			"margin": [
+				2,
+				2,
+				3,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\map_buttons\\encyclopedia.png": {
+			"region": [
+				2569,
+				3,
+				248,
+				170
+			],
+			"margin": [
+				26,
+				44,
+				26,
+				30
+			],
+			"alias": []
+		},
+		"atlas_textures\\map_buttons\\encyclopedia_down.png": {
+			"region": [
+				2073,
+				3,
+				246,
+				175
+			],
+			"margin": [
+				27,
+				39,
+				27,
+				30
+			],
+			"alias": []
+		},
+		"atlas_textures\\map_buttons\\encyclopedia_hover.png": {
+			"region": [
+				2321,
+				3,
+				246,
+				175
+			],
+			"margin": [
+				27,
+				39,
+				27,
+				30
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0001.png": {
+			"region": [
+				1972,
+				367,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\idle\\frame_0001.png"
+			]
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0001.png": {
+			"region": [
+				2890,
+				433,
+				21,
+				12
+			],
+			"margin": [
+				47,
+				130,
+				49,
+				18
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet_water\\idle\\frame_0001.png": {
+			"region": [
+				2394,
+				437,
+				13,
+				9
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				0
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet\\idle\\frame_0001.png": {
+			"region": [
+				3532,
+				456,
+				13,
+				8
+			],
+			"margin": [
+				0,
+				1,
+				0,
+				0
+			],
+			"aliases": [
+				"sprite_frames\\level_flag_bullet\\insert\\frame_0005.png"
+			]
+		},
+		"sprite_frames\\level_flag_bullet_water\\insert\\frame_0001.png": {
+			"region": [
+				3982,
+				460,
+				10,
+				7
+			],
+			"margin": [
+				1,
+				1,
+				2,
+				1
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet\\insert\\frame_0001.png": {
+			"region": [
+				4056,
+				464,
+				10,
+				6
+			],
+			"margin": [
+				2,
+				2,
+				1,
+				1
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0002.png": {
+			"region": [
+				2415,
+				403,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0003.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0004.png"
+			]
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0002.png": {
+			"region": [
+				2890,
+				417,
+				24,
+				14
+			],
+			"margin": [
+				46,
+				129,
+				47,
+				17
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet_water\\insert\\frame_0002.png": {
+			"region": [
+				3704,
+				460,
+				11,
+				7
+			],
+			"margin": [
+				1,
+				1,
+				1,
+				1
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet\\insert\\frame_0002.png": {
+			"region": [
+				3969,
+				460,
+				11,
+				7
+			],
+			"margin": [
+				1,
+				1,
+				1,
+				1
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0003.png": {
+			"region": [
+				2890,
+				401,
+				27,
+				14
+			],
+			"margin": [
+				44,
+				129,
+				46,
+				17
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet_water\\insert\\frame_0003.png": {
+			"region": [
+				3689,
+				450,
+				13,
+				8
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				1
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet\\insert\\frame_0003.png": {
+			"region": [
+				3547,
+				456,
+				13,
+				8
+			],
+			"margin": [
+				0,
+				1,
+				0,
+				0
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0004.png": {
+			"region": [
+				4056,
+				426,
+				29,
+				17
+			],
+			"margin": [
+				43,
+				127,
+				45,
+				16
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet_water\\insert\\frame_0004.png": {
+			"region": [
+				1641,
+				446,
+				13,
+				9
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				0
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet\\insert\\frame_0004.png": {
+			"region": [
+				2394,
+				448,
+				13,
+				9
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				0
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0005.png": {
+			"region": [
+				2476,
+				403,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0006.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0007.png"
+			]
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0005.png": {
+			"region": [
+				4056,
+				387,
+				32,
+				18
+			],
+			"margin": [
+				42,
+				126,
+				43,
+				16
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet_water\\insert\\frame_0005.png": {
+			"region": [
+				2890,
+				447,
+				13,
+				9
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				0
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0006.png": {
+			"region": [
+				4056,
+				407,
+				30,
+				17
+			],
+			"margin": [
+				43,
+				127,
+				44,
+				16
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet_water\\insert\\frame_0006.png": {
+			"region": [
+				3704,
+				450,
+				13,
+				8
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				1
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet\\insert\\frame_0006.png": {
+			"region": [
+				1641,
+				457,
+				13,
+				8
+			],
+			"margin": [
+				0,
+				1,
+				0,
+				0
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0007.png": {
+			"region": [
+				4056,
+				445,
+				29,
+				17
+			],
+			"margin": [
+				43,
+				127,
+				45,
+				16
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet\\insert\\frame_0007.png": {
+			"region": [
+				2890,
+				458,
+				13,
+				8
+			],
+			"margin": [
+				0,
+				1,
+				0,
+				0
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet_water\\insert\\frame_0007.png": {
+			"region": [
+				3689,
+				460,
+				13,
+				7
+			],
+			"margin": [
+				0,
+				1,
+				0,
+				1
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0008.png": {
+			"region": [
+				2472,
+				180,
+				57,
+				141
+			],
+			"margin": [
+				26,
+				2,
+				34,
+				17
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0008.png": {
+			"region": [
+				2188,
+				433,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0009.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0010.png"
+			]
+		},
+		"sprite_frames\\level_flag_bullet_water\\insert\\frame_0008.png": {
+			"region": [
+				3969,
+				450,
+				13,
+				8
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				1
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet\\insert\\frame_0008.png": {
+			"region": [
+				2905,
+				458,
+				13,
+				8
+			],
+			"margin": [
+				0,
+				1,
+				0,
+				0
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0009.png": {
+			"region": [
+				3995,
+				315,
+				59,
+				122
+			],
+			"margin": [
+				25,
+				22,
+				33,
+				16
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet_water\\insert\\frame_0009.png": {
+			"region": [
+				2905,
+				447,
+				13,
+				9
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				0
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag_bullet\\insert\\frame_0009.png": {
+			"region": [
+				2394,
+				459,
+				13,
+				8
+			],
+			"margin": [
+				0,
+				1,
+				0,
+				0
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0010.png": {
+			"region": [
+				1662,
+				367,
+				59,
+				103
+			],
+			"margin": [
+				25,
+				42,
+				33,
+				15
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0011.png": {
+			"region": [
+				2333,
+				437,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0012.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0013.png"
+			]
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0011.png": {
+			"region": [
+				3407,
+				456,
+				62,
+				88
+			],
+			"margin": [
+				23,
+				57,
+				32,
+				15
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0012.png": {
+			"region": [
+				3344,
+				455,
+				61,
+				91
+			],
+			"margin": [
+				24,
+				54,
+				32,
+				15
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0013.png": {
+			"region": [
+				1784,
+				367,
+				60,
+				98
+			],
+			"margin": [
+				25,
+				47,
+				32,
+				15
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0014.png": {
+			"region": [
+				2272,
+				358,
+				59,
+				105
+			],
+			"margin": [
+				25,
+				40,
+				33,
+				15
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0014.png": {
+			"region": [
+				1846,
+				367,
+				61,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				31,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0015.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0016.png"
+			]
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0015.png": {
+			"region": [
+				1723,
+				367,
+				59,
+				101
+			],
+			"margin": [
+				25,
+				44,
+				33,
+				15
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0016.png": {
+			"region": [
+				3847,
+				450,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0017.png": {
+			"region": [
+				1909,
+				367,
+				61,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				31,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0018.png"
+			]
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0017.png": {
+			"region": [
+				3471,
+				456,
+				59,
+				92
+			],
+			"margin": [
+				25,
+				53,
+				33,
+				15
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0018.png": {
+			"region": [
+				3283,
+				455,
+				59,
+				95
+			],
+			"margin": [
+				25,
+				50,
+				33,
+				15
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0019.png": {
+			"region": [
+				2537,
+				437,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0020.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0021.png"
+			]
+		},
+		"sprite_frames\\level_flag\\insert\\frame_0019.png": {
+			"region": [
+				3908,
+				450,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"alias": []
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0022.png": {
+			"region": [
+				2598,
+				437,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0023.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0024.png"
+			]
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0025.png": {
+			"region": [
+				2659,
+				437,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0026.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0027.png"
+			]
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0028.png": {
+			"region": [
+				3995,
+				439,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0029.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0030.png"
+			]
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0031.png": {
+			"region": [
+				3725,
+				444,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0032.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0033.png"
+			]
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0034.png": {
+			"region": [
+				3786,
+				444,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0035.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0036.png"
+			]
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0037.png": {
+			"region": [
+				1580,
+				446,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0038.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0039.png"
+			]
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0040.png": {
+			"region": [
+				3567,
+				450,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"aliases": [
+				"sprite_frames\\level_flag\\flutter\\frame_0041.png",
+				"sprite_frames\\level_flag\\flutter\\frame_0042.png"
+			]
+		},
+		"sprite_frames\\level_flag\\flutter\\frame_0043.png": {
+			"region": [
+				3628,
+				450,
+				59,
+				96
+			],
+			"margin": [
+				25,
+				49,
+				33,
+				15
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_difficulty_buttons\\hard.png": {
+			"region": [
+				2472,
+				323,
+				82,
+				78
+			],
+			"margin": [
+				2,
+				1,
+				1,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_difficulty_buttons\\hard_hover.png": {
+			"region": [
+				2188,
+				353,
+				82,
+				78
+			],
+			"margin": [
+				2,
+				1,
+				1,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\map_buttons\\hero_room.png": {
+			"region": [
+				3022,
+				3,
+				201,
+				192
+			],
+			"margin": [
+				47,
+				22,
+				52,
+				30
+			],
+			"alias": []
+		},
+		"atlas_textures\\map_buttons\\hero_room_down.png": {
+			"region": [
+				3225,
+				3,
+				194,
+				196
+			],
+			"margin": [
+				50,
+				18,
+				56,
+				30
+			],
+			"alias": []
+		},
+		"atlas_textures\\map_buttons\\hero_room_hover.png": {
+			"region": [
+				2819,
+				3,
+				201,
+				196
+			],
+			"margin": [
+				47,
+				18,
+				52,
+				30
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\start_buttons\\heroic.png": {
+			"region": [
+				3934,
+				181,
+				153,
+				132
+			],
+			"margin": [
+				6,
+				6,
+				3,
+				13
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_mode_buttons\\heroic.png": {
+			"region": [
+				3446,
+				320,
+				119,
+				134
+			],
+			"margin": [
+				1,
+				1,
+				34,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\badges\\heroic.png": {
+			"region": [
+				1784,
+				467,
+				41,
+				36
+			],
+			"margin": [
+				2,
+				3,
+				2,
+				3
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\start_buttons\\heroic_hover.png": {
+			"region": [
+				3421,
+				186,
+				153,
+				132
+			],
+			"margin": [
+				6,
+				6,
+				3,
+				13
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_mode_buttons\\heroic_hover.png": {
+			"region": [
+				2920,
+				331,
+				119,
+				134
+			],
+			"margin": [
+				1,
+				1,
+				34,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_mode_buttons\\heroic_selected.png": {
+			"region": [
+				3177,
+				201,
+				145,
+				135
+			],
+			"margin": [
+				2,
+				0,
+				7,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\start_buttons\\iron.png": {
+			"region": [
+				3022,
+				197,
+				153,
+				132
+			],
+			"margin": [
+				6,
+				6,
+				3,
+				13
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_mode_buttons\\iron.png": {
+			"region": [
+				3873,
+				315,
+				120,
+				133
+			],
+			"margin": [
+				1,
+				1,
+				33,
+				1
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\badges\\iron.png": {
+			"region": [
+				2890,
+				335,
+				27,
+				37
+			],
+			"margin": [
+				10,
+				2,
+				8,
+				3
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\start_buttons\\iron_hover.png": {
+			"region": [
+				2765,
+				201,
+				153,
+				132
+			],
+			"margin": [
+				6,
+				6,
+				3,
+				13
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_mode_buttons\\iron_hover.png": {
+			"region": [
+				3324,
+				320,
+				120,
+				133
+			],
+			"margin": [
+				1,
+				1,
+				33,
+				1
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_mode_buttons\\iron_selected.png": {
+			"region": [
+				3576,
+				315,
+				147,
+				133
+			],
+			"margin": [
+				1,
+				1,
+				6,
+				1
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_mode_buttons\\locked.png": {
+			"region": [
+				3041,
+				331,
+				119,
+				134
+			],
+			"margin": [
+				1,
+				1,
+				34,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\rule_icons\\max_technology_tree_level.png": {
+			"region": [
+				2779,
+				464,
+				59,
+				55
+			],
+			"margin": [
+				1,
+				3,
+				1,
+				3
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_difficulty_buttons\\medium.png": {
+			"region": [
+				2638,
+				358,
+				80,
+				77
+			],
+			"margin": [
+				2,
+				2,
+				3,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\buttons\\change_difficulty_buttons\\medium_hover.png": {
+			"region": [
+				1580,
+				367,
+				80,
+				77
+			],
+			"margin": [
+				2,
+				2,
+				3,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\preview_frame.png": {
+			"region": [
+				1580,
+				3,
+				491,
+				362
+			],
+			"margin": [
+				1,
+				7,
+				0,
+				3
+			],
+			"alias": []
+		},
+		"atlas_textures\\map_buttons\\technology_tree.png": {
+			"region": [
+				3827,
+				3,
+				201,
+				176
+			],
+			"margin": [
+				47,
+				38,
+				52,
+				30
+			],
+			"alias": []
+		},
+		"atlas_textures\\map_buttons\\technology_tree_down.png": {
+			"region": [
+				2569,
+				175,
+				194,
+				181
+			],
+			"margin": [
+				50,
+				33,
+				56,
+				30
+			],
+			"alias": []
+		},
+		"atlas_textures\\map_buttons\\technology_tree_hover.png": {
+			"region": [
+				3421,
+				3,
+				201,
+				181
+			],
+			"margin": [
+				47,
+				33,
+				52,
+				30
+			],
+			"alias": []
+		},
+		"atlas_textures\\level_info_panel\\volutal.png": {
+			"region": [
+				2249,
+				465,
+				73,
+				22
+			],
+			"margin": [
+				2,
+				2,
+				84,
+				2
+			],
+			"alias": []
+		}
+	}
 }

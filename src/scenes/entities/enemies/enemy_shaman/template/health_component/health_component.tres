@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="HealthComponentNodeConfig" format=3 uid="uid://bq2c37psk0kpq"]
+
+[ext_resource type="Script" uid="uid://c6i4a1pkbdl48" path="res://classes/node_configs/components/health_component_node_config.gd" id="1_ft0op"]
+[ext_resource type="Resource" uid="uid://cxhlbmb2pn7gv" path="res://scenes/entities/resources/facing_animation_sets/die_horizontal.tres" id="1_ghu5o"]
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("1_ft0op")
+magical_armor = 85.0
+death_gold = 10.0
+death_animation = ExtResource("1_ghu5o")

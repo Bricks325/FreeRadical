@@ -24,9 +24,9 @@ var _remove_queue: Array[Entity] = []
 var _next_id: int = 0
 ## 所有实体数组，无效的实体为 [null]。
 var _entities: Array[Entity] = []
-## 所有有效实体数组，用于在 [System] 中快速查找所有有效实体。
+## 所有有效实体数组，用于在 [BaseSystem] 中快速查找所有有效实体。
 var _valid_entities: Array[Entity] = []
-## 按组件类型索引的实体组数组，用于在 [System] 中快速查找相应组件的实体。
+## 按组件类型索引的实体组数组，用于在 [BaseSystem] 中快速查找相应组件的实体。
 var _component_entity_groups: Array[Array] = []
 ## 实体类型组字典，用于在 [Searcher] 中快速查找相应实体类型的实体。
 var _entity_groups: Dictionary[int, Array] = {}
@@ -283,7 +283,7 @@ func _grouping_entities() -> void:
 		_valid_entities.append(entity)
 		
 		for child: Node in entity.get_children():
-			if not child is Component:
+			if not child is BaseComponent:
 				continue
 
 			var script: GDScript = child.get_script()

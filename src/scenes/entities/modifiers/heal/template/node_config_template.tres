@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://prgfd10rfl6e"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_l5b3h"]
+[ext_resource type="Script" uid="uid://bibxyauig41ej" path="res://classes/node_configs/components/interact_policy_component_node_config.gd" id="2_jpsh3"]
+[ext_resource type="Resource" uid="uid://wclawvtx1lea" path="res://scenes/entities/modifiers/heal/template/animated_sprite_component/animated_sprite_component.tres" id="3_iycvg"]
+[ext_resource type="Resource" uid="uid://2rev4xwcmmrq" path="res://scenes/entities/modifiers/heal/template/modifier_component/modifier_component.tres" id="4_g21o8"]
+
+[sub_resource type="Resource" id="Resource_otwru"]
+resource_local_to_scene = true
+script = ExtResource("2_jpsh3")
+
+[sub_resource type="Resource" id="Resource_ejp40"]
+script = ExtResource("1_l5b3h")
+name = "InteractPolicyComponent"
+config = SubResource("Resource_otwru")
+
+[sub_resource type="Resource" id="Resource_cyt1v"]
+script = ExtResource("1_l5b3h")
+name = "AnimatedSpriteComponent"
+config = ExtResource("3_iycvg")
+
+[sub_resource type="Resource" id="Resource_udvyd"]
+script = ExtResource("1_l5b3h")
+name = "ModifierComponent"
+config = ExtResource("4_g21o8")
+
+[resource]
+script = ExtResource("1_l5b3h")
+children = Array[ExtResource("1_l5b3h")]([SubResource("Resource_ejp40"), SubResource("Resource_cyt1v"), SubResource("Resource_udvyd")])
+children_dict = Dictionary[String, ExtResource("1_l5b3h")]({
+"AnimatedSpriteComponent": SubResource("Resource_cyt1v"),
+"ModifierComponent": SubResource("Resource_udvyd")
+})

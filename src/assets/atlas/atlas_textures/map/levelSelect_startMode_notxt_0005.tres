@@ -1,9 +1,0 @@
-[gd_resource type="AtlasTexture" format=3 uid="uid://dcjl4jttdt6r0"]
-
-[ext_resource type="Texture2D" uid="uid://e6jhokn8gnva" path="res://assets/atlas/map-1.dds" id="1_pfalq"]
-
-[resource]
-atlas = ExtResource("1_pfalq")
-region = Rect2(253, 1304, 153, 132)
-margin = Rect2(6, 6, 9, 19)
-filter_clip = true

@@ -45,7 +45,7 @@ class_name AuraComponentNodeConfig
 ## 最大影响次数，-1 表示无限次数。
 @export var max_influence_count: int = Constants.UNSET
 ## 影响的前后摇资源。
-@export var influence_startup_and_recovery: StartupAndRecovery = null
+@export var influence_action_timing: ActionTiming = null
 ## 影响资源，用于对目标造成伤害或治愈目标。
 @export var influence: Influence = null:
 	set(v):

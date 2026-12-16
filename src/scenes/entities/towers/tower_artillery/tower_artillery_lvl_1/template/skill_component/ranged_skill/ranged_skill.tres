@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="RangedSkillNodeConfig" format=3 uid="uid://cowi0m6vkn3el"]
+
+[ext_resource type="Script" uid="uid://2lrtb66sm36i" path="res://classes/facing_offset_sets/any_facing_offset_set.gd" id="1_g0ip2"]
+[ext_resource type="Script" uid="uid://cn6ap4nlr0bnk" path="res://classes/node_configs/skills/search_skills/ranged_skill_node_config.gd" id="2_xjo6d"]
+[ext_resource type="Script" uid="uid://4dsevfnug1a1" path="res://classes/searcher.gd" id="3_rnooo"]
+
+[sub_resource type="Resource" id="Resource_5et4c"]
+script = ExtResource("1_g0ip2")
+any = Vector2(0, -70.05)
+metadata/_custom_type_script = "uid://2lrtb66sm36i"
+
+[sub_resource type="Resource" id="Resource_31xy0"]
+resource_local_to_scene = true
+script = ExtResource("3_rnooo")
+max_radius = 330.0
+entity_flag_bans = 4
+metadata/_custom_type_script = "uid://4dsevfnug1a1"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("2_xjo6d")
+bullet_scene = "uid://cx35c0rfd1fwr"
+bullet_offsets = SubResource("Resource_5et4c")
+searcher = SubResource("Resource_31xy0")
+skill_types = 1
+cooldown = 3.0

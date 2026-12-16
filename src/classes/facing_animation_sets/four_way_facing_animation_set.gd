@@ -1,9 +1,9 @@
 @tool
 extends FacingAnimationSet
 class_name FourWayFacingAnimationSet
-## 四方向动画组。
+## 四方向朝向动画集合。
 ##
-## 上、下、左、右每个 90 度表示一个动画名称。
+## [FourWayFacingAnimationSet] 上下左右每 90 度使用一个动画名称。
 
 
 ## 右方向的动画名。
@@ -27,8 +27,8 @@ func _validate_property(property: Dictionary):
 		property.usage = PROPERTY_USAGE_NONE
 
 
-func get_animation_name_toward_point(center: Vector2, point: Vector2) -> AnimationData:
-	var animation_data := AnimationData.new()
+func get_animation_name_toward_point(center: Vector2, point: Vector2) -> FacingAnimationResult:
+	var facing_animation_result := FacingAnimationResult.new()
 	var angle: float = center.angle_to_point(point)
 	var animation_name: StringName = &""
 	var direction: Enums.Direction = MathUtils.get_cardinal_direction(angle)
@@ -40,13 +40,13 @@ func get_animation_name_toward_point(center: Vector2, point: Vector2) -> Animati
 		Enums.Direction.LEFT:
 			if flip_right_for_left:
 				animation_name = right
-				animation_data.flip_h = true
+				facing_animation_result.flip_h = true
 			else:
 				animation_name = left
 		Enums.Direction.RIGHT:
 			animation_name = right
 			
-	animation_data.animation_name = animation_name
-	animation_data.direction = direction
+	facing_animation_result.animation_name = animation_name
+	facing_animation_result.direction = direction
 
-	return animation_data
+	return facing_animation_result

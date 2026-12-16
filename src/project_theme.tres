@@ -1,6 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://6nqbyu0ajdxt"]
 
-[ext_resource type="Texture2D" uid="uid://dpmabvtr1cilx" path="res://assets/dpi_textures/godot_icons/cursor_marker.svg" id="1_tpbpl"]
+[ext_resource type="Texture2D" uid="uid://dpmabvtr1cilx" path="res://assets/svgs/godot_icons/cursor_marker.svg" id="1_tf5ee"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tpbpl"]
 content_margin_left = 16.0
@@ -381,7 +381,7 @@ TrackEditor/constants/cursor_guide_line_offset_x = -1
 TrackEditor/constants/cursor_guide_line_offset_y = 0
 TrackEditor/constants/cursor_marker_texture_offset_x = -14
 TrackEditor/constants/cursor_marker_texture_offset_y = -6
-TrackEditor/icons/cursor_marker_texture = ExtResource("1_tpbpl")
+TrackEditor/icons/cursor_marker_texture = ExtResource("1_tf5ee")
 TrackEditor/styles/cursor_guide_line = SubResource("StyleBoxLine_2mt7m")
 TrackEditorItemContainer/base_type = &"HSeparator"
 TrackEditorItemContainer/constants/separation = 105

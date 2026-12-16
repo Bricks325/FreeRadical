@@ -1,0 +1,76 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://ysy6bqbvt7n4"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_sl741"]
+[ext_resource type="Resource" uid="uid://cuhnmmb0mekgx" path="res://scenes/entities/enemies/enemy_ogre/template/interact_policy_component/interact_policy_component.tres" id="2_y8iyc"]
+[ext_resource type="Resource" uid="uid://cknnnjhvrnyc4" path="res://scenes/entities/enemies/enemy_ogre/template/animated_sprite_component/animated_sprite_component.tres" id="3_8euy2"]
+[ext_resource type="Resource" uid="uid://dcuh2xgfnymvo" path="res://scenes/entities/enemies/enemy_ogre/template/health_component/health_component.tres" id="4_iucm4"]
+[ext_resource type="Resource" uid="uid://50muiqhctcpb" path="res://scenes/entities/enemies/enemy_ogre/template/select_component/select_component.tres" id="5_1mxh2"]
+[ext_resource type="Resource" uid="uid://cheepsd5jmha4" path="res://scenes/entities/enemies/enemy_ogre/template/nav_path_component/nav_path_component.tres" id="6_kdy72"]
+[ext_resource type="Resource" uid="uid://bbe0b3yj2g2rr" path="res://scenes/entities/enemies/enemy_ogre/template/melee_component/melee_skill/melee_skill.tres" id="7_wi7ht"]
+[ext_resource type="Resource" uid="uid://dcowblnpl7hdv" path="res://scenes/entities/enemies/enemy_ogre/template/melee_component/melee_component.tres" id="8_tppfx"]
+[ext_resource type="Resource" uid="uid://b2xvglx40y2y8" path="res://scenes/entities/enemies/enemy_ogre/template/offset_component/offset_component.tres" id="9_bpf1r"]
+
+[sub_resource type="Resource" id="Resource_sbgpy"]
+script = ExtResource("1_sl741")
+name = "InteractPolicyComponent"
+config = ExtResource("2_y8iyc")
+
+[sub_resource type="Resource" id="Resource_63sou"]
+script = ExtResource("1_sl741")
+name = "AnimatedSpriteComponent"
+config = ExtResource("3_8euy2")
+
+[sub_resource type="Resource" id="Resource_u4rtc"]
+script = ExtResource("1_sl741")
+name = "HealthComponent"
+config = ExtResource("4_iucm4")
+
+[sub_resource type="Resource" id="Resource_iedai"]
+script = ExtResource("1_sl741")
+name = "SelectComponent"
+config = ExtResource("5_1mxh2")
+children = Array[ExtResource("1_sl741")]([SubResource("Resource_u4rtc")])
+children_dict = Dictionary[String, ExtResource("1_sl741")]({
+"MeleeSkill": SubResource("Resource_u4rtc")
+})
+
+[sub_resource type="Resource" id="Resource_h6wjm"]
+script = ExtResource("1_sl741")
+name = "NavPathComponent"
+config = ExtResource("6_kdy72")
+children = Array[ExtResource("1_sl741")]([SubResource("Resource_iedai")])
+children_dict = Dictionary[String, ExtResource("1_sl741")]({
+"MeleeSkill": SubResource("Resource_iedai")
+})
+
+[sub_resource type="Resource" id="Resource_b6hul"]
+script = ExtResource("1_sl741")
+name = "MeleeSkill"
+config = ExtResource("7_wi7ht")
+
+[sub_resource type="Resource" id="Resource_t6wqy"]
+script = ExtResource("1_sl741")
+name = "MeleeComponent"
+config = ExtResource("8_tppfx")
+children = Array[ExtResource("1_sl741")]([SubResource("Resource_b6hul")])
+children_dict = Dictionary[String, ExtResource("1_sl741")]({
+"MeleeSkill": SubResource("Resource_b6hul")
+})
+
+[sub_resource type="Resource" id="Resource_inw3y"]
+script = ExtResource("1_sl741")
+name = "OffsetComponent"
+config = ExtResource("9_bpf1r")
+
+[resource]
+script = ExtResource("1_sl741")
+children = Array[ExtResource("1_sl741")]([SubResource("Resource_sbgpy"), SubResource("Resource_63sou"), SubResource("Resource_u4rtc"), SubResource("Resource_iedai"), SubResource("Resource_h6wjm"), SubResource("Resource_t6wqy"), SubResource("Resource_inw3y")])
+children_dict = Dictionary[String, ExtResource("1_sl741")]({
+"AnimatedSpriteComponent": SubResource("Resource_63sou"),
+"HealthComponent": SubResource("Resource_u4rtc"),
+"InteractPolicyComponent": SubResource("Resource_sbgpy"),
+"MeleeComponent": SubResource("Resource_t6wqy"),
+"NavPathComponent": SubResource("Resource_h6wjm"),
+"OffsetComponent": SubResource("Resource_inw3y"),
+"SelectComponent": SubResource("Resource_iedai")
+})

@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://cnfi3xl4o4yof"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_v2loj"]
+[ext_resource type="Resource" uid="uid://gx3ywwwurnl" path="res://scenes/entities/towers/tower_mage/tower_mage_lvl_1_shooter/template/animated_sprite_component/animated_sprite_component.tres" id="2_gffkd"]
+[ext_resource type="Resource" uid="uid://crk87t4lc47h" path="res://scenes/entities/towers/tower_mage/tower_mage_lvl_1_shooter/template/skill_component/ranged_skill/ranged_skill.tres" id="3_mhe6n"]
+[ext_resource type="Resource" uid="uid://c2c87cbhxq8jr" path="res://scenes/entities/towers/tower_mage/tower_mage_lvl_1_shooter/template/skill_component/skill_component.tres" id="4_r3x0y"]
+
+[sub_resource type="Resource" id="Resource_5c4bu"]
+script = ExtResource("1_v2loj")
+name = "AnimatedSpriteComponent"
+config = ExtResource("2_gffkd")
+
+[sub_resource type="Resource" id="Resource_eclhy"]
+script = ExtResource("1_v2loj")
+name = "RangedSkill"
+config = ExtResource("3_mhe6n")
+
+[sub_resource type="Resource" id="Resource_twdcf"]
+script = ExtResource("1_v2loj")
+name = "SkillComponent"
+config = ExtResource("4_r3x0y")
+children = Array[ExtResource("1_v2loj")]([SubResource("Resource_eclhy")])
+children_dict = Dictionary[String, ExtResource("1_v2loj")]({
+"RangedSkill": SubResource("Resource_eclhy")
+})
+
+[resource]
+script = ExtResource("1_v2loj")
+children = Array[ExtResource("1_v2loj")]([SubResource("Resource_5c4bu"), SubResource("Resource_twdcf")])
+children_dict = Dictionary[String, ExtResource("1_v2loj")]({
+"AnimatedSpriteComponent": SubResource("Resource_5c4bu"),
+"SkillComponent": SubResource("Resource_twdcf")
+})

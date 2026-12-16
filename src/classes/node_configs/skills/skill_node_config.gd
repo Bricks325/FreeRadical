@@ -14,7 +14,7 @@ class_name SkillNodeConfig
 ## 技能释放概率。
 @export_range(0.0, 100.0, 0.01, "suffix: %") var chance: float = 100.0
 ## 技能的前后摇资源。
-@export var startup_and_recovery: StartupAndRecovery
+@export var action_timing: ActionTiming
 
 @export_group("Cooldown")
 ## 技能冷却时间（秒）。
@@ -32,4 +32,4 @@ class_name SkillNodeConfig
 func _validate_property(property: Dictionary) -> void:
 	match property.name:
 		"skill_types":
-			property.hint_string = "mask_check(%s)" % Skill.Type
+			property.hint_string = "mask_check(%s)" % BaseSkill.Type

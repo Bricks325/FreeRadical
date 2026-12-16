@@ -5,7 +5,7 @@ extends Node
 
 
 ## 所有已注册系统。
-var _systems: Array[System] = []
+var _systems: Array[BaseSystem] = []
 
 
 func _physics_process(delta: float) -> void:
@@ -18,19 +18,19 @@ func cleanup() -> void:
 
 
 ## 注册系统。
-func register_system(system: System) -> void:
+func register_system(system: BaseSystem) -> void:
 	_systems.append(system)
 
 
 ## 处理实体准备。
 func process_entity_ready(entity: Entity) -> void:	
-	for system: System in _systems:
+	for system: BaseSystem in _systems:
 		system._on_ready(entity)
 
 
 ## 处理实体插入。
 func process_entity_insert(entity: Entity) -> bool:
-	for system: System in _systems:
+	for system: BaseSystem in _systems:
 		if not system._on_insert(entity):
 			return false
 
@@ -39,7 +39,7 @@ func process_entity_insert(entity: Entity) -> bool:
 
 ## 处理实体移除。
 func process_entity_remove(entity: Entity) -> bool:	
-	for system: System in _systems:
+	for system: BaseSystem in _systems:
 		if not system._on_remove(entity):
 			return false
 
@@ -54,11 +54,11 @@ func process_entity_first_update() -> void:
 
 		entity.meta_state &= ~Entity.MetaState.FIRST_UPDATE
 		
-		for system: System in _systems:
+		for system: BaseSystem in _systems:
 			system._on_first_update(entity)
 
 
 ## 处理实体更新。
 func process_entity_update(delta: float) -> void:
-	for system: System in _systems:
+	for system: BaseSystem in _systems:
 		system._on_update(delta)

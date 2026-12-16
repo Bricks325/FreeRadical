@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://drgcomkmcowby"]
+
+[ext_resource type="Script" uid="uid://dnp44u8703gud" path="res://ecs/entity.gd" id="1_lv7qq"]
+[ext_resource type="Resource" uid="uid://dtmeklt75aaau" path="res://scenes/entities/enemies/enemy_orc/template/node_config_template.tres" id="2_kc3w8"]
+[ext_resource type="Script" uid="uid://dh6veol4k3e2e" path="res://ecs/components/interact_policy_component.gd" id="3_anbe7"]
+[ext_resource type="Script" uid="uid://h0vi2yntn7hg" path="res://ecs/components/animated_sprite_component.gd" id="3_rla7y"]
+[ext_resource type="SpriteFrames" path="res://assets/atlas/sprite_frames/enemies_grass/enemy_orc.tres" id="4_2yp6p"]
+[ext_resource type="Script" uid="uid://ly8ldtphpxmy" path="res://ecs/components/health_component/health_component.gd" id="4_6j7h8"]
+[ext_resource type="Resource" uid="uid://ds4fmbs7fmwc2" path="res://scenes/entities/enemies/enemy_orc/template/animated_sprite_component/animated_sprite_component.tres" id="4_lv7qq"]
+[ext_resource type="Resource" uid="uid://b5cgsjiu358ro" path="res://scenes/entities/enemies/enemy_orc/template/interact_policy_component/interact_policy_component.tres" id="4_wo6jc"]
+[ext_resource type="PackedScene" uid="uid://c2a35msevnk4d" path="res://ecs/components/health_component/health_bar.tscn" id="6_kj085"]
+[ext_resource type="Script" uid="uid://bsefx8rn7ytcj" path="res://ecs/components/select_component.gd" id="7_anbe7"]
+[ext_resource type="Resource" uid="uid://dp77s24onsne7" path="res://scenes/entities/enemies/enemy_orc/template/health_component/health_component.tres" id="8_pube2"]
+[ext_resource type="Script" uid="uid://c1n4jgx6pmhfo" path="res://ecs/components/melee_component.gd" id="8_t6npt"]
+[ext_resource type="Script" uid="uid://btct3ysbbulk0" path="res://ecs/components/nav_path_component.gd" id="10_aq6yu"]
+[ext_resource type="Script" uid="uid://bqbrh6n3im1ii" path="res://ecs/components/skills/melee_skill.gd" id="10_xipnk"]
+[ext_resource type="Resource" uid="uid://dvd2ujdwpvjse" path="res://scenes/entities/enemies/enemy_orc/template/nav_path_component/nav_path_component.tres" id="11_omwyt"]
+[ext_resource type="Resource" uid="uid://bamk53p0opx1i" path="res://scenes/entities/enemies/enemy_orc/template/select_component/select_component.tres" id="14_bhm20"]
+[ext_resource type="Resource" uid="uid://ciaucyxhm6gi5" path="res://scenes/entities/enemies/enemy_orc/template/melee_component/melee_component.tres" id="16_605ti"]
+[ext_resource type="Script" uid="uid://m8kmwv74lfxm" path="res://ecs/components/offset_component.gd" id="17_6j7h8"]
+[ext_resource type="Resource" uid="uid://u1a7ylg566ru" path="res://scenes/entities/enemies/enemy_orc/template/offset_component/offset_component.tres" id="18_kj085"]
+[ext_resource type="Resource" uid="uid://nb7vqgworad2" path="res://scenes/entities/enemies/enemy_orc/template/melee_component/melee_skill/melee_skill.tres" id="19_fdrsx"]
+
+[node name="EnemyOrc" type="Node2D" unique_id=71433118]
+script = ExtResource("1_lv7qq")
+node_config_template = ExtResource("2_kc3w8")
+metadata/_custom_type_script = "uid://dnp44u8703gud"
+
+[node name="InteractPolicyComponent" type="Node2D" parent="." unique_id=1046550319]
+process_mode = 4
+script = ExtResource("3_anbe7")
+config = ExtResource("4_wo6jc")
+metadata/_custom_type_script = "uid://dh6veol4k3e2e"
+
+[node name="AnimatedSpriteComponent" type="Node2D" parent="." unique_id=1813335407]
+show_behind_parent = true
+script = ExtResource("3_rla7y")
+config = ExtResource("4_lv7qq")
+metadata/_custom_type_script = "uid://h0vi2yntn7hg"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AnimatedSpriteComponent" unique_id=814028893]
+position = Vector2(0, -25)
+sprite_frames = ExtResource("4_2yp6p")
+animation = &"idle_left_right"
+
+[node name="HealthComponent" type="Node2D" parent="." unique_id=93345552]
+process_mode = 4
+script = ExtResource("4_6j7h8")
+config = ExtResource("8_pube2")
+metadata/_custom_type_script = "uid://ly8ldtphpxmy"
+
+[node name="HealthBar" parent="HealthComponent" unique_id=179515968 instance=ExtResource("6_kj085")]
+offset_top = -50.999996
+offset_bottom = -45.999996
+scale = Vector2(1.12, 1.1)
+
+[node name="SelectComponent" type="Node2D" parent="." unique_id=274281428]
+process_mode = 4
+script = ExtResource("7_anbe7")
+config = ExtResource("14_bhm20")
+metadata/_custom_type_script = "uid://bsefx8rn7ytcj"
+
+[node name="NavPathComponent" type="Node2D" parent="." unique_id=1202679749]
+process_mode = 4
+script = ExtResource("10_aq6yu")
+config = ExtResource("11_omwyt")
+metadata/_custom_type_script = "uid://btct3ysbbulk0"
+
+[node name="MeleeComponent" type="Node2D" parent="." unique_id=1602314560]
+process_mode = 4
+script = ExtResource("8_t6npt")
+config = ExtResource("16_605ti")
+metadata/_custom_type_script = "uid://c1n4jgx6pmhfo"
+
+[node name="MeleeSkill" type="Node2D" parent="MeleeComponent" unique_id=3191461]
+process_mode = 4
+script = ExtResource("10_xipnk")
+config = ExtResource("19_fdrsx")
+metadata/_custom_type_script = "uid://bqbrh6n3im1ii"
+
+[node name="OffsetComponent" type="Node2D" parent="." unique_id=769936010]
+process_mode = 4
+script = ExtResource("17_6j7h8")
+config = ExtResource("18_kj085")
+metadata/_custom_type_script = "uid://m8kmwv74lfxm"

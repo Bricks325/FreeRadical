@@ -37,7 +37,7 @@ func _show(entity: Entity) -> void:
 
 	var skill_c: SkillComponent = selected_entity.get_node_or_null(StringConstants.SKILL_COMPONENT_NODE_PATH)
 	if skill_c:
-		var first_skill: Skill = skill_c.get_child(0)
+		var first_skill: BaseSkill = skill_c.get_child(0)
 		if first_skill.config.searcher:
 			_create_range_info_circle(skill_range_info_scene, entity)
 
@@ -48,7 +48,7 @@ func _show(entity: Entity) -> void:
 			if not sub_entity_skill_c:
 				continue
 
-			var first_skill: Skill = sub_entity_skill_c.get_child(0)
+			var first_skill: BaseSkill = sub_entity_skill_c.get_child(0)
 			if first_skill.config.searcher:
 				_create_range_info_circle(skill_range_info_scene, sub_entity, entity)
 

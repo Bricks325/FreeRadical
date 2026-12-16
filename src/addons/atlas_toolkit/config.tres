@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="AtlasToolkitConfig" format=3 uid="uid://cbhapexh6yaro"]
+
+[ext_resource type="Script" uid="uid://br6086fwpgjh3" path="res://addons/atlas_toolkit/dock/config.gd" id="1_rgyma"]
+
+[resource]
+script = ExtResource("1_rgyma")
+metadata/_custom_type_script = "uid://br6086fwpgjh3"

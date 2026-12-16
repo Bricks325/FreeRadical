@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="MeleeComponentNodeConfig" format=3 uid="uid://bmu56rhkgu4ce"]
+
+[ext_resource type="Script" uid="uid://8ddntyawc2qb" path="res://classes/facing_offset_sets/horizontal_facing_offset_set.gd" id="1_goudb"]
+[ext_resource type="Resource" uid="uid://dlpsu2cujogxf" path="res://scenes/entities/resources/facing_animation_sets/walk_four_way.tres" id="2_gkerx"]
+[ext_resource type="Script" uid="uid://6lf8t6ie1tdv" path="res://classes/node_configs/components/melee_component_node_config.gd" id="3_xwg8a"]
+
+[sub_resource type="Resource" id="Resource_3cvl5"]
+resource_local_to_scene = true
+script = ExtResource("1_goudb")
+right = Vector2(30.15, 0)
+flip_right_for_left = true
+metadata/_custom_type_script = "uid://8ddntx9wc2qb"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("3_xwg8a")
+speed = 61.0
+motion_animation = ExtResource("2_gkerx")
+block_position_offsets = SubResource("Resource_3cvl5")

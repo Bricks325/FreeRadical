@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="OffsetComponentNodeConfig" format=3 uid="uid://u1a7ylg566ru"]
+
+[ext_resource type="Script" uid="uid://2lrtb66sm36i" path="res://classes/facing_offset_sets/any_facing_offset_set.gd" id="1_as7y7"]
+[ext_resource type="Script" uid="uid://bu5soqtwo6g3p" path="res://classes/node_configs/components/offset_component_node_config.gd" id="2_drjvn"]
+
+[sub_resource type="Resource" id="Resource_mtejl"]
+script = ExtResource("1_as7y7")
+any = Vector2(0, -17.1)
+metadata/_custom_type_script = "uid://2lrtb66sm36i"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("2_drjvn")
+hit_offsets = SubResource("Resource_mtejl")

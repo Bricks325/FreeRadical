@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ModifierComponentNodeConfig" format=3 uid="uid://2rev4xwcmmrq"]
+
+[ext_resource type="Script" uid="uid://ckhydj2qpt5tb" path="res://classes/influences/heal_influence.gd" id="1_dlvjw"]
+[ext_resource type="Script" uid="uid://duorb4sib6dq6" path="res://classes/property_modifier.gd" id="2_rx3i5"]
+[ext_resource type="Script" uid="uid://b1ikhe7vi1sfj" path="res://classes/node_configs/components/modifier_component_node_config.gd" id="3_ktyks"]
+
+[sub_resource type="Resource" id="Resource_6hc10"]
+resource_local_to_scene = true
+script = ExtResource("1_dlvjw")
+metadata/_custom_type_script = "uid://ckhydj2qpt5tb"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("3_ktyks")
+influence_interval = 1.0
+influence = SubResource("Resource_6hc10")

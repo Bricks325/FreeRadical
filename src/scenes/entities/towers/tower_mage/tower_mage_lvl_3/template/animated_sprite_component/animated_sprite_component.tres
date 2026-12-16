@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="AnimatedSpriteComponentNodeConfig" format=3 uid="uid://bil8o0d4xhx53"]
+
+[ext_resource type="Resource" uid="uid://6v7qe326x75" path="res://scenes/entities/resources/facing_animation_sets/idle_any.tres" id="1_afnsa"]
+[ext_resource type="Script" uid="uid://4qeyoce8d6l0" path="res://classes/node_configs/components/animated_sprite_component_node_config.gd" id="2_pf2nx"]
+[ext_resource type="Script" uid="uid://chrh45crbqevl" path="res://classes/facing_animation_sets/any_facing_animation_set.gd" id="3_exm1x"]
+[ext_resource type="Script" uid="uid://qu0synx4c136" path="res://classes/sync_animations_data.gd" id="4_23on3"]
+
+[sub_resource type="Resource" id="Resource_fel6d"]
+resource_local_to_scene = true
+script = ExtResource("3_exm1x")
+any = &"idle"
+metadata/_custom_type_script = "uid://chrh45crbqevl"
+
+[sub_resource type="Resource" id="Resource_13cep"]
+resource_local_to_scene = true
+script = ExtResource("3_exm1x")
+any = &"ranged"
+metadata/_custom_type_script = "uid://chrh45crbqevl"
+
+[sub_resource type="Resource" id="Resource_b80rv"]
+script = ExtResource("4_23on3")
+idle = SubResource("Resource_fel6d")
+ranged = SubResource("Resource_13cep")
+metadata/_custom_type_script = "uid://qu0synx4c136"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("2_pf2nx")
+idle_animation = ExtResource("1_afnsa")
+sync_animations = SubResource("Resource_b80rv")

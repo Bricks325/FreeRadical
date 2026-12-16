@@ -7,12 +7,12 @@
 [ext_resource type="PackedScene" uid="uid://d36nkd3rxi1vp" path="res://controls/track_editor/right_track_tool_bar/right_track_tool_bar_item.tscn" id="7_kgcki"]
 [ext_resource type="PackedScene" uid="uid://2efse8231loj" path="res://controls/track_editor/mouse_tool_bar/mouse_tool_bar.tscn" id="8_aade8"]
 [ext_resource type="Script" uid="uid://hqbnidlrycsn" path="res://controls/external_scroll_container.gd" id="8_alvx0"]
-[ext_resource type="Texture2D" uid="uid://d0tgdchb0pkwl" path="res://assets/dpi_textures/godot_icons/add.svg" id="9_s3r5i"]
+[ext_resource type="Texture2D" uid="uid://d0tgdchb0pkwl" path="res://assets/svgs/godot_icons/add.svg" id="9_s3r5i"]
 [ext_resource type="Script" uid="uid://rbpv7t102lq" path="res://controls/track_editor/track_area/track_area.gd" id="12_s3r5i"]
 [ext_resource type="PackedScene" uid="uid://cu7maip3aa7o2" path="res://controls/track_editor/track_area/ruler/tick.tscn" id="13_aade8"]
 [ext_resource type="Script" uid="uid://cihtddepd1tcq" path="res://controls/track_editor/track_area/track_auto_scroll_container.gd" id="14_aade8"]
 [ext_resource type="Script" uid="uid://cks45aicgm22i" path="res://controls/track_editor/track_area/ruler/ruler.gd" id="15_htmgj"]
-[ext_resource type="Texture2D" uid="uid://dqmwiekh1sjoj" path="res://assets/dpi_textures/godot_icons/viewport_zoom.svg" id="17_rbk2m"]
+[ext_resource type="Texture2D" uid="uid://dqmwiekh1sjoj" path="res://assets/svgs/godot_icons/viewport_zoom.svg" id="17_rbk2m"]
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_alvx0"]
 

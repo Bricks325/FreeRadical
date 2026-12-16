@@ -1,0 +1,76 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://ccswcwnkjwg41"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_pw5us"]
+[ext_resource type="Resource" uid="uid://w7tt6xkqtpis" path="res://scenes/entities/enemies/enemy_goblin/template/interact_policy_component/interact_policy_component.tres" id="2_prk4a"]
+[ext_resource type="Resource" uid="uid://l3kj4jxjl074" path="res://scenes/entities/enemies/enemy_goblin/template/animated_sprite_component/animated_sprite_component.tres" id="3_l3o6c"]
+[ext_resource type="Resource" uid="uid://buel7ygo8boyq" path="res://scenes/entities/enemies/enemy_goblin/template/health_component/health_component.tres" id="4_351wv"]
+[ext_resource type="Resource" uid="uid://cwgk7xj6ota5c" path="res://scenes/entities/enemies/enemy_goblin/template/select_component/select_component.tres" id="5_mp0pc"]
+[ext_resource type="Resource" uid="uid://b4bdkja6fbthr" path="res://scenes/entities/enemies/enemy_goblin/template/nav_path_component/nav_path_component.tres" id="6_74bev"]
+[ext_resource type="Resource" uid="uid://b0hh4h5o82ymd" path="res://scenes/entities/enemies/enemy_goblin/template/melee_component/melee_skill/melee_skill.tres" id="7_0is2k"]
+[ext_resource type="Resource" uid="uid://bmu56rhkgu4ce" path="res://scenes/entities/enemies/enemy_goblin/template/melee_component/melee_component.tres" id="8_vtljp"]
+[ext_resource type="Resource" uid="uid://cuud8fvvgryd0" path="res://scenes/entities/enemies/enemy_goblin/template/offset_component/offset_component.tres" id="9_54b2e"]
+
+[sub_resource type="Resource" id="Resource_83rjb"]
+script = ExtResource("1_pw5us")
+name = "InteractPolicyComponent"
+config = ExtResource("2_prk4a")
+
+[sub_resource type="Resource" id="Resource_vyhix"]
+script = ExtResource("1_pw5us")
+name = "AnimatedSpriteComponent"
+config = ExtResource("3_l3o6c")
+
+[sub_resource type="Resource" id="Resource_ckg32"]
+script = ExtResource("1_pw5us")
+name = "HealthComponent"
+config = ExtResource("4_351wv")
+
+[sub_resource type="Resource" id="Resource_48ucc"]
+script = ExtResource("1_pw5us")
+name = "SelectComponent"
+config = ExtResource("5_mp0pc")
+children = Array[ExtResource("1_pw5us")]([SubResource("Resource_ckg32")])
+children_dict = Dictionary[String, ExtResource("1_pw5us")]({
+"MeleeSkill": SubResource("Resource_ckg32")
+})
+
+[sub_resource type="Resource" id="Resource_db8wd"]
+script = ExtResource("1_pw5us")
+name = "NavPathComponent"
+config = ExtResource("6_74bev")
+children = Array[ExtResource("1_pw5us")]([SubResource("Resource_48ucc")])
+children_dict = Dictionary[String, ExtResource("1_pw5us")]({
+"MeleeSkill": SubResource("Resource_48ucc")
+})
+
+[sub_resource type="Resource" id="Resource_b6jbu"]
+script = ExtResource("1_pw5us")
+name = "MeleeSkill"
+config = ExtResource("7_0is2k")
+
+[sub_resource type="Resource" id="Resource_u81lu"]
+script = ExtResource("1_pw5us")
+name = "MeleeComponent"
+config = ExtResource("8_vtljp")
+children = Array[ExtResource("1_pw5us")]([SubResource("Resource_b6jbu")])
+children_dict = Dictionary[String, ExtResource("1_pw5us")]({
+"MeleeSkill": SubResource("Resource_b6jbu")
+})
+
+[sub_resource type="Resource" id="Resource_5lvyw"]
+script = ExtResource("1_pw5us")
+name = "OffsetComponent"
+config = ExtResource("9_54b2e")
+
+[resource]
+script = ExtResource("1_pw5us")
+children = Array[ExtResource("1_pw5us")]([SubResource("Resource_83rjb"), SubResource("Resource_vyhix"), SubResource("Resource_ckg32"), SubResource("Resource_48ucc"), SubResource("Resource_db8wd"), SubResource("Resource_u81lu"), SubResource("Resource_5lvyw")])
+children_dict = Dictionary[String, ExtResource("1_pw5us")]({
+"AnimatedSpriteComponent": SubResource("Resource_vyhix"),
+"HealthComponent": SubResource("Resource_ckg32"),
+"InteractPolicyComponent": SubResource("Resource_83rjb"),
+"MeleeComponent": SubResource("Resource_u81lu"),
+"NavPathComponent": SubResource("Resource_db8wd"),
+"OffsetComponent": SubResource("Resource_5lvyw"),
+"SelectComponent": SubResource("Resource_48ucc")
+})

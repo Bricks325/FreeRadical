@@ -35,7 +35,7 @@ func _validate_property(property: Dictionary) -> void:
 		"entity_flag_bans":
 			property.hint_string = "mask_check(%s)" % InteractPolicyComponent.EntityFlag
 		"skill_type_bans":
-			property.hint_string = "mask_check(%s)" % Skill.Type
+			property.hint_string = "mask_check(%s)" % BaseSkill.Type
 		"modifier_type_bans":
 			property.hint_string = "mask_check(%s)" % ModifierComponent.Type
 		"aura_type_bans":

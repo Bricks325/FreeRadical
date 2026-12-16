@@ -1,397 +1,289 @@
 {
-    "gui-1.dds": {
-        "atlas_texture": {
-            "button_border_0001": {
-                "quad": [
-                    3,
-                    1583,
-                    264,
-                    107
-                ],
-                "trim": [
-                    0,
-                    7,
-                    8,
-                    0
-                ],
-                "alias": []
-            },
-            "button_border_0002": {
-                "quad": [
-                    3,
-                    1470,
-                    267,
-                    111
-                ],
-                "trim": [
-                    0,
-                    3,
-                    5,
-                    0
-                ],
-                "alias": []
-            },
-            "button_border_large_0001": {
-                "quad": [
-                    3,
-                    1298,
-                    322,
-                    121
-                ],
-                "trim": [
-                    2,
-                    6,
-                    8,
-                    0
-                ],
-                "alias": []
-            },
-            "button_border_large_0002": {
-                "quad": [
-                    3,
-                    1170,
-                    326,
-                    126
-                ],
-                "trim": [
-                    0,
-                    1,
-                    6,
-                    0
-                ],
-                "alias": []
-            },
-            "loading_bar": {
-                "quad": [
-                    3,
-                    1071,
-                    752,
-                    39
-                ],
-                "trim": [
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                "alias": []
-            },
-            "loading_barBg_0001": {
-                "quad": [
-                    3,
-                    3,
-                    1448,
-                    260
-                ],
-                "trim": [
-                    78,
-                    8,
-                    70,
-                    0
-                ],
-                "alias": []
-            },
-            "loading_barBg_0002": {
-                "quad": [
-                    3,
-                    979,
-                    778,
-                    90
-                ],
-                "trim": [
-                    418,
-                    155,
-                    400,
-                    23
-                ],
-                "alias": []
-            },
-            "map_configBtn_0001": {
-                "quad": [
-                    783,
-                    979,
-                    108,
-                    107
-                ],
-                "trim": [
-                    11,
-                    13,
-                    11,
-                    10
-                ],
-                "alias": []
-            },
-            "map_configBtn_0002": {
-                "quad": [
-                    783,
-                    1088,
-                    108,
-                    107
-                ],
-                "trim": [
-                    11,
-                    13,
-                    11,
-                    10
-                ],
-                "alias": []
-            },
-            "map_configBtn_0003": {
-                "quad": [
-                    783,
-                    1197,
-                    105,
-                    105
-                ],
-                "trim": [
-                    13,
-                    14,
-                    12,
-                    11
-                ],
-                "alias": []
-            },
-            "options_bar": {
-                "quad": [
-                    3,
-                    1158,
-                    526,
-                    10
-                ],
-                "trim": [
-                    0,
-                    2,
-                    0,
-                    7
-                ],
-                "alias": []
-            },
-            "options_barBg": {
-                "quad": [
-                    3,
-                    1112,
-                    560,
-                    44
-                ],
-                "trim": [
-                    0,
-                    1,
-                    1,
-                    0
-                ],
-                "alias": []
-            },
-            "options_bg_notxt": {
-                "quad": [
-                    3,
-                    265,
-                    925,
-                    712
-                ],
-                "trim": [
-                    11,
-                    25,
-                    21,
-                    21
-                ],
-                "alias": []
-            },
-            "options_button_bg_0001": {
-                "quad": [
-                    3,
-                    1790,
-                    236,
-                    92
-                ],
-                "trim": [
-                    8,
-                    5,
-                    14,
-                    4
-                ],
-                "alias": []
-            },
-            "options_button_bg_0002": {
-                "quad": [
-                    3,
-                    1884,
-                    236,
-                    92
-                ],
-                "trim": [
-                    8,
-                    5,
-                    14,
-                    4
-                ],
-                "alias": []
-            },
-            "options_comboBox_0001": {
-                "quad": [
-                    3,
-                    1692,
-                    249,
-                    47
-                ],
-                "trim": [
-                    1,
-                    0,
-                    0,
-                    0
-                ],
-                "alias": []
-            },
-            "options_comboBox_0002": {
-                "quad": [
-                    3,
-                    1741,
-                    248,
-                    47
-                ],
-                "trim": [
-                    1,
-                    0,
-                    1,
-                    0
-                ],
-                "alias": []
-            },
-            "options_difArrows_0001": {
-                "quad": [
-                    864,
-                    1340,
-                    22,
-                    34
-                ],
-                "trim": [
-                    7,
-                    3,
-                    10,
-                    2
-                ],
-                "alias": []
-            },
-            "options_difArrows_0002": {
-                "quad": [
-                    864,
-                    1304,
-                    23,
-                    34
-                ],
-                "trim": [
-                    10,
-                    3,
-                    6,
-                    2
-                ],
-                "alias": []
-            },
-            "options_sounds_0001": {
-                "quad": [
-                    783,
-                    1464,
-                    75,
-                    75
-                ],
-                "trim": [
-                    1,
-                    3,
-                    3,
-                    1
-                ],
-                "alias": []
-            },
-            "options_sounds_0002": {
-                "quad": [
-                    783,
-                    1304,
-                    79,
-                    78
-                ],
-                "trim": [
-                    0,
-                    0,
-                    0,
-                    1
-                ],
-                "alias": []
-            },
-            "options_sounds_0003": {
-                "quad": [
-                    783,
-                    1541,
-                    75,
-                    75
-                ],
-                "trim": [
-                    1,
-                    3,
-                    3,
-                    1
-                ],
-                "alias": []
-            },
-            "options_sounds_0004": {
-                "quad": [
-                    783,
-                    1618,
-                    75,
-                    75
-                ],
-                "trim": [
-                    1,
-                    3,
-                    3,
-                    1
-                ],
-                "alias": []
-            },
-            "options_sounds_0005": {
-                "quad": [
-                    783,
-                    1384,
-                    79,
-                    78
-                ],
-                "trim": [
-                    0,
-                    0,
-                    0,
-                    1
-                ],
-                "alias": []
-            },
-            "options_sounds_0006": {
-                "quad": [
-                    783,
-                    1695,
-                    75,
-                    75
-                ],
-                "trim": [
-                    1,
-                    3,
-                    3,
-                    1
-                ],
-                "alias": []
-            },
-            "select_bg": {
-                "quad": [
-                    3,
-                    1421,
-                    274,
-                    47
-                ],
-                "trim": [
-                    1,
-                    2,
-                    1,
-                    1
-                ],
-                "alias": []
-            }
-        },
-        "sprite_frames": {}
-    }
+	"gui_01.png": {
+		"atlas_textures\\setting_panel\\arrow_left.png": {
+			"region": [
+				3906,
+				52,
+				22,
+				34
+			],
+			"margin": [
+				7,
+				3,
+				10,
+				2
+			],
+			"alias": []
+		},
+		"atlas_textures\\setting_panel\\arrow_right.png": {
+			"region": [
+				3881,
+				52,
+				23,
+				34
+			],
+			"margin": [
+				10,
+				3,
+				6,
+				2
+			],
+			"alias": []
+		},
+		"atlas_textures\\setting_panel\\background.png": {
+			"region": [
+				3,
+				3,
+				925,
+				712
+			],
+			"margin": [
+				11,
+				25,
+				21,
+				21
+			],
+			"alias": []
+		},
+		"atlas_textures\\loading_screen\\background.png": {
+			"region": [
+				930,
+				3,
+				1448,
+				260
+			],
+			"margin": [
+				78,
+				8,
+				70,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\setting_panel\\bar_background.png": {
+			"region": [
+				2915,
+				3,
+				560,
+				44
+			],
+			"margin": [
+				0,
+				1,
+				1,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\button.png": {
+			"region": [
+				2649,
+				3,
+				264,
+				107
+			],
+			"margin": [
+				0,
+				7,
+				8,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\button_hover.png": {
+			"region": [
+				2380,
+				3,
+				267,
+				111
+			],
+			"margin": [
+				0,
+				3,
+				5,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\combo_box.png": {
+			"region": [
+				3753,
+				3,
+				249,
+				47
+			],
+			"margin": [
+				1,
+				0,
+				0,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\combo_box_item.png": {
+			"region": [
+				2915,
+				49,
+				248,
+				47
+			],
+			"margin": [
+				1,
+				0,
+				1,
+				0
+			],
+			"alias": []
+		},
+		"atlas_textures\\setting_panel\\music_button.png": {
+			"region": [
+				3573,
+				52,
+				75,
+				75
+			],
+			"margin": [
+				1,
+				3,
+				3,
+				1
+			],
+			"alias": []
+		},
+		"atlas_textures\\setting_panel\\music_button_down.png": {
+			"region": [
+				3650,
+				52,
+				75,
+				75
+			],
+			"margin": [
+				1,
+				3,
+				3,
+				1
+			],
+			"alias": []
+		},
+		"atlas_textures\\setting_panel\\music_button_hover.png": {
+			"region": [
+				4004,
+				3,
+				79,
+				78
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				1
+			],
+			"alias": []
+		},
+		"atlas_textures\\select_bg.png": {
+			"region": [
+				3477,
+				3,
+				274,
+				47
+			],
+			"margin": [
+				1,
+				2,
+				1,
+				1
+			],
+			"alias": []
+		},
+		"atlas_textures\\setting_panel\\setting_button.png": {
+			"region": [
+				3165,
+				49,
+				108,
+				107
+			],
+			"margin": [
+				11,
+				13,
+				11,
+				10
+			],
+			"alias": []
+		},
+		"atlas_textures\\setting_panel\\setting_button_down.png": {
+			"region": [
+				3385,
+				52,
+				105,
+				105
+			],
+			"margin": [
+				13,
+				14,
+				12,
+				11
+			],
+			"alias": []
+		},
+		"atlas_textures\\setting_panel\\setting_button_hover.png": {
+			"region": [
+				3275,
+				49,
+				108,
+				107
+			],
+			"margin": [
+				11,
+				13,
+				11,
+				10
+			],
+			"alias": []
+		},
+		"atlas_textures\\setting_panel\\sound_effect_button.png": {
+			"region": [
+				3727,
+				52,
+				75,
+				75
+			],
+			"margin": [
+				1,
+				3,
+				3,
+				1
+			],
+			"alias": []
+		},
+		"atlas_textures\\setting_panel\\sound_effect_button_down.png": {
+			"region": [
+				3804,
+				52,
+				75,
+				75
+			],
+			"margin": [
+				1,
+				3,
+				3,
+				1
+			],
+			"alias": []
+		},
+		"atlas_textures\\setting_panel\\sound_effect_button_hover.png": {
+			"region": [
+				3492,
+				52,
+				79,
+				78
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				1
+			],
+			"alias": []
+		}
+	}
 }

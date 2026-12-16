@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HealthComponentNodeConfig" format=3 uid="uid://dn1lqep05s6jh"]
+
+[ext_resource type="Resource" uid="uid://cxhlbmb2pn7gv" path="res://scenes/entities/resources/facing_animation_sets/die_horizontal.tres" id="1_fymn2"]
+[ext_resource type="Script" uid="uid://c6i4a1pkbdl48" path="res://classes/node_configs/components/health_component_node_config.gd" id="1_lf2m8"]
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("1_lf2m8")
+hp_max = 120.0
+physical_armor = 30.0
+idle_regen_hp = 14.0
+idle_regen_cooldown = 1.0
+death_animation = ExtResource("1_fymn2")

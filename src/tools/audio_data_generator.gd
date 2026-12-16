@@ -13,7 +13,7 @@ var audio_data: AudioData = null
 func _run() -> void:
 	audio_data = AudioData.new()
 
-	for file: String in FileUtils.get_files_from_nested_directory(AUDIO_ASSETS_DIR_PATH, "*.ogg"):	
+	for file: String in PathUtils.glob(AUDIO_ASSETS_DIR_PATH, "*.ogg"):	
 		var audio_basename: String = file.get_file().get_basename()
 		audio_data.name_to_path_map[audio_basename] = file
 

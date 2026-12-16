@@ -1,0 +1,76 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://dtmeklt75aaau"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_n4ef5"]
+[ext_resource type="Resource" uid="uid://b5cgsjiu358ro" path="res://scenes/entities/enemies/enemy_orc/template/interact_policy_component/interact_policy_component.tres" id="2_p8kde"]
+[ext_resource type="Resource" uid="uid://ds4fmbs7fmwc2" path="res://scenes/entities/enemies/enemy_orc/template/animated_sprite_component/animated_sprite_component.tres" id="3_vchgj"]
+[ext_resource type="Resource" uid="uid://dp77s24onsne7" path="res://scenes/entities/enemies/enemy_orc/template/health_component/health_component.tres" id="4_0wac1"]
+[ext_resource type="Resource" uid="uid://bamk53p0opx1i" path="res://scenes/entities/enemies/enemy_orc/template/select_component/select_component.tres" id="5_j3x7p"]
+[ext_resource type="Resource" uid="uid://dvd2ujdwpvjse" path="res://scenes/entities/enemies/enemy_orc/template/nav_path_component/nav_path_component.tres" id="6_ovmb8"]
+[ext_resource type="Resource" uid="uid://nb7vqgworad2" path="res://scenes/entities/enemies/enemy_orc/template/melee_component/melee_skill/melee_skill.tres" id="7_fk1xn"]
+[ext_resource type="Resource" uid="uid://ciaucyxhm6gi5" path="res://scenes/entities/enemies/enemy_orc/template/melee_component/melee_component.tres" id="8_4n2cs"]
+[ext_resource type="Resource" uid="uid://u1a7ylg566ru" path="res://scenes/entities/enemies/enemy_orc/template/offset_component/offset_component.tres" id="9_53r2n"]
+
+[sub_resource type="Resource" id="Resource_qa6oc"]
+script = ExtResource("1_n4ef5")
+name = "InteractPolicyComponent"
+config = ExtResource("2_p8kde")
+
+[sub_resource type="Resource" id="Resource_02qf5"]
+script = ExtResource("1_n4ef5")
+name = "AnimatedSpriteComponent"
+config = ExtResource("3_vchgj")
+
+[sub_resource type="Resource" id="Resource_p6fg3"]
+script = ExtResource("1_n4ef5")
+name = "HealthComponent"
+config = ExtResource("4_0wac1")
+
+[sub_resource type="Resource" id="Resource_i558w"]
+script = ExtResource("1_n4ef5")
+name = "SelectComponent"
+config = ExtResource("5_j3x7p")
+children = Array[ExtResource("1_n4ef5")]([SubResource("Resource_p6fg3")])
+children_dict = Dictionary[String, ExtResource("1_n4ef5")]({
+"MeleeSkill": SubResource("Resource_p6fg3")
+})
+
+[sub_resource type="Resource" id="Resource_p2eow"]
+script = ExtResource("1_n4ef5")
+name = "NavPathComponent"
+config = ExtResource("6_ovmb8")
+children = Array[ExtResource("1_n4ef5")]([SubResource("Resource_i558w")])
+children_dict = Dictionary[String, ExtResource("1_n4ef5")]({
+"MeleeSkill": SubResource("Resource_i558w")
+})
+
+[sub_resource type="Resource" id="Resource_npb74"]
+script = ExtResource("1_n4ef5")
+name = "MeleeSkill"
+config = ExtResource("7_fk1xn")
+
+[sub_resource type="Resource" id="Resource_mtejl"]
+script = ExtResource("1_n4ef5")
+name = "MeleeComponent"
+config = ExtResource("8_4n2cs")
+children = Array[ExtResource("1_n4ef5")]([SubResource("Resource_npb74")])
+children_dict = Dictionary[String, ExtResource("1_n4ef5")]({
+"MeleeSkill": SubResource("Resource_npb74")
+})
+
+[sub_resource type="Resource" id="Resource_i0dm2"]
+script = ExtResource("1_n4ef5")
+name = "OffsetComponent"
+config = ExtResource("9_53r2n")
+
+[resource]
+script = ExtResource("1_n4ef5")
+children = Array[ExtResource("1_n4ef5")]([SubResource("Resource_qa6oc"), SubResource("Resource_02qf5"), SubResource("Resource_p6fg3"), SubResource("Resource_i558w"), SubResource("Resource_p2eow"), SubResource("Resource_mtejl"), SubResource("Resource_i0dm2")])
+children_dict = Dictionary[String, ExtResource("1_n4ef5")]({
+"AnimatedSpriteComponent": SubResource("Resource_02qf5"),
+"HealthComponent": SubResource("Resource_p6fg3"),
+"InteractPolicyComponent": SubResource("Resource_qa6oc"),
+"MeleeComponent": SubResource("Resource_mtejl"),
+"NavPathComponent": SubResource("Resource_p2eow"),
+"OffsetComponent": SubResource("Resource_i0dm2"),
+"SelectComponent": SubResource("Resource_i558w")
+})

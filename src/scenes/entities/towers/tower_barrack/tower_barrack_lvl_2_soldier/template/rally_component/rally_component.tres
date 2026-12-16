@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RallyComponentNodeConfig" format=3 uid="uid://du0r6eso58xnk"]
+
+[ext_resource type="Script" uid="uid://bmqnty76ueopt" path="res://classes/facing_animation_sets/horizontal_facing_animation_set.gd" id="1_acxsq"]
+[ext_resource type="Script" uid="uid://ichuksmkbcoh" path="res://classes/node_configs/components/rally_component_node_config.gd" id="2_u8u43"]
+
+[sub_resource type="Resource" id="Resource_j2a22"]
+resource_local_to_scene = true
+script = ExtResource("1_acxsq")
+right = &"walk_left_right"
+flip_right_for_left = true
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("2_u8u43")
+speed = 175.0
+can_select_rally = false
+motion_animation = SubResource("Resource_j2a22")

@@ -89,7 +89,7 @@ func draw_influence_range(drawer: CanvasItem, center: Vector2) -> void:
 
 
 func get_value(source: Entity, target: Entity) -> float:
-	if Utils.is_valid_number(value):
+	if CommonUtils.is_valid_number(value):
 		return value
 		
 	match get_value_mode:

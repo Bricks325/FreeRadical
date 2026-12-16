@@ -20,7 +20,7 @@ func _init(p_player_count: int, p_bus: StringName) -> void:
 
 
 func _ready() -> void:
-	players.fill(player_count)
+	players.resize(player_count)
 	for player_index: int in player_count:
 		var sound_player := AudioStreamPlayer.new()
 		add_child(sound_player)

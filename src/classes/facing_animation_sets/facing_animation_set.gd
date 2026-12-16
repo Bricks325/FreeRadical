@@ -2,9 +2,9 @@
 @tool
 extends Resource
 class_name FacingAnimationSet
-## 朝向动画组基类。
+## 朝向动画集合基类。
 ##
-## [FacingAnimationSet] 是所有朝向动画组的基类，用于根据实体看向的方向获取动画名称。
+## [FacingAnimationSet] 是所有朝向动画集合的基类，用于根据中心点到目标点的角度获取动画名称。
 
 
 ## 要播放的精灵/精灵组索引。
@@ -21,4 +21,4 @@ func _init():
 
 ## 根据中心点到目标点的方向返回对应的动画名称。
 @abstract
-func get_animation_name_toward_point(center: Vector2, point: Vector2) -> AnimationData
+func get_animation_name_toward_point(center: Vector2, point: Vector2) -> FacingAnimationResult

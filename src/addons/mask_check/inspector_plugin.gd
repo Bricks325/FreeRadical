@@ -19,7 +19,7 @@ func _parse_property(object: Object, type: Variant.Type, name: String, hint_type
 		
 	var enum_dict: Dictionary = str_to_var(match_hint.get_string(1))
 	
-	var editor_property: MaskCheckEditorProperty = preload("res://addons/mask_check/mask_check_editor_property.tscn").instantiate()
+	var editor_property: MaskCheckEditorProperty = preload("res://addons/mask_check/editor_property.tscn").instantiate()
 	editor_property.setup(enum_dict, name, object)
 	add_property_editor(name, editor_property)
 	

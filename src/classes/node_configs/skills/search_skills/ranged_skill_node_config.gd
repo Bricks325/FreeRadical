@@ -31,7 +31,7 @@ class_name RangedSkillNodeConfig
 ## 循环间隔（秒）。
 @export_custom(PROPERTY_HINT_NONE, "suffix: s") var loop_interval: float = 0.0
 ## 循环的前后摇资源。
-@export var loop_startup_and_recovery: StartupAndRecovery = null
+@export var loop_action_timing: ActionTiming = null
 
 
 func _init() -> void:

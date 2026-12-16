@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://ckh57kgtcsouw"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_onfbd"]
+[ext_resource type="Resource" uid="uid://cwplumvb6bjuj" path="res://scenes/entities/tower_previews/tower_preview_barrack/template/sprite_component/sprite_component.tres" id="2_507fd"]
+
+[sub_resource type="Resource" id="Resource_o7g5v"]
+script = ExtResource("1_onfbd")
+name = "SpriteComponent"
+config = ExtResource("2_507fd")
+
+[resource]
+script = ExtResource("1_onfbd")
+children = Array[ExtResource("1_onfbd")]([SubResource("Resource_o7g5v")])
+children_dict = Dictionary[String, ExtResource("1_onfbd")]({
+"SpriteComponent": SubResource("Resource_o7g5v")
+})

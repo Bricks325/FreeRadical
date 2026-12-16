@@ -32,7 +32,7 @@ class_name BulletComponentNodeConfig
 ## 击中目标的阈值。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var hit_distance: float = 30.0
 ## 击中目标的前后摇资源。
-@export var hit_startup_and_recovery: StartupAndRecovery = null
+@export var hit_action_timing: ActionTiming = null
 ## 击中目标后是否移除子弹实体。
 @export var hit_remove: bool = true
 ## 击中目标时创建的实体场景路径列表。
@@ -40,7 +40,7 @@ class_name BulletComponentNodeConfig
 
 @export_group("Miss")
 ## 未击中目标的前后摇资源。
-@export var miss_startup_and_recovery: StartupAndRecovery = null
+@export var miss_action_timing: ActionTiming = null
 ## 未击中目标时是否移除子弹实体。
 @export var miss_remove: bool = true
 ## 未击中目标时是否也造成影响。

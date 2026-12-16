@@ -69,7 +69,7 @@ window/stretch/aspect="expand"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/atlas_toolkit/plugin.cfg", "res://addons/bbcode_edit.editor/plugin.cfg", "res://addons/debug_menu/plugin.cfg", "res://addons/log/plugin.cfg", "res://addons/mask_check/plugin.cfg", "res://addons/utils/plugin.cfg")
+enabled=PackedStringArray("res://addons/atlas_toolkit/plugin.cfg", "res://addons/bbcode_edit.editor/plugin.cfg", "res://addons/debug_menu/plugin.cfg", "res://addons/mask_check/plugin.cfg")
 
 [file_customization]
 
@@ -81,19 +81,19 @@ folder_colors={
 "res://classes/wave/": "gray",
 "res://controls/": "gray",
 "res://docs/": "purple",
-"res://entities/": "green",
-"res://entities/enemies/": "red",
-"res://entities/towers/": "teal",
 "res://game/": "green",
 "res://game/pathway/": "gray",
 "res://game/range_info/": "gray",
 "res://game/select_menu/": "gray",
 "res://game/ui_canvas_layer/": "gray",
 "res://game/wave_flag/": "gray",
-"res://main/": "gray",
-"res://map/": "green",
-"res://map/flag/": "gray",
-"res://map/map_ui_canvas_layer/": "gray",
+"res://scenes/entities/": "green",
+"res://scenes/entities/enemies/": "red",
+"res://scenes/entities/towers/": "teal",
+"res://scenes/main/": "gray",
+"res://scenes/map/": "green",
+"res://scenes/map/flag/": "gray",
+"res://scenes/map/map_ui_canvas_layer/": "gray",
 "res://tools/": "teal"
 }
 

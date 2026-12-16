@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="RangedSkillNodeConfig" format=3 uid="uid://crk87t4lc47h"]
+
+[ext_resource type="Resource" uid="uid://e2bolu6pgccw" path="res://scenes/entities/towers/tower_mage/skill_basic_recovery_sound.tres" id="1_evia5"]
+[ext_resource type="Script" uid="uid://b203bpqhur2lb" path="res://classes/action_timing.gd" id="2_v10el"]
+[ext_resource type="Script" uid="uid://4kvs678x33m5" path="res://classes/facing_offset_sets/vertical_facing_offset_set.gd" id="3_3ivjw"]
+[ext_resource type="Script" uid="uid://cn6ap4nlr0bnk" path="res://classes/node_configs/skills/search_skills/ranged_skill_node_config.gd" id="4_w74wr"]
+[ext_resource type="Script" uid="uid://4dsevfnug1a1" path="res://classes/searcher.gd" id="5_vsr8q"]
+
+[sub_resource type="Resource" id="Resource_kfbq2"]
+script = ExtResource("2_v10el")
+recovery_audio = ExtResource("1_evia5")
+metadata/_custom_type_script = "uid://b203bpqhur2lb"
+
+[sub_resource type="Resource" id="Resource_c4v6e"]
+script = ExtResource("3_3ivjw")
+up = Vector2(13.05, -34.11)
+down = Vector2(-12.69, -34.47)
+flip_on_left = true
+metadata/_custom_type_script = "uid://4kvs678x33m5"
+
+[sub_resource type="Resource" id="Resource_tuthn"]
+resource_local_to_scene = true
+script = ExtResource("5_vsr8q")
+max_radius = 300.0
+sort_mode = 6
+metadata/_custom_type_script = "uid://4dsevfnug1a1"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("4_w74wr")
+bullet_scene = "uid://bubogx21tfcoe"
+bullet_offsets = SubResource("Resource_c4v6e")
+searcher = SubResource("Resource_tuthn")
+skill_types = 1
+action_timing = SubResource("Resource_kfbq2")
+cooldown = 1.5

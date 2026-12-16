@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://nosygoauf7h"]
+
+[ext_resource type="Script" uid="uid://dnp44u8703gud" path="res://ecs/entity.gd" id="1_ebqo2"]
+[ext_resource type="Resource" uid="uid://beoyl7wku1ssu" path="res://scenes/entities/towers/tower_barrack/tower_barrack_lvl_2_soldier/template/node_config_template.tres" id="2_8nkkc"]
+[ext_resource type="SpriteFrames" path="res://assets/atlas/sprite_frames/towers/tower_barracks_soldier_lvl2.tres" id="2_lp58n"]
+[ext_resource type="Script" uid="uid://dh6veol4k3e2e" path="res://ecs/components/interact_policy_component.gd" id="3_chwhn"]
+[ext_resource type="Script" uid="uid://h0vi2yntn7hg" path="res://ecs/components/animated_sprite_component.gd" id="3_qtubw"]
+[ext_resource type="Resource" uid="uid://d0uibyag1enj4" path="res://scenes/entities/towers/tower_barrack/tower_barrack_lvl_2_soldier/template/interact_policy_component/interact_policy_component.tres" id="4_cduld"]
+[ext_resource type="Script" uid="uid://ly8ldtphpxmy" path="res://ecs/components/health_component/health_component.gd" id="4_chwhn"]
+[ext_resource type="Resource" uid="uid://d4h4p4o4i0w4m" path="res://scenes/entities/towers/tower_barrack/tower_barrack_lvl_2_soldier/template/animated_sprite_component/animated_sprite_component.tres" id="4_ebqo2"]
+[ext_resource type="PackedScene" uid="uid://c2a35msevnk4d" path="res://ecs/components/health_component/health_bar.tscn" id="6_cduld"]
+[ext_resource type="Script" uid="uid://bsefx8rn7ytcj" path="res://ecs/components/select_component.gd" id="7_at354"]
+[ext_resource type="Script" uid="uid://c1n4jgx6pmhfo" path="res://ecs/components/melee_component.gd" id="8_cduld"]
+[ext_resource type="Resource" uid="uid://dn1lqep05s6jh" path="res://scenes/entities/towers/tower_barrack/tower_barrack_lvl_2_soldier/template/health_component/health_component.tres" id="10_k2j22"]
+[ext_resource type="Script" uid="uid://bqbrh6n3im1ii" path="res://ecs/components/skills/melee_skill.gd" id="11_d4630"]
+[ext_resource type="Resource" uid="uid://cqqdlli1sdmiw" path="res://scenes/entities/towers/tower_barrack/tower_barrack_lvl_2_soldier/template/melee_component/melee_component.tres" id="13_0ws4q"]
+[ext_resource type="Script" uid="uid://2keyy5hsydyv" path="res://ecs/components/rally_component.gd" id="14_tc3im"]
+[ext_resource type="Resource" uid="uid://d03nqll0x4p1o" path="res://scenes/entities/towers/tower_barrack/tower_barrack_lvl_2_soldier/template/melee_component/melee_skill/melee_skill.tres" id="17_j2a22"]
+[ext_resource type="Resource" uid="uid://chv4b5h50a1xk" path="res://scenes/entities/towers/tower_barrack/tower_barrack_lvl_2_soldier/template/select_component/select_component.tres" id="20_eycpm"]
+[ext_resource type="Resource" uid="uid://du0r6eso58xnk" path="res://scenes/entities/towers/tower_barrack/tower_barrack_lvl_2_soldier/template/rally_component/rally_component.tres" id="22_02jeu"]
+
+[node name="TowerBarrackLvl2Soldier" type="Node2D" unique_id=1677548747]
+script = ExtResource("1_ebqo2")
+node_config_template = ExtResource("2_8nkkc")
+metadata/_custom_type_script = "uid://dnp44u8703gud"
+
+[node name="InteractPolicyComponent" type="Node2D" parent="." unique_id=569230967]
+process_mode = 4
+script = ExtResource("3_chwhn")
+config = ExtResource("4_cduld")
+metadata/_custom_type_script = "uid://dh6veol4k3e2e"
+
+[node name="AnimatedSpriteComponent" type="Node2D" parent="." unique_id=346788043]
+position = Vector2(0, -34)
+script = ExtResource("3_qtubw")
+config = ExtResource("4_ebqo2")
+metadata/_custom_type_script = "uid://h0vi2yntn7hg"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AnimatedSpriteComponent" unique_id=1889529730]
+sprite_frames = ExtResource("2_lp58n")
+animation = &"idle_left_right"
+
+[node name="HealthComponent" type="Node2D" parent="." unique_id=1744828212]
+process_mode = 4
+script = ExtResource("4_chwhn")
+config = ExtResource("10_k2j22")
+metadata/_custom_type_script = "uid://ly8ldtphpxmy"
+
+[node name="HealthBar" parent="HealthComponent" unique_id=179515968 instance=ExtResource("6_cduld")]
+offset_top = -46.0
+offset_right = 21.0
+offset_bottom = -40.0
+
+[node name="SelectComponent" type="Node2D" parent="." unique_id=507338087]
+process_mode = 4
+script = ExtResource("7_at354")
+config = ExtResource("20_eycpm")
+metadata/_custom_type_script = "uid://bsefx8rn7ytcj"
+
+[node name="MeleeComponent" type="Node2D" parent="." unique_id=668314156]
+process_mode = 4
+script = ExtResource("8_cduld")
+config = ExtResource("13_0ws4q")
+metadata/_custom_type_script = "uid://c1n4jgx6pmhfo"
+
+[node name="MeleeSkill" type="Node2D" parent="MeleeComponent" unique_id=1014449767]
+process_mode = 4
+script = ExtResource("11_d4630")
+config = ExtResource("17_j2a22")
+metadata/_custom_type_script = "uid://bqbrh6n3im1ii"
+
+[node name="RallyComponent" type="Node2D" parent="." unique_id=1216108052]
+process_mode = 4
+script = ExtResource("14_tc3im")
+config = ExtResource("22_02jeu")
+metadata/_custom_type_script = "uid://2keyy5hsydyv"
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="RallyComponent" unique_id=375943738]
+navigation_layers = 2

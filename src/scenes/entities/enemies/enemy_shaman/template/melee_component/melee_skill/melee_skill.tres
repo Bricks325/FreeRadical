@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MeleeSkillNodeConfig" format=3 uid="uid://dgfvhlfviklv2"]
+
+[ext_resource type="Script" uid="uid://be7bvqrqjmin5" path="res://classes/influences/damage_influence.gd" id="1_u4e5j"]
+[ext_resource type="Script" uid="uid://cldoc6ek143w4" path="res://classes/node_configs/skills/melee_skill_node_config.gd" id="2_h2js7"]
+
+[sub_resource type="Resource" id="Resource_7cuwb"]
+resource_local_to_scene = true
+script = ExtResource("1_u4e5j")
+min_value = 3.0
+max_value = 5.0
+metadata/_custom_type_script = "uid://be7bvqrqjmin5"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("2_h2js7")
+influence = SubResource("Resource_7cuwb")
+skill_types = 2

@@ -1,0 +1,58 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://basq75gitlnn4"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_fx78u"]
+[ext_resource type="Resource" uid="uid://cyu06w5111tt4" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/interact_policy_component/interact_policy_component.tres" id="2_6lk4d"]
+[ext_resource type="Resource" uid="uid://bwwum0i25lc4r" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/birth_component/birth_component.tres" id="3_try5m"]
+[ext_resource type="Resource" uid="uid://drjn2yiohoyl6" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/select_component/select_component.tres" id="4_1hiiq"]
+[ext_resource type="Resource" uid="uid://brlxnb8t33by2" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/sprite_component/sprite_component.tres" id="5_3wv4r"]
+[ext_resource type="Resource" uid="uid://d0cl231x0xlqr" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/tower_component/tower_component.tres" id="6_di8e1"]
+[ext_resource type="Resource" uid="uid://dawfxvenud0qp" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/sell_component/sell_component.tres" id="7_wbb8s"]
+[ext_resource type="Resource" uid="uid://muic7m7pj5vt" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/upgrade_component/upgrade_component.tres" id="8_nt2y5"]
+
+[sub_resource type="Resource" id="Resource_j5md5"]
+script = ExtResource("1_fx78u")
+name = "InteractPolicyComponent"
+config = ExtResource("2_6lk4d")
+
+[sub_resource type="Resource" id="Resource_4413m"]
+script = ExtResource("1_fx78u")
+name = "BirthComponent"
+config = ExtResource("3_try5m")
+
+[sub_resource type="Resource" id="Resource_thjw6"]
+script = ExtResource("1_fx78u")
+name = "SelectComponent"
+config = ExtResource("4_1hiiq")
+
+[sub_resource type="Resource" id="Resource_to1ts"]
+script = ExtResource("1_fx78u")
+name = "SpriteComponent"
+config = ExtResource("5_3wv4r")
+
+[sub_resource type="Resource" id="Resource_w524a"]
+script = ExtResource("1_fx78u")
+name = "TowerComponent"
+config = ExtResource("6_di8e1")
+
+[sub_resource type="Resource" id="Resource_01t74"]
+script = ExtResource("1_fx78u")
+name = "SellComponent"
+config = ExtResource("7_wbb8s")
+
+[sub_resource type="Resource" id="Resource_uwc0y"]
+script = ExtResource("1_fx78u")
+name = "UpgradeComponent"
+config = ExtResource("8_nt2y5")
+
+[resource]
+script = ExtResource("1_fx78u")
+children = Array[ExtResource("1_fx78u")]([SubResource("Resource_j5md5"), SubResource("Resource_4413m"), SubResource("Resource_thjw6"), SubResource("Resource_to1ts"), SubResource("Resource_w524a"), SubResource("Resource_01t74"), SubResource("Resource_uwc0y")])
+children_dict = Dictionary[String, ExtResource("1_fx78u")]({
+"BirthComponent": SubResource("Resource_4413m"),
+"InteractPolicyComponent": SubResource("Resource_j5md5"),
+"SelectComponent": SubResource("Resource_thjw6"),
+"SellComponent": SubResource("Resource_01t74"),
+"SpriteComponent": SubResource("Resource_to1ts"),
+"TowerComponent": SubResource("Resource_w524a"),
+"UpgradeComponent": SubResource("Resource_uwc0y")
+})

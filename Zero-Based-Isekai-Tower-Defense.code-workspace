@@ -1,0 +1,67 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "files.exclude": {
+            "**/__pycache__": true,
+            "**/.git": true,
+            "**/.venv": true,
+        },
+        "python.analysis.extraPaths": [
+            "${workspaceFolder}/python_toolkit/.venv/Lib/site-packages"
+        ],
+        "python.testing.unittestArgs": [
+            "-v",
+            "-s",
+            "${workspaceFolder}/python_toolkit/tests",
+            "-p",
+            "*_test.py"
+        ],
+        "python.testing.pytestEnabled": false,
+        "python.testing.unittestEnabled": true,
+        "[python]": {
+            "editor.defaultFormatter": "ms-python.black-formatter",
+            "editor.formatOnSave": true,
+            "editor.codeActionsOnSave": {
+                "source.organizeImports": "explicit"
+            },
+        },
+        "python.analysis.diagnosticMode": "workspace",
+        "isort.args": [
+            "--profile",
+            "black"
+        ],
+        "godotTools.editorPath.godot4": "d:\\Program Files\\Godot\\Godot.exe"
+    },
+    "trae": {
+        "workspaceId": "25297c95021c292ebd9106a0e6824077"
+    },
+    "launch": {
+        "version": "0.2.0",
+        "configurations": [
+            {
+                "name": "Debug Python Toolkit AtlasPacker",
+                "type": "debugpy",
+                "request": "launch",
+                "program": "${workspaceFolder}/python_toolkit/src/python_toolkit/atlas_packer.py",
+                "cwd": "${workspaceFolder}",
+                "python": "${workspaceFolder}/python_toolkit/.venv/Scripts/python.exe",
+                "console": "integratedTerminal"
+            }
+        ]
+    },
+    "extensions": {
+        "recommendations": [
+            "ms-python.black-formatter",
+            "ms-python.vscode-pylance",
+            "ms-python.python",
+            "ms-python.debugpy",
+            "ms-python.isort",
+            "wizhut.uv-vscode",
+            "auxislabs.python-uv-toolkit"
+        ]
+    }
+}

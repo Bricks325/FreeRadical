@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="HealthComponentNodeConfig" format=3 uid="uid://dp77s24onsne7"]
+
+[ext_resource type="Resource" uid="uid://cxhlbmb2pn7gv" path="res://scenes/entities/resources/facing_animation_sets/die_horizontal.tres" id="1_rwlqu"]
+[ext_resource type="Script" uid="uid://b2b214g352w4u" path="res://classes/audio_group.gd" id="2_rnl3o"]
+[ext_resource type="Script" uid="uid://c6i4a1pkbdl48" path="res://classes/node_configs/components/health_component_node_config.gd" id="3_winsk"]
+
+[sub_resource type="Resource" id="Resource_w5ikr"]
+script = ExtResource("2_rnl3o")
+list = PackedStringArray("uid://10nybs8lnqx2")
+metadata/_custom_type_script = "uid://b2b214g352w4u"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("3_winsk")
+hp_max = 80.0
+physical_armor = 30.0
+death_gold = 9.0
+death_animation = ExtResource("1_rwlqu")
+death_audio = SubResource("Resource_w5ikr")

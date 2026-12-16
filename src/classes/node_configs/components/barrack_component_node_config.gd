@@ -47,7 +47,7 @@ class_name BarrackComponentNodeConfig
 		max_soldier_count = v
 		emit_changed()
 ## 生成士兵的前后摇资源。
-@export var spawn_startup_and_recovery: StartupAndRecovery
+@export var spawn_action_timing: ActionTiming
 
 
 func _init() -> void:

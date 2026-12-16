@@ -1,0 +1,58 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://bwbtdvm1v1x76"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_g4poh"]
+[ext_resource type="Resource" uid="uid://rv3j84id6lna" path="res://scenes/entities/enemies/enemy_gargoyle/template/interact_policy_component/interact_policy_component.tres" id="2_836ky"]
+[ext_resource type="Resource" uid="uid://chs73wsflhpst" path="res://scenes/entities/enemies/enemy_gargoyle/template/animated_sprite_component/animated_sprite_component.tres" id="3_7p1e5"]
+[ext_resource type="Resource" uid="uid://dm0vkhl7jciwy" path="res://scenes/entities/enemies/enemy_gargoyle/template/sprite_component/sprite_component.tres" id="4_m81fw"]
+[ext_resource type="Resource" uid="uid://hay8343a7h7e" path="res://scenes/entities/enemies/enemy_gargoyle/template/health_component/health_component.tres" id="5_6xqbx"]
+[ext_resource type="Resource" uid="uid://t2ngm0pt8wbe" path="res://scenes/entities/enemies/enemy_gargoyle/template/select_component/select_component.tres" id="6_0yp22"]
+[ext_resource type="Resource" uid="uid://dmauw547d03np" path="res://scenes/entities/enemies/enemy_gargoyle/template/nav_path_component/nav_path_component.tres" id="7_7kkwu"]
+[ext_resource type="Resource" uid="uid://ci38mjn4ji03q" path="res://scenes/entities/enemies/enemy_gargoyle/template/offset_component/offset_component.tres" id="8_f0jce"]
+
+[sub_resource type="Resource" id="Resource_yotbv"]
+script = ExtResource("1_g4poh")
+name = "InteractPolicyComponent"
+config = ExtResource("2_836ky")
+
+[sub_resource type="Resource" id="Resource_14crd"]
+script = ExtResource("1_g4poh")
+name = "AnimatedSpriteComponent"
+config = ExtResource("3_7p1e5")
+
+[sub_resource type="Resource" id="Resource_axiq0"]
+script = ExtResource("1_g4poh")
+name = "SpriteComponent"
+config = ExtResource("4_m81fw")
+
+[sub_resource type="Resource" id="Resource_d70p5"]
+script = ExtResource("1_g4poh")
+name = "HealthComponent"
+config = ExtResource("5_6xqbx")
+
+[sub_resource type="Resource" id="Resource_gxv4x"]
+script = ExtResource("1_g4poh")
+name = "SelectComponent"
+config = ExtResource("6_0yp22")
+
+[sub_resource type="Resource" id="Resource_t2cu7"]
+script = ExtResource("1_g4poh")
+name = "NavPathComponent"
+config = ExtResource("7_7kkwu")
+
+[sub_resource type="Resource" id="Resource_8knw5"]
+script = ExtResource("1_g4poh")
+name = "OffsetComponent"
+config = ExtResource("8_f0jce")
+
+[resource]
+script = ExtResource("1_g4poh")
+children = Array[ExtResource("1_g4poh")]([SubResource("Resource_yotbv"), SubResource("Resource_14crd"), SubResource("Resource_axiq0"), SubResource("Resource_d70p5"), SubResource("Resource_gxv4x"), SubResource("Resource_t2cu7"), SubResource("Resource_8knw5")])
+children_dict = Dictionary[String, ExtResource("1_g4poh")]({
+"AnimatedSpriteComponent": SubResource("Resource_14crd"),
+"HealthComponent": SubResource("Resource_d70p5"),
+"InteractPolicyComponent": SubResource("Resource_yotbv"),
+"NavPathComponent": SubResource("Resource_t2cu7"),
+"OffsetComponent": SubResource("Resource_8knw5"),
+"SelectComponent": SubResource("Resource_gxv4x"),
+"SpriteComponent": SubResource("Resource_axiq0")
+})

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://i5o5hys3ir5c"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_y8mjn"]
+[ext_resource type="Resource" uid="uid://bhjihe6s614ul" path="res://scenes/entities/spawners/wave_spawner/template/wave_spawner_component/wave_spawner_component.tres" id="2_jpune"]
+
+[sub_resource type="Resource" id="Resource_8hnl1"]
+script = ExtResource("1_y8mjn")
+name = "WaveSpawnerComponent"
+config = ExtResource("2_jpune")
+
+[resource]
+script = ExtResource("1_y8mjn")
+children = Array[ExtResource("1_y8mjn")]([SubResource("Resource_8hnl1")])
+children_dict = Dictionary[String, ExtResource("1_y8mjn")]({
+"WaveSpawnerComponent": SubResource("Resource_8hnl1")
+})

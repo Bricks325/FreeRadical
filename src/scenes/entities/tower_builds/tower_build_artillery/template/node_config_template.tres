@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://b20plg1pfxkue"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_50q5r"]
+[ext_resource type="Resource" uid="uid://dh6m2aybxmis" path="res://scenes/entities/tower_builds/tower_build_artillery/template/birth_component/birth_component.tres" id="2_jdiuj"]
+[ext_resource type="Resource" uid="uid://b18v6oku601hl" path="res://scenes/entities/tower_builds/tower_build_artillery/template/sprite_component/sprite_component.tres" id="3_6rjp0"]
+[ext_resource type="Resource" uid="uid://xxnde7xfumoe" path="res://scenes/entities/tower_builds/tower_build_artillery/template/build_component/build_component.tres" id="4_w5qmc"]
+
+[sub_resource type="Resource" id="Resource_c2js7"]
+script = ExtResource("1_50q5r")
+name = "BirthComponent"
+config = ExtResource("2_jdiuj")
+
+[sub_resource type="Resource" id="Resource_wdcpc"]
+script = ExtResource("1_50q5r")
+name = "SpriteComponent"
+config = ExtResource("3_6rjp0")
+
+[sub_resource type="Resource" id="Resource_3frcn"]
+script = ExtResource("1_50q5r")
+name = "BuildComponent"
+config = ExtResource("4_w5qmc")
+
+[resource]
+script = ExtResource("1_50q5r")
+children = Array[ExtResource("1_50q5r")]([SubResource("Resource_c2js7"), SubResource("Resource_wdcpc"), SubResource("Resource_3frcn")])
+children_dict = Dictionary[String, ExtResource("1_50q5r")]({
+"BirthComponent": SubResource("Resource_c2js7"),
+"BuildComponent": SubResource("Resource_3frcn"),
+"SpriteComponent": SubResource("Resource_wdcpc")
+})

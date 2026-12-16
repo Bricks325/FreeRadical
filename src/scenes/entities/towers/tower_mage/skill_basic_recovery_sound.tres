@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="AudioGroup" format=3 uid="uid://e2bolu6pgccw"]
+
+[ext_resource type="Script" uid="uid://b2b214g352w4u" path="res://classes/audio_group.gd" id="1_2joll"]
+
+[resource]
+script = ExtResource("1_2joll")
+list = PackedStringArray("uid://bd5uqorfvql5t")
+metadata/_custom_type_script = "uid://b2b214g352w4u"

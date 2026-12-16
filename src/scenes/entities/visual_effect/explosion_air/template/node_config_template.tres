@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://bm81ngdyrfyo6"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_mkm3c"]
+[ext_resource type="Resource" uid="uid://b1hcx07pwuoni" path="res://scenes/entities/visual_effect/explosion_air/template/animated_sprite_component/animated_sprite_component.tres" id="2_ski6k"]
+[ext_resource type="Resource" uid="uid://dhhe7lqbeqxqp" path="res://scenes/entities/visual_effect/explosion_air/template/fx_component/fx_component.tres" id="3_bleqd"]
+
+[sub_resource type="Resource" id="Resource_wxpvy"]
+script = ExtResource("1_mkm3c")
+name = "AnimatedSpriteComponent"
+config = ExtResource("2_ski6k")
+
+[sub_resource type="Resource" id="Resource_m3303"]
+script = ExtResource("1_mkm3c")
+name = "FXComponent"
+config = ExtResource("3_bleqd")
+
+[resource]
+script = ExtResource("1_mkm3c")
+children = Array[ExtResource("1_mkm3c")]([SubResource("Resource_wxpvy"), SubResource("Resource_m3303")])
+children_dict = Dictionary[String, ExtResource("1_mkm3c")]({
+"AnimatedSpriteComponent": SubResource("Resource_wxpvy"),
+"FXComponent": SubResource("Resource_m3303")
+})
