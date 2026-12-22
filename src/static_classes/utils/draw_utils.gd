@@ -9,7 +9,7 @@ class_name DrawUtils
 ## 绘制范围圆，包含最小范围和最大范围的填充圆。[br][br]
 ## [param position] 为局部空间位置。[br]
 ## [param width] 为轮廓的宽度。
-static func draw_annulus(
+static func draw_ring(
 		drawer: CanvasItem,
 		position: Vector2,
 		min_radius: float,
@@ -42,7 +42,7 @@ static func draw_annulus(
 ## [param position] 为局部空间位置。[br]
 ## [param color] 为椭圆轮廓与填充的颜色。[br]
 ## [param width] 为椭圆轮廓的宽度。
-static func draw_elliptical_annulus(
+static func draw_elliptical_ring(
 		drawer: CanvasItem,
 		position: Vector2,
 		min_radius: float,

@@ -5,7 +5,7 @@ class_name RangeInfoController
 
 @export_group("Reference")
 @export var skill_range_info_scene: PackedScene
-@export var melee_range_info_scene: PackedScene
+@export var melee_skill_range_info_scene: PackedScene
 @export var barrack_rally_range_info_scene: PackedScene
 
 var selected_entity: Entity = null
@@ -54,7 +54,7 @@ func _show(entity: Entity) -> void:
 
 	var melee_c: MeleeComponent = selected_entity.get_node_or_null(StringConstants.MELEE_COMPONENT_NODE_PATH)
 	if melee_c:
-		_create_range_info_circle(melee_range_info_scene, entity)
+		_create_range_info_circle(melee_skill_range_info_scene, entity)
 
 	var barrack_c: BarrackComponent = selected_entity.get_node_or_null(StringConstants.BARRACK_COMPONENT_NODE_PATH)
 	if barrack_c:
@@ -66,7 +66,7 @@ func _show(entity: Entity) -> void:
 			var soldier: Entity = EntityManager.get_entity_by_id(soldier_ids[0])
 			var soldier_melee_c: MeleeComponent = soldier.get_node_or_null(StringConstants.MELEE_COMPONENT_NODE_PATH)
 			if soldier_melee_c:
-				_create_range_info_circle(melee_range_info_scene, soldier, entity)
+				_create_range_info_circle(melee_skill_range_info_scene, soldier, entity)
 
 	
 func _hide() -> void:

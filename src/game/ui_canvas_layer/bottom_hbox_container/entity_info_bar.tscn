@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://g4ovunr1s3vb"]
 
 [ext_resource type="Script" uid="uid://buh7hjbl847b2" path="res://game/ui_canvas_layer/bottom_hbox_container/entity_info_bar.gd" id="1_1ujae"]
-[ext_resource type="Texture2D" uid="uid://cm0lw62nmv6p" path="res://assets/atlas/atlas_textures/game_gui/base_info_icons_0001.tres" id="3_1bjmh"]
-[ext_resource type="Texture2D" uid="uid://cgb34cvhritqb" path="res://assets/atlas/atlas_textures/game_gui/base_info_icons_0010.tres" id="4_1b7rs"]
-[ext_resource type="Texture2D" uid="uid://01g5f17eor8s" path="res://assets/atlas/atlas_textures/game_gui/base_info_icons_0003.tres" id="5_dpyxj"]
-[ext_resource type="Texture2D" uid="uid://bbaa7opsu308v" path="res://assets/atlas/atlas_textures/game_gui/base_info_icons_0004.tres" id="6_rato6"]
+[ext_resource type="Texture2D" uid="uid://dj4u18mvnqvmk" path="res://assets/atlas/game_gui/atlas_textures/info_bar/icons/damage/melee_skill_physical_damage.tres" id="2_ifdvx"]
+[ext_resource type="Texture2D" uid="uid://dt0vmto2dx78e" path="res://assets/atlas/game_gui/atlas_textures/info_bar/icons/damage/skill_physical_damage.tres" id="3_onu81"]
+[ext_resource type="Texture2D" uid="uid://46rh4s7ghohv" path="res://assets/atlas/game_gui/atlas_textures/info_bar/icons/physical_armor.tres" id="4_m0lmb"]
+[ext_resource type="Texture2D" uid="uid://b2434xucbum8y" path="res://assets/atlas/game_gui/atlas_textures/info_bar/icons/magical_armor.tres" id="5_q4d6p"]
 
 [node name="EntityInfoBar" type="PanelContainer" unique_id=1937124006 node_paths=PackedStringArray("entity_name", "hp_label", "hp_value", "melee_type_icon", "melee_value", "ranged_type_icon", "ranged_value", "physical_armor_icon", "physical_armor_value", "magical_armor_icon", "magical_armor_value")]
 mouse_filter = 2
@@ -12,10 +12,10 @@ script = ExtResource("1_1ujae")
 entity_name = NodePath("MarginContainer/HBoxContainer/EntityName")
 hp_label = NodePath("MarginContainer/HBoxContainer/HpHBoxContainer/Label")
 hp_value = NodePath("MarginContainer/HBoxContainer/HpHBoxContainer/Value")
-melee_type_icon = NodePath("MarginContainer/HBoxContainer/MeleeHBoxContainer/TypeIcon")
-melee_value = NodePath("MarginContainer/HBoxContainer/MeleeHBoxContainer/Value")
-ranged_type_icon = NodePath("MarginContainer/HBoxContainer/RangedHBoxContainer/TypeIcon")
-ranged_value = NodePath("MarginContainer/HBoxContainer/RangedHBoxContainer/Value")
+melee_type_icon = NodePath("MarginContainer/HBoxContainer/MeleeSkillHBoxContainer/DamageTypeIcon")
+melee_value = NodePath("MarginContainer/HBoxContainer/MeleeSkillHBoxContainer/Value")
+ranged_type_icon = NodePath("MarginContainer/HBoxContainer/SkillHBoxContainer/DamageTypeIcon")
+ranged_value = NodePath("MarginContainer/HBoxContainer/SkillHBoxContainer/Value")
 physical_armor_icon = NodePath("MarginContainer/HBoxContainer/PhysicalArmorHBoxContainer/Icon")
 physical_armor_value = NodePath("MarginContainer/HBoxContainer/PhysicalArmorHBoxContainer/Value")
 magical_armor_icon = NodePath("MarginContainer/HBoxContainer/MagicArmorHBoxContainer/Icon")
@@ -50,27 +50,29 @@ text = "血量"
 layout_mode = 2
 text = "100/100"
 
-[node name="MeleeHBoxContainer" type="HBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=195086090]
+[node name="MeleeSkillHBoxContainer" type="HBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=195086090]
 layout_mode = 2
 mouse_filter = 2
 
-[node name="TypeIcon" type="TextureRect" parent="MarginContainer/HBoxContainer/MeleeHBoxContainer" unique_id=2029457686]
+[node name="DamageTypeIcon" type="TextureRect" parent="MarginContainer/HBoxContainer/MeleeSkillHBoxContainer" unique_id=2029457686]
 layout_mode = 2
-texture = ExtResource("3_1bjmh")
+texture = ExtResource("2_ifdvx")
+stretch_mode = 5
 
-[node name="Value" type="Label" parent="MarginContainer/HBoxContainer/MeleeHBoxContainer" unique_id=253791031]
+[node name="Value" type="Label" parent="MarginContainer/HBoxContainer/MeleeSkillHBoxContainer" unique_id=253791031]
 layout_mode = 2
 text = "25-25/1"
 
-[node name="RangedHBoxContainer" type="HBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=1652020457]
+[node name="SkillHBoxContainer" type="HBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=1652020457]
 layout_mode = 2
 mouse_filter = 2
 
-[node name="TypeIcon" type="TextureRect" parent="MarginContainer/HBoxContainer/RangedHBoxContainer" unique_id=1278268678]
+[node name="DamageTypeIcon" type="TextureRect" parent="MarginContainer/HBoxContainer/SkillHBoxContainer" unique_id=1278268678]
 layout_mode = 2
-texture = ExtResource("4_1b7rs")
+texture = ExtResource("3_onu81")
+stretch_mode = 5
 
-[node name="Value" type="Label" parent="MarginContainer/HBoxContainer/RangedHBoxContainer" unique_id=1462066987]
+[node name="Value" type="Label" parent="MarginContainer/HBoxContainer/SkillHBoxContainer" unique_id=1462066987]
 layout_mode = 2
 text = "25-25/1"
 
@@ -80,7 +82,8 @@ mouse_filter = 2
 
 [node name="Icon" type="TextureRect" parent="MarginContainer/HBoxContainer/PhysicalArmorHBoxContainer" unique_id=1144040450]
 layout_mode = 2
-texture = ExtResource("5_dpyxj")
+texture = ExtResource("4_m0lmb")
+stretch_mode = 5
 
 [node name="Value" type="Label" parent="MarginContainer/HBoxContainer/PhysicalArmorHBoxContainer" unique_id=45631269]
 layout_mode = 2
@@ -92,7 +95,8 @@ mouse_filter = 2
 
 [node name="Icon" type="TextureRect" parent="MarginContainer/HBoxContainer/MagicArmorHBoxContainer" unique_id=2084534205]
 layout_mode = 2
-texture = ExtResource("6_rato6")
+texture = ExtResource("5_q4d6p")
+stretch_mode = 5
 
 [node name="Value" type="Label" parent="MarginContainer/HBoxContainer/MagicArmorHBoxContainer" unique_id=1608248264]
 layout_mode = 2

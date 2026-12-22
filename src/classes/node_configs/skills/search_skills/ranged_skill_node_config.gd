@@ -16,9 +16,9 @@ class_name RangedSkillNodeConfig
 @export var bullet_count: int = 1
 ## 子弹初始位置偏移组。
 @export var bullet_offsets: FacingOffsetSet = null:
-	set(v):
-		SignalUtils.reconnect_resource_changed(bullet_offsets, v, emit_changed)
-		bullet_offsets = v
+	set(new_bullet_offsets):
+		SignalUtils.reconnect_resource_changed(bullet_offsets, new_bullet_offsets, emit_changed)
+		bullet_offsets = new_bullet_offsets
 		emit_changed()
 ## 子弹发射的角度范围。
 @export_range(0, 360, 0.1, "radians_as_degrees") var bullet_angle_range: float = 0.0

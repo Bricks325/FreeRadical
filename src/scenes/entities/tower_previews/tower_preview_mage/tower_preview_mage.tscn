@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://dnp44u8703gud" path="res://ecs/entity.gd" id="1_k5hlu"]
 [ext_resource type="Resource" uid="uid://n70ciy7ajthq" path="res://scenes/entities/tower_previews/tower_preview_mage/template/node_config_template.tres" id="2_m60ld"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/towers/tower_preview_mage.tres" id="2_oinjk"]
 [ext_resource type="Script" uid="uid://bsc0okjq4yvxq" path="res://ecs/components/sprite_component.gd" id="4_jt41o"]
 [ext_resource type="Resource" uid="uid://ui33e3fycjcm" path="res://scenes/entities/tower_previews/tower_preview_mage/template/sprite_component/sprite_component.tres" id="4_yi3c8"]
+[ext_resource type="Texture2D" uid="uid://du8r7m8tvamsw" path="res://assets/atlas/game/atlas_textures/towers/tower_mages/level1/upgrade_preview.tres" id="5_gqcp4"]
 
 [node name="TowerPreviewMage" type="Node2D" unique_id=869103732]
 script = ExtResource("1_k5hlu")
@@ -20,4 +20,4 @@ config = ExtResource("4_yi3c8")
 metadata/_custom_type_script = "uid://bsc0okjq4yvxq"
 
 [node name="Sprite2D" type="Sprite2D" parent="SpriteComponent" unique_id=1097269827]
-texture = ExtResource("2_oinjk")
+texture = ExtResource("5_gqcp4")

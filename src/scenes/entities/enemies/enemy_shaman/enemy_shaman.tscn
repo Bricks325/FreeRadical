@@ -4,7 +4,6 @@
 [ext_resource type="Resource" uid="uid://3u4getg4ii6g" path="res://scenes/entities/enemies/enemy_shaman/template/node_config_template.tres" id="2_bpseq"]
 [ext_resource type="Script" uid="uid://dh6veol4k3e2e" path="res://ecs/components/interact_policy_component.gd" id="3_0slfm"]
 [ext_resource type="Script" uid="uid://h0vi2yntn7hg" path="res://ecs/components/animated_sprite_component.gd" id="3_m66c7"]
-[ext_resource type="SpriteFrames" path="res://assets/atlas/sprite_frames/enemies_grass/enemy_shaman.tres" id="4_8umbj"]
 [ext_resource type="Script" uid="uid://ly8ldtphpxmy" path="res://ecs/components/health_component/health_component.gd" id="4_bpseq"]
 [ext_resource type="Resource" uid="uid://c6wjk0osyi5fq" path="res://scenes/entities/enemies/enemy_shaman/template/interact_policy_component/interact_policy_component.tres" id="4_jl727"]
 [ext_resource type="Resource" uid="uid://4553msvkkr2o" path="res://scenes/entities/enemies/enemy_shaman/template/animated_sprite_component/animated_sprite_component.tres" id="4_psm2q"]
@@ -13,6 +12,7 @@
 [ext_resource type="Script" uid="uid://7hja048qjkj0" path="res://ecs/components/skill_component.gd" id="6_t5fix"]
 [ext_resource type="Script" uid="uid://bsefx8rn7ytcj" path="res://ecs/components/select_component.gd" id="7_0slfm"]
 [ext_resource type="Script" uid="uid://d3i11n4j7bnvl" path="res://ecs/components/skills/search_skills/area_skill.gd" id="7_8umbj"]
+[ext_resource type="SpriteFrames" uid="uid://chhjtcyb5sbld" path="res://assets/atlas/enemies_grass/sprite_frames/enemy_shaman.tres" id="7_x0wu0"]
 [ext_resource type="Resource" uid="uid://bq2c37psk0kpq" path="res://scenes/entities/enemies/enemy_shaman/template/health_component/health_component.tres" id="8_hj7yb"]
 [ext_resource type="Script" uid="uid://bqbrh6n3im1ii" path="res://ecs/components/skills/melee_skill.gd" id="8_xr4ln"]
 [ext_resource type="Script" uid="uid://btct3ysbbulk0" path="res://ecs/components/nav_path_component.gd" id="10_inect"]
@@ -44,8 +44,8 @@ metadata/_custom_type_script = "uid://h0vi2yntn7hg"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AnimatedSpriteComponent" unique_id=814028893]
 position = Vector2(0, -36)
-sprite_frames = ExtResource("4_8umbj")
-animation = &"idle_left_right"
+sprite_frames = ExtResource("7_x0wu0")
+animation = &"die_left_right_recovery"
 
 [node name="HealthComponent" type="Node2D" parent="." unique_id=93345552]
 process_mode = 4

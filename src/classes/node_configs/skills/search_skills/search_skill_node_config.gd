@@ -9,7 +9,7 @@ class_name SearchSkillNodeConfig
 
 ## 搜索资源，用于搜索目标。
 @export var searcher: Searcher = null:
-	set(v):
-		SignalUtils.reconnect_resource_changed(searcher, v, emit_changed)
-		searcher = v
+	set(new_searcher):
+		SignalUtils.reconnect_resource_changed(searcher, new_searcher, emit_changed)
+		searcher = new_searcher
 		emit_changed()

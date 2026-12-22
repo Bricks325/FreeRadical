@@ -2,8 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://btvuol38n5gp" path="res://game/select_menu/buttons/select_menu_button.tscn" id="1_nhsmt"]
 [ext_resource type="Script" uid="uid://uv7shkk0kg8m" path="res://game/select_menu/buttons/select_menu_sell_button.gd" id="2_1d3i2"]
-[ext_resource type="Texture2D" uid="uid://dupuqlbqf8o2y" path="res://assets/atlas/atlas_textures/icon/ico_sell_0001.tres" id="3_g5li1"]
-[ext_resource type="Texture2D" uid="uid://b5vnxfs8wc60l" path="res://assets/atlas/atlas_textures/icon/glow_ico_sell.tres" id="4_ydrnq"]
+[ext_resource type="Texture2D" uid="uid://dd2ea4jjpgcn7" path="res://assets/atlas/game_gui/atlas_textures/select_menu/icons/special/sell.tres" id="3_4xmvq"]
+[ext_resource type="Texture2D" uid="uid://tlkoi66caplv" path="res://assets/atlas/game_gui/atlas_textures/select_menu/icons/special/special_boder_rect.tres" id="4_a0o2s"]
 
 [node name="SelectMenuSellButton" unique_id=614263521 instance=ExtResource("1_nhsmt")]
 script = ExtResource("2_1d3i2")
@@ -13,11 +13,7 @@ offset_left = -43.0
 offset_top = -39.5
 offset_right = 43.0
 offset_bottom = 39.5
-icon = ExtResource("3_g5li1")
+icon = ExtResource("3_4xmvq")
 
-[node name="Glow" parent="Button" index="0" unique_id=1711401767]
-offset_left = -42.5
-offset_top = -40.0
-offset_right = 42.5
-offset_bottom = 40.0
-texture = ExtResource("4_ydrnq")
+[node name="Border" parent="." index="1" unique_id=138686185]
+texture = ExtResource("4_a0o2s")

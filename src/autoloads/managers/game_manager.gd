@@ -18,14 +18,14 @@ signal resumed
 var is_paused: bool = false
 ## 金币。
 var cash: float = 0.0:
-	set(v): 
-		cash_changed.emit(v)
-		cash = v
+	set(new_cash): 
+		cash_changed.emit(new_cash)
+		cash = new_cash
 ## 生命。
 var life: int = 20:
-	set(v): 
-		life_changed.emit(v)
-		life = v
+	set(new_life): 
+		life_changed.emit(new_life)
+		life = new_life
 ## 默认塔位场景路径。
 var default_tower_holder: String = ""
 ## 是否战斗中。

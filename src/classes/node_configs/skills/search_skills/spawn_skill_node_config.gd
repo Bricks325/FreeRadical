@@ -10,9 +10,9 @@ class_name SpawnSkillNodeConfig
 @export_file("*.tscn") var spawns: PackedStringArray
 ## 生成的实体初始位置偏移组。
 @export var spawn_offsets: FacingOffsetSet = null:
-	set(v):
-		SignalUtils.reconnect_resource_changed(spawn_offsets, v, emit_changed)
-		spawn_offsets = v
+	set(new_spawn_offsets):
+		SignalUtils.reconnect_resource_changed(spawn_offsets, new_spawn_offsets, emit_changed)
+		spawn_offsets = new_spawn_offsets
 		emit_changed()
 
 

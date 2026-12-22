@@ -5,10 +5,10 @@ class_name WaveSpawnerEntity
 
 ## 波次组。
 @export var wave_group: WaveGroup:
-	set(v):
-		wave_group = v
+	set(new_wave_group):
+		wave_group = new_wave_group
 		if wave_spawner_component:
-			wave_spawner_component.config.wave_group = v
+			wave_spawner_component.config.wave_group = new_wave_group
 		update_configuration_warnings()
 
 @onready var wave_spawner_component: WaveSpawnerComponent = get_node_or_null(StringConstants.WAVE_SPAWNER_COMPONENT_NODE_PATH)

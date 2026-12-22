@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://gp0xhls187yw"]
 
-[ext_resource type="Texture2D" uid="uid://e3hu2io0sbd4" path="res://assets/atlas/atlas_textures/icon/main_icons_0001.tres" id="1_sskkk"]
+[ext_resource type="Texture2D" uid="uid://c8f8ku3aur2cx" path="res://assets/atlas/game_gui/atlas_textures/select_menu/icons/upgrade_border.tres" id="1_rtqys"]
 
 [node name="PlaceHolder" type="TextureRect" unique_id=1573593846]
 offset_right = 109.0
 offset_bottom = 98.0
-texture = ExtResource("1_sskkk")
+texture = ExtResource("1_rtqys")
 
 [node name="Label" type="Label" parent="." unique_id=496434553]
 layout_mode = 1

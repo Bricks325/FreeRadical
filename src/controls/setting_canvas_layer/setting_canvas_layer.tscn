@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d0mqwnwcq1tcj"]
 
 [ext_resource type="Script" uid="uid://cp1kq42gx0l8a" path="res://controls/setting_canvas_layer/setting_canvas_layer.gd" id="1_pakg3"]
-[ext_resource type="Texture2D" uid="uid://d2nvpgfv8w3pt" path="res://assets/atlas/atlas_textures/gui/options_bg_notxt.tres" id="3_edf68"]
+[ext_resource type="Texture2D" uid="uid://c2ddvewpiwu3u" path="res://assets/atlas/gui/atlas_textures/setting_panel/background.tres" id="2_6y0ib"]
 [ext_resource type="PackedScene" uid="uid://dm25o6c1jxrdw" path="res://controls/setting_canvas_layer/labeled_texture_button.tscn" id="4_35fd5"]
 [ext_resource type="Script" uid="uid://bkebmr73wvf80" path="res://controls/setting_canvas_layer/exit_texture_button_label.gd" id="5_mqx7c"]
 [ext_resource type="Script" uid="uid://dqvtc4ao74u28" path="res://controls/setting_canvas_layer/resume_labeled_texture_button.gd" id="6_6vxv8"]
@@ -25,7 +25,7 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("CenterContainer/PausePanel:modulate")
+tracks/0/path = NodePath("CenterContainer/Background:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -37,7 +37,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("CenterContainer/PausePanel:offset_transform_position")
+tracks/1/path = NodePath("CenterContainer/Background:offset_transform_position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -65,7 +65,7 @@ length = 0.3
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("CenterContainer/PausePanel:modulate")
+tracks/0/path = NodePath("CenterContainer/Background:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -77,7 +77,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("CenterContainer/PausePanel:offset_transform_position")
+tracks/1/path = NodePath("CenterContainer/Background:offset_transform_position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -105,7 +105,7 @@ length = 0.3
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("CenterContainer/PausePanel:modulate")
+tracks/0/path = NodePath("CenterContainer/Background:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -117,7 +117,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("CenterContainer/PausePanel:offset_transform_position")
+tracks/1/path = NodePath("CenterContainer/Background:offset_transform_position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -162,12 +162,12 @@ theme_override_styles/panel = SubResource("StyleBoxTexture_lvsak")
 [node name="CenterContainer" type="CenterContainer" parent="PanelContainer" unique_id=1143906173]
 layout_mode = 2
 
-[node name="PausePanel" type="TextureRect" parent="PanelContainer/CenterContainer" unique_id=1684746159]
+[node name="Background" type="TextureRect" parent="PanelContainer/CenterContainer" unique_id=1684746159]
 layout_mode = 2
 offset_transform_enabled = true
-texture = ExtResource("3_edf68")
+texture = ExtResource("2_6y0ib")
 
-[node name="Label" type="Label" parent="PanelContainer/CenterContainer/PausePanel" unique_id=1404439881]
+[node name="Label" type="Label" parent="PanelContainer/CenterContainer/Background" unique_id=1404439881]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -184,7 +184,7 @@ theme_override_colors/font_color = Color(0.9137255, 0.9137255, 0.69803923, 1)
 theme_override_font_sizes/font_size = 48
 text = "设置"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/CenterContainer/PausePanel" unique_id=1870947683]
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/CenterContainer/Background" unique_id=1870947683]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -198,13 +198,13 @@ offset_bottom = 303.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ExitLabeledTextureButton" parent="PanelContainer/CenterContainer/PausePanel/HBoxContainer" unique_id=1893071714 instance=ExtResource("4_35fd5")]
+[node name="ExitLabeledTextureButton" parent="PanelContainer/CenterContainer/Background/HBoxContainer" unique_id=1893071714 instance=ExtResource("4_35fd5")]
 layout_mode = 2
 script = ExtResource("5_mqx7c")
 enterted_scene_path = ""
 text = "退出"
 
-[node name="ResumeLabeledTextureButton" parent="PanelContainer/CenterContainer/PausePanel/HBoxContainer" unique_id=1235633796 node_paths=PackedStringArray("setting_layer") instance=ExtResource("4_35fd5")]
+[node name="ResumeLabeledTextureButton" parent="PanelContainer/CenterContainer/Background/HBoxContainer" unique_id=1235633796 node_paths=PackedStringArray("setting_layer") instance=ExtResource("4_35fd5")]
 layout_mode = 2
 script = ExtResource("6_6vxv8")
 setting_layer = NodePath("../../../../..")

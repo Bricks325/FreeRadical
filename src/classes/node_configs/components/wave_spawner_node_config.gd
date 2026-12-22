@@ -8,8 +8,8 @@ class_name WaveSpawnerComponentNodeConfig
 
 ## 波次组。
 @export var wave_group: WaveGroup = null:
-	set(v):
-		wave_group = v
+	set(new_wave_group):
+		wave_group = new_wave_group
 		emit_changed()
 ## 波次间隔开始时播放的音频。
 @export var wave_timer_start_audio: AudioGroup = null

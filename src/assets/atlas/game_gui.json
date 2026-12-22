@@ -1,139 +1,139 @@
 {
 	"game_gui_01.png": {
-		"atlas_textures\\select_menu\\special_icons\\aim.png": {
+		"atlas_textures\\select_menu\\icons\\special\\aim.png": {
 			"region": [
-				406,
-				894,
-				86,
-				82
+				1549,
+				918,
+				60,
+				58
 			],
 			"margin": [
-				2,
-				3,
-				2,
-				5
+				15,
+				14,
+				30,
+				32
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_mages\\upgrade_icons\\arcane.png": {
+		"atlas_textures\\select_menu\\icons\\tower_mages\\upgrade\\arcane.png": {
 			"region": [
-				3638,
-				761,
-				109,
-				97
+				514,
+				790,
+				80,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				1
+				15,
+				11,
+				29,
+				21
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_mages\\skill_upgrade_icons\\arcane_disintegrate.png": {
+		"atlas_textures\\select_menu\\icons\\tower_mages\\skill_upgrade\\arcane_disintegrate.png": {
 			"region": [
-				252,
-				692,
-				109,
-				101
+				2150,
+				832,
+				78,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				0
+				16,
+				11,
+				31,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_mages\\skill_upgrade_icons\\arcane_teleport.png": {
+		"atlas_textures\\select_menu\\icons\\tower_mages\\skill_upgrade\\arcane_teleport.png": {
 			"region": [
-				363,
-				692,
-				109,
-				101
+				2911,
+				836,
+				78,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				0
+				16,
+				11,
+				31,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\next_wave_button\\arrow.png": {
 			"region": [
-				304,
-				1026,
+				3835,
+				242,
 				28,
 				25
 			],
 			"margin": [
 				30,
 				30,
-				27,
-				30
+				57,
+				60
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_barracks\\upgrade_icons\\barbarian.png": {
+		"atlas_textures\\select_menu\\icons\\tower_barracks\\upgrade\\barbarian.png": {
 			"region": [
-				121,
-				780,
-				109,
-				97
+				2302,
+				806,
+				80,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				1
+				15,
+				11,
+				29,
+				21
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_barracks\\skill_upgrade_icons\\barbarian_dual.png": {
+		"atlas_textures\\select_menu\\icons\\tower_barracks\\skill_upgrade\\barbarian_dual.png": {
 			"region": [
-				696,
-				692,
-				109,
-				101
+				1962,
+				839,
+				78,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				0
+				16,
+				11,
+				31,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_barracks\\skill_upgrade_icons\\barbarian_throwing.png": {
+		"atlas_textures\\select_menu\\icons\\tower_barracks\\skill_upgrade\\barbarian_throwing.png": {
 			"region": [
-				3305,
-				709,
-				109,
-				101
+				1552,
+				839,
+				78,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				0
+				16,
+				11,
+				31,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_barracks\\skill_upgrade_icons\\barbarian_twister.png": {
+		"atlas_textures\\select_menu\\icons\\tower_barracks\\skill_upgrade\\barbarian_twister.png": {
 			"region": [
-				3416,
-				709,
-				109,
-				101
+				1382,
+				840,
+				78,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				0
+				16,
+				11,
+				31,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\info_bar\\base.png": {
 			"region": [
@@ -145,115 +145,115 @@
 			"margin": [
 				18,
 				13,
-				17,
-				0
+				35,
+				13
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_artilleries\\upgrade_icons\\big_bertha.png": {
+		"atlas_textures\\select_menu\\icons\\tower_artilleries\\upgrade\\big_bertha.png": {
 			"region": [
-				232,
-				795,
-				109,
-				97
+				2829,
+				810,
+				80,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				1
+				15,
+				11,
+				29,
+				21
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_artilleries\\skill_upgrade_icons\\big_bertha_cluster.png": {
+		"atlas_textures\\select_menu\\icons\\tower_artilleries\\skill_upgrade\\big_bertha_cluster.png": {
 			"region": [
-				2101,
-				730,
-				109,
-				101
+				3360,
+				843,
+				78,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				0
+				16,
+				11,
+				31,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_artilleries\\skill_upgrade_icons\\big_bertha_missile.png": {
+		"atlas_textures\\select_menu\\icons\\tower_artilleries\\skill_upgrade\\big_bertha_missile.png": {
 			"region": [
-				3936,
-				737,
-				109,
-				101
+				799,
+				844,
+				78,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				0
+				16,
+				11,
+				31,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\next_wave_button\\border.png": {
 			"region": [
-				1857,
-				962,
+				3123,
+				831,
 				71,
 				69
 			],
 			"margin": [
 				7,
 				7,
-				7,
-				9
+				14,
+				16
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\upgrade_icons\\build.png": {
+		"atlas_textures\\select_menu\\icons\\upgrade\\build.png": {
 			"region": [
-				1436,
-				756,
-				109,
-				97
+				87,
+				776,
+				80,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				1
+				15,
+				11,
+				29,
+				21
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\victory_screen\\continue_button_chains.png": {
 			"region": [
-				3360,
-				370,
+				3638,
+				3,
 				267,
 				155
 			],
 			"margin": [
 				9,
 				0,
-				16,
+				25,
 				9
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\info_bar\\info_bar_icons\\cooldown.png": {
+		"atlas_textures\\info_bar\\icons\\cooldown.png": {
 			"region": [
-				880,
-				1001,
+				4059,
+				420,
 				25,
 				28
 			],
 			"margin": [
 				2,
 				1,
-				2,
-				0
+				4,
+				1
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\defeat_screen\\defeat_background.png": {
 			"region": [
@@ -265,1740 +265,1725 @@
 			"margin": [
 				21,
 				32,
-				27,
-				23
+				48,
+				55
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_barracks\\upgrade_icons\\elf.png": {
+		"atlas_textures\\select_menu\\icons\\tower_barracks\\upgrade\\elf.png": {
 			"region": [
-				3,
-				791,
-				109,
-				97
+				3196,
+				808,
+				80,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				1
+				15,
+				11,
+				29,
+				21
 			],
-			"alias": []
-		},
-		"atlas_textures\\info_bar\\info_bar_icons\\damage\\explosion_damage.png": {
-			"region": [
-				155,
-				1023,
-				27,
-				28
-			],
-			"margin": [
-				1,
-				1,
-				1,
-				0
-			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\cursors\\fireball.png": {
 			"region": [
-				2790,
-				668,
+				1800,
+				644,
 				97,
 				121
 			],
 			"margin": [
 				9,
 				7,
-				11,
-				5
+				20,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\power_buttons\\fireball_button.png": {
 			"region": [
-				3087,
-				668,
+				2097,
+				644,
 				107,
 				107
 			],
 			"margin": [
 				5,
 				5,
-				5,
-				5
+				10,
+				10
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\power_buttons\\fireball_button_hover.png": {
 			"region": [
-				3706,
-				646,
+				3656,
+				551,
 				113,
 				113
 			],
 			"margin": [
 				2,
 				2,
-				2,
-				2
+				4,
+				4
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\next_wave_button\\flat.png": {
 			"region": [
-				3475,
-				1006,
+				3491,
+				656,
 				42,
 				37
 			],
 			"margin": [
 				22,
 				25,
-				21,
-				23
+				43,
+				48
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\next_wave_button\\flying_flat.png": {
 			"region": [
-				2100,
-				997,
+				593,
+				920,
 				73,
 				41
 			],
 			"margin": [
 				6,
 				21,
-				6,
-				23
+				12,
+				44
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0001.png": {
 			"region": [
-				3986,
-				840,
+				516,
+				692,
 				101,
 				96
 			],
 			"margin": [
 				21,
 				0,
-				22,
+				43,
 				45
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0001.png": {
 			"region": [
-				3044,
-				876,
+				2805,
+				749,
 				138,
 				59
 			],
 			"margin": [
 				23,
 				42,
-				21,
-				5
+				44,
+				47
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0001.png": {
 			"region": [
-				1006,
-				958,
+				3851,
+				870,
 				79,
 				67
 			],
 			"margin": [
 				9,
 				23,
-				8,
-				19
+				17,
+				42
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0001.png": {
 			"region": [
-				582,
-				967,
+				2230,
+				885,
 				80,
 				61
 			],
 			"margin": [
 				12,
 				25,
-				12,
-				10
+				24,
+				35
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0001.png": {
 			"region": [
-				476,
-				978,
+				2836,
+				889,
 				68,
 				59
 			],
 			"margin": [
 				57,
 				42,
-				57,
-				5
+				114,
+				47
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally_hover\\frame_0001.png": {
 			"region": [
-				1930,
-				989,
+				3692,
+				910,
 				83,
 				44
 			],
 			"margin": [
 				5,
 				6,
-				5,
-				6
+				10,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0001.png": {
 			"region": [
-				3519,
-				1006,
+				829,
+				923,
 				41,
 				37
 			],
 			"margin": [
 				70,
 				53,
-				71,
-				16
+				141,
+				69
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0001.png": {
 			"region": [
-				4041,
-				1013,
+				1801,
+				927,
 				37,
 				39
 			],
 			"margin": [
 				1,
 				11,
-				2,
-				3
+				3,
+				14
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0002.png": {
 			"region": [
-				3561,
-				860,
+				3220,
+				748,
 				143,
 				58
 			],
 			"margin": [
 				20,
 				41,
-				19,
-				7
+				39,
+				48
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0002.png": {
 			"region": [
-				2691,
-				890,
+				2201,
+				753,
 				99,
 				77
 			],
 			"margin": [
 				21,
 				18,
-				24,
-				46
+				45,
+				64
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0002.png": {
 			"region": [
-				3736,
-				921,
+				1084,
+				832,
 				90,
 				68
 			],
 			"margin": [
 				8,
 				22,
-				6,
-				6
+				14,
+				28
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0002.png": {
 			"region": [
-				1558,
-				931,
+				83,
+				855,
 				84,
 				71
 			],
 			"margin": [
 				6,
 				21,
-				6,
-				17
+				12,
+				38
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0002.png": {
 			"region": [
-				2224,
-				979,
+				2377,
+				897,
 				67,
 				59
 			],
 			"margin": [
 				62,
 				42,
-				53,
-				5
+				115,
+				47
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally_hover\\frame_0002.png": {
 			"region": [
-				273,
-				980,
+				2042,
+				902,
 				87,
 				44
 			],
 			"margin": [
 				3,
 				6,
-				3,
-				6
+				6,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0002.png": {
 			"region": [
-				2984,
-				985,
+				3600,
+				696,
 				50,
 				44
 			],
 			"margin": [
 				66,
 				50,
-				66,
-				12
+				132,
+				62
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0002.png": {
 			"region": [
-				3184,
-				1008,
+				2446,
+				925,
 				37,
 				40
 			],
 			"margin": [
 				1,
 				7,
-				2,
-				6
+				3,
+				13
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0003.png": {
 			"region": [
-				908,
-				859,
+				2315,
+				747,
 				148,
 				57
 			],
 			"margin": [
 				18,
 				40,
-				16,
-				9
+				34,
+				49
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0003.png": {
 			"region": [
-				3309,
-				892,
+				1002,
+				756,
 				112,
 				65
 			],
 			"margin": [
 				14,
 				33,
-				18,
-				43
+				32,
+				76
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0003.png": {
 			"region": [
-				218,
-				894,
+				1116,
+				756,
 				98,
 				74
 			],
 			"margin": [
 				2,
 				20,
-				4,
-				2
+				6,
+				22
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0003.png": {
 			"region": [
-				1231,
-				917,
+				1804,
+				767,
 				84,
 				79
 			],
 			"margin": [
 				6,
 				21,
-				6,
-				9
+				12,
+				30
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0003.png": {
 			"region": [
-				193,
-				970,
+				2624,
+				889,
 				78,
 				59
 			],
 			"margin": [
 				56,
 				42,
-				48,
-				5
+				104,
+				47
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally_hover\\frame_0003.png": {
 			"region": [
-				2015,
-				989,
+				2131,
+				911,
 				83,
 				44
 			],
 			"margin": [
 				5,
 				6,
-				5,
-				6
+				10,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0003.png": {
 			"region": [
-				1217,
-				998,
+				3532,
+				782,
 				58,
 				50
 			],
 			"margin": [
 				62,
 				47,
-				62,
-				9
+				124,
+				56
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0003.png": {
 			"region": [
-				1476,
-				1019,
+				1689,
+				930,
 				37,
 				38
 			],
 			"margin": [
 				1,
 				5,
-				2,
-				10
+				3,
+				15
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0004.png": {
 			"region": [
-				1398,
-				855,
+				3763,
+				695,
 				153,
 				61
 			],
 			"margin": [
 				15,
 				38,
-				14,
-				7
+				29,
+				45
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0004.png": {
 			"region": [
-				1553,
-				855,
+				3918,
+				715,
 				120,
 				74
 			],
 			"margin": [
 				10,
 				26,
-				14,
-				41
+				24,
+				67
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0004.png": {
 			"region": [
-				3,
-				890,
+				2097,
+				753,
 				102,
 				77
 			],
 			"margin": [
 				1,
 				18,
-				1,
-				1
+				2,
+				19
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0004.png": {
 			"region": [
-				2320,
-				933,
+				331,
+				860,
 				84,
 				71
 			],
 			"margin": [
 				6,
 				21,
-				6,
-				17
+				12,
+				38
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0004.png": {
 			"region": [
-				1644,
-				958,
+				3932,
+				870,
 				87,
 				59
 			],
 			"margin": [
 				51,
 				42,
-				44,
-				5
+				95,
+				47
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally_hover\\frame_0004.png": {
 			"region": [
-				1087,
-				983,
+				959,
+				902,
 				85,
 				44
 			],
 			"margin": [
 				5,
 				6,
-				3,
-				6
+				8,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0004.png": {
 			"region": [
-				3821,
-				992,
+				3600,
+				917,
 				64,
 				57
 			],
 			"margin": [
 				59,
 				42,
-				59,
-				7
+				118,
+				49
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0004.png": {
 			"region": [
-				3664,
-				1012,
+				2485,
+				925,
 				37,
 				40
 			],
 			"margin": [
 				1,
 				2,
-				2,
-				11
+				3,
+				13
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0005.png": {
 			"region": [
-				1140,
-				756,
+				2544,
+				668,
 				157,
 				68
 			],
 			"margin": [
 				13,
 				34,
-				12,
-				4
+				25,
+				38
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0005.png": {
 			"region": [
-				2022,
-				833,
+				136,
+				692,
 				122,
 				82
 			],
 			"margin": [
 				9,
 				18,
-				13,
-				41
+				22,
+				59
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0005.png": {
 			"region": [
-				2879,
-				890,
+				916,
+				756,
 				84,
 				87
 			],
 			"margin": [
 				6,
 				21,
-				6,
-				1
+				12,
+				22
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0005.png": {
 			"region": [
-				582,
-				894,
+				1470,
+				756,
 				96,
 				71
 			],
 			"margin": [
 				4,
 				21,
-				4,
-				4
+				8,
+				25
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0005.png": {
 			"region": [
-				908,
-				918,
+				619,
+				771,
 				96,
 				68
 			],
 			"margin": [
 				46,
 				34,
-				40,
-				4
+				86,
+				38
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0005.png": {
 			"region": [
-				2700,
-				969,
+				4021,
+				870,
 				69,
 				68
 			],
 			"margin": [
 				57,
 				34,
-				56,
-				4
+				113,
+				38
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally_hover\\frame_0005.png": {
 			"region": [
-				1733,
-				984,
+				1046,
+				902,
 				85,
 				44
 			],
 			"margin": [
 				5,
 				6,
-				3,
-				6
+				8,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0005.png": {
 			"region": [
-				2531,
-				1015,
+				1840,
+				927,
 				37,
 				39
 			],
 			"margin": [
 				1,
 				1,
-				2,
-				13
+				3,
+				14
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0006.png": {
 			"region": [
-				2628,
-				668,
+				3360,
+				469,
 				160,
 				77
 			],
 			"margin": [
 				11,
 				26,
-				11,
-				3
+				22,
+				29
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0006.png": {
 			"region": [
-				3860,
-				840,
+				390,
+				692,
 				124,
 				80
 			],
 			"margin": [
 				8,
 				22,
-				12,
-				39
+				20,
+				61
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0006.png": {
 			"region": [
-				114,
-				879,
+				3092,
+				752,
 				102,
 				77
 			],
 			"margin": [
 				43,
 				26,
-				37,
-				3
+				80,
+				29
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0006.png": {
 			"region": [
-				680,
-				894,
+				1568,
+				756,
 				84,
 				81
 			],
 			"margin": [
 				6,
 				19,
-				6,
-				9
+				12,
+				28
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0006.png": {
 			"region": [
-				3828,
-				922,
+				2058,
+				832,
 				90,
 				68
 			],
 			"margin": [
 				8,
 				22,
-				6,
-				6
+				14,
+				28
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0006.png": {
 			"region": [
-				3043,
-				937,
+				3440,
+				861,
 				73,
 				77
 			],
 			"margin": [
 				55,
 				26,
-				54,
-				3
+				109,
+				29
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally_hover\\frame_0006.png": {
 			"region": [
-				3736,
-				991,
+				2906,
+				915,
 				83,
 				44
 			],
 			"margin": [
 				5,
 				6,
-				5,
-				6
+				10,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0006.png": {
 			"region": [
-				2570,
-				1015,
+				83,
+				928,
 				37,
 				39
 			],
 			"margin": [
 				1,
 				0,
-				2,
+				3,
 				14
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0007.png": {
 			"region": [
-				2101,
-				644,
+				3656,
+				465,
 				164,
 				84
 			],
 			"margin": [
 				9,
 				20,
-				9,
-				2
+				18,
+				22
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0007.png": {
 			"region": [
-				1268,
-				837,
+				260,
+				692,
 				128,
 				78
 			],
 			"margin": [
 				6,
 				25,
-				10,
-				38
+				16,
+				63
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0007.png": {
 			"region": [
-				2582,
-				850,
+				3491,
+				696,
 				107,
 				84
 			],
 			"margin": [
 				41,
 				20,
-				34,
-				2
+				75,
+				22
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0007.png": {
 			"region": [
-				2792,
-				890,
+				829,
+				756,
 				85,
 				86
 			],
 			"margin": [
 				5,
 				14,
-				6,
-				9
+				11,
+				23
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0007.png": {
 			"region": [
-				3507,
-				920,
+				356,
+				774,
 				75,
 				84
 			],
 			"margin": [
 				54,
 				20,
-				53,
-				2
+				107,
+				22
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0007.png": {
 			"region": [
-				107,
-				958,
+				507,
+				869,
 				84,
 				63
 			],
 			"margin": [
 				10,
 				24,
-				10,
-				9
+				20,
+				33
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally_hover\\frame_0007.png": {
 			"region": [
-				2897,
-				985,
+				1462,
+				908,
 				85,
 				44
 			],
 			"margin": [
 				3,
 				6,
-				5,
-				6
+				8,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0007.png": {
 			"region": [
-				3036,
-				1016,
+				122,
+				928,
 				37,
 				39
 			],
 			"margin": [
 				1,
 				0,
-				2,
+				3,
 				14
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0008.png": {
 			"region": [
-				3360,
-				618,
+				3890,
+				370,
 				167,
 				89
 			],
 			"margin": [
 				7,
 				15,
-				8,
-				2
+				15,
+				17
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0008.png": {
 			"region": [
-				2212,
-				826,
+				3220,
+				668,
 				131,
 				78
 			],
 			"margin": [
 				5,
 				25,
-				8,
-				38
+				13,
+				63
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0008.png": {
 			"region": [
-				2345,
-				842,
+				3976,
+				278,
 				111,
 				89
 			],
 			"margin": [
 				40,
 				15,
-				31,
-				2
+				71,
+				17
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0008.png": {
 			"region": [
-				318,
-				894,
+				1216,
+				756,
 				86,
 				84
 			],
 			"margin": [
 				4,
 				10,
-				6,
-				15
+				10,
+				25
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0008.png": {
 			"region": [
-				2146,
-				906,
+				1654,
+				756,
 				76,
 				89
 			],
 			"margin": [
 				53,
 				15,
-				53,
-				2
+				106,
+				17
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0008.png": {
 			"region": [
-				3920,
-				938,
+				1712,
+				864,
 				87,
 				64
 			],
 			"margin": [
 				8,
 				24,
-				9,
-				8
+				17,
+				32
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally_hover\\frame_0008.png": {
 			"region": [
-				907,
-				988,
+				2991,
+				910,
 				85,
 				44
 			],
 			"margin": [
 				3,
 				6,
-				5,
-				6
+				8,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0008.png": {
 			"region": [
-				3075,
-				1016,
+				1253,
+				930,
 				37,
 				39
 			],
 			"margin": [
 				1,
 				0,
-				2,
+				3,
 				14
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0009.png": {
 			"region": [
-				3809,
-				551,
+				3717,
+				370,
 				171,
 				93
 			],
 			"margin": [
 				5,
 				11,
-				6,
-				2
+				11,
+				13
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0009.png": {
 			"region": [
-				3446,
-				823,
+				2977,
+				668,
 				113,
 				93
 			],
 			"margin": [
 				40,
 				11,
-				29,
-				2
+				69,
+				13
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0009.png": {
 			"region": [
-				1769,
-				831,
+				3,
+				692,
 				131,
 				78
 			],
 			"margin": [
 				5,
 				25,
-				8,
-				38
+				13,
+				63
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0009.png": {
 			"region": [
-				1675,
-				855,
+				743,
+				692,
 				84,
 				101
 			],
 			"margin": [
 				4,
 				7,
-				8,
-				1
+				12,
+				8
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0009.png": {
 			"region": [
-				2965,
-				890,
+				1304,
+				756,
 				76,
 				93
 			],
 			"margin": [
 				53,
 				11,
-				53,
-				2
+				106,
+				13
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0009.png": {
 			"region": [
-				2458,
-				921,
+				4001,
+				545,
 				90,
 				69
 			],
 			"margin": [
 				6,
 				22,
-				8,
-				5
+				14,
+				27
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally_hover\\frame_0009.png": {
 			"region": [
-				2406,
-				992,
+				3515,
+				917,
 				83,
 				44
 			],
 			"margin": [
 				5,
 				6,
-				5,
-				6
+				10,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0009.png": {
 			"region": [
-				1515,
-				1019,
+				1728,
+				930,
 				37,
 				38
 			],
 			"margin": [
 				1,
 				1,
-				2,
-				14
+				3,
+				15
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0010.png": {
 			"region": [
-				3809,
-				452,
+				3360,
+				370,
 				173,
 				97
 			],
 			"margin": [
 				4,
 				7,
-				5,
-				2
+				9,
+				9
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0010.png": {
 			"region": [
-				3,
-				692,
+				2315,
+				644,
 				116,
 				97
 			],
 			"margin": [
 				39,
 				7,
-				27,
-				2
+				66,
+				9
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0010.png": {
 			"region": [
-				1299,
-				756,
+				2703,
+				668,
 				135,
 				79
 			],
 			"margin": [
 				4,
 				25,
-				5,
-				37
+				9,
+				62
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0010.png": {
 			"region": [
-				1902,
-				863,
+				3365,
+				744,
 				83,
 				97
 			],
 			"margin": [
 				5,
 				5,
-				8,
-				7
+				13,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0010.png": {
 			"region": [
-				1058,
-				859,
+				2465,
+				747,
 				75,
 				97
 			],
 			"margin": [
 				53,
 				7,
-				54,
-				2
+				107,
+				9
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0010.png": {
 			"region": [
-				2224,
-				906,
+				3763,
+				758,
 				94,
 				71
 			],
 			"margin": [
 				5,
 				21,
-				5,
-				4
+				10,
+				25
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally_hover\\frame_0010.png": {
 			"region": [
-				1389,
-				989,
+				3078,
+				910,
 				85,
 				44
 			],
 			"margin": [
 				3,
 				6,
-				5,
-				6
+				8,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0010.png": {
 			"region": [
-				1638,
-				1019,
+				3932,
+				931,
 				37,
 				38
 			],
 			"margin": [
 				1,
 				2,
-				2,
-				13
+				3,
+				15
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0011.png": {
 			"region": [
-				3529,
-				645,
+				3360,
+				581,
 				175,
 				73
 			],
 			"margin": [
 				3,
 				31,
-				4,
-				2
+				7,
+				33
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0011.png": {
 			"region": [
-				3309,
-				812,
+				2840,
+				668,
 				135,
 				78
 			],
 			"margin": [
 				4,
 				26,
-				5,
-				37
+				9,
+				63
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0011.png": {
 			"region": [
-				787,
-				859,
+				2544,
+				738,
 				119,
 				73
 			],
 			"margin": [
 				38,
 				31,
-				25,
-				2
+				63,
+				33
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0011.png": {
 			"region": [
-				1135,
-				910,
+				2945,
+				763,
 				94,
 				71
 			],
 			"margin": [
 				5,
 				21,
-				5,
-				4
+				10,
+				25
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0011.png": {
 			"region": [
-				3423,
-				918,
+				3,
+				772,
 				82,
 				79
 			],
 			"margin": [
 				6,
 				21,
-				8,
-				9
+				14,
+				30
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0011.png": {
 			"region": [
-				4009,
-				938,
+				1884,
+				863,
 				74,
 				73
 			],
 			"margin": [
 				54,
 				31,
-				54,
-				2
+				108,
+				33
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0011.png": {
 			"region": [
-				1317,
-				1013,
+				1611,
+				926,
 				37,
 				40
 			],
 			"margin": [
 				1,
 				3,
-				2,
-				10
+				3,
+				13
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0012.png": {
 			"region": [
-				2267,
-				644,
+				3822,
+				545,
 				177,
 				77
 			],
 			"margin": [
 				2,
 				26,
-				3,
-				3
+				5,
+				29
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0012.png": {
 			"region": [
-				2458,
-				842,
+				619,
+				692,
 				122,
 				77
 			],
 			"margin": [
 				36,
 				26,
-				24,
-				3
+				60,
+				29
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0012.png": {
 			"region": [
-				1761,
-				911,
+				3600,
+				765,
 				94,
 				71
 			],
 			"margin": [
 				5,
 				21,
-				5,
-				4
+				10,
+				25
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0012.png": {
 			"region": [
-				3584,
-				920,
+				433,
+				774,
 				79,
 				79
 			],
 			"margin": [
 				8,
 				17,
-				9,
-				13
+				17,
+				30
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0012.png": {
 			"region": [
-				2550,
-				936,
+				169,
+				855,
 				74,
 				77
 			],
 			"margin": [
 				54,
 				26,
-				54,
-				3
+				108,
+				29
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0012.png": {
 			"region": [
-				2293,
-				1006,
+				4059,
+				369,
 				32,
 				49
 			],
 			"margin": [
 				64,
 				26,
-				48,
-				66
+				112,
+				92
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0012.png": {
 			"region": [
-				4002,
-				1013,
+				1650,
+				926,
 				37,
 				40
 			],
 			"margin": [
 				1,
 				6,
-				2,
-				7
+				3,
+				13
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0013.png": {
 			"region": [
-				1800,
-				644,
+				3890,
+				461,
 				178,
 				82
 			],
 			"margin": [
 				1,
 				21,
-				3,
-				3
+				4,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0013.png": {
 			"region": [
-				1140,
-				826,
+				3092,
+				668,
 				126,
 				82
 			],
 			"margin": [
 				34,
 				21,
-				22,
-				3
+				56,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0013.png": {
 			"region": [
-				3184,
-				911,
+				1732,
+				767,
 				70,
 				95
 			],
 			"margin": [
 				9,
 				13,
-				17,
-				1
+				26,
+				14
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0013.png": {
 			"region": [
-				1987,
-				917,
+				1962,
+				767,
 				94,
 				70
 			],
 			"margin": [
 				5,
 				21,
-				5,
-				5
+				10,
+				26
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0013.png": {
 			"region": [
-				766,
-				934,
+				433,
+				855,
 				72,
 				82
 			],
 			"margin": [
 				55,
 				21,
-				55,
-				3
+				110,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0013.png": {
 			"region": [
-				3118,
-				1007,
+				872,
+				924,
 				31,
 				48
 			],
 			"margin": [
 				64,
 				27,
-				49,
-				66
+				113,
+				93
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0013.png": {
 			"region": [
-				765,
-				1018,
+				1292,
+				930,
 				37,
 				39
 			],
 			"margin": [
 				1,
 				9,
-				2,
-				5
+				3,
+				14
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0014.png": {
 			"region": [
-				3542,
-				557,
+				3876,
+				190,
 				179,
 				86
 			],
 			"margin": [
 				1,
 				17,
-				2,
-				3
+				3,
+				20
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0014.png": {
 			"region": [
-				121,
-				692,
+				3360,
+				656,
 				129,
 				86
 			],
 			"margin": [
 				31,
 				17,
-				22,
-				3
+				53,
+				20
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0014.png": {
 			"region": [
-				1317,
-				917,
+				1890,
+				767,
 				70,
 				94
 			],
 			"margin": [
 				12,
 				10,
-				14,
-				5
+				26,
+				15
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\error\\frame_0014.png": {
 			"region": [
-				1389,
-				918,
+				260,
+				772,
 				94,
 				69
 			],
 			"margin": [
 				5,
 				21,
-				5,
-				6
+				10,
+				27
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0014.png": {
 			"region": [
-				1485,
-				931,
+				3778,
+				831,
 				71,
 				86
 			],
 			"margin": [
 				56,
 				17,
-				55,
-				3
+				111,
+				20
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0014.png": {
 			"region": [
-				729,
-				977,
+				4057,
+				190,
 				34,
 				48
 			],
 			"margin": [
 				64,
 				27,
-				46,
-				66
+				110,
+				93
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\next_wave_coin\\jump\\frame_0014.png": {
 			"region": [
-				1677,
-				1019,
+				3971,
+				931,
 				37,
 				38
 			],
 			"margin": [
 				1,
 				13,
-				2,
-				2
+				3,
+				15
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0015.png": {
 			"region": [
-				3360,
-				527,
+				3535,
+				370,
 				180,
 				89
 			],
@@ -2006,74 +1991,74 @@
 				0,
 				13,
 				2,
-				4
+				17
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0015.png": {
 			"region": [
-				3936,
-				646,
+				3953,
+				624,
 				133,
 				89
 			],
 			"margin": [
 				28,
 				13,
-				21,
-				4
+				49,
+				17
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0015.png": {
 			"region": [
-				3665,
-				921,
+				2384,
+				806,
 				69,
 				89
 			],
 			"margin": [
 				57,
 				13,
-				56,
-				4
+				113,
+				17
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0015.png": {
 			"region": [
-				2771,
-				978,
+				2535,
+				892,
 				58,
 				69
 			],
 			"margin": [
 				26,
 				31,
-				12,
-				9
+				38,
+				40
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0015.png": {
 			"region": [
-				546,
-				978,
+				245,
+				922,
 				34,
 				48
 			],
 			"margin": [
 				64,
 				27,
-				46,
-				66
+				110,
+				93
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars3_victory\\frame_0016.png": {
 			"region": [
-				2446,
-				668,
+				3771,
+				624,
 				180,
 				69
 			],
@@ -2081,22 +2066,22 @@
 				0,
 				32,
 				2,
-				5
+				37
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars2_victory\\frame_0016.png": {
 			"region": [
-				3706,
-				860,
+				2665,
+				749,
 				138,
 				59
 			],
 			"margin": [
 				23,
 				42,
-				21,
-				5
+				44,
+				47
 			],
 			"aliases": [
 				"sprite_frames\\stars\\stars2_victory\\frame_0017.png",
@@ -2106,31 +2091,31 @@
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0016.png": {
 			"region": [
-				2083,
-				917,
+				2704,
+				889,
 				60,
 				69
 			],
 			"margin": [
 				26,
 				27,
-				10,
-				13
+				36,
+				40
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\stars\\stars1_victory\\frame_0016.png": {
 			"region": [
-				406,
-				978,
+				2766,
+				889,
 				68,
 				59
 			],
 			"margin": [
 				57,
 				42,
-				57,
-				5
+				114,
+				47
 			],
 			"aliases": [
 				"sprite_frames\\stars\\stars1_victory\\frame_0017.png",
@@ -2140,338 +2125,338 @@
 		},
 		"sprite_frames\\cursor\\rally\\frame_0016.png": {
 			"region": [
-				2491,
-				992,
+				3771,
+				551,
 				38,
 				50
 			],
 			"margin": [
 				64,
 				25,
-				42,
-				66
+				106,
+				91
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0017.png": {
 			"region": [
-				3118,
-				937,
+				4023,
+				791,
 				62,
 				68
 			],
 			"margin": [
 				25,
 				23,
-				9,
-				18
+				34,
+				41
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0017.png": {
 			"region": [
-				2175,
-				997,
+				4040,
+				715,
 				38,
 				50
 			],
 			"margin": [
 				64,
 				25,
-				42,
-				66
+				106,
+				91
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0018.png": {
 			"region": [
-				664,
-				977,
+				2312,
+				885,
 				63,
 				66
 			],
 			"margin": [
 				24,
 				21,
-				9,
-				22
+				33,
+				43
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0018.png": {
 			"region": [
-				1277,
-				998,
+				3041,
+				763,
 				38,
 				50
 			],
 			"margin": [
 				64,
 				25,
-				42,
-				66
+				106,
+				91
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0019.png": {
 			"region": [
-				840,
-				934,
+				3822,
+				465,
 				65,
 				65
 			],
 			"margin": [
 				22,
 				18,
-				9,
-				26
+				31,
+				44
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0019.png": {
 			"region": [
-				840,
-				1001,
+				2624,
+				813,
 				38,
 				50
 			],
 			"margin": [
 				64,
 				25,
-				42,
-				66
+				106,
+				91
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0020.png": {
 			"region": [
-				2831,
-				979,
+				3696,
+				765,
 				64,
 				61
 			],
 			"margin": [
 				22,
 				17,
-				10,
-				31
+				32,
+				48
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0020.png": {
 			"region": [
-				2327,
-				1006,
+				3380,
+				922,
 				32,
 				49
 			],
 			"margin": [
 				64,
 				26,
-				48,
-				66
+				112,
+				92
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0021.png": {
 			"region": [
-				2361,
-				1006,
+				795,
+				923,
 				32,
 				49
 			],
 			"margin": [
 				64,
 				26,
-				48,
-				66
+				112,
+				92
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0021.png": {
 			"region": [
-				77,
-				1023,
+				3638,
+				242,
 				38,
 				29
 			],
 			"margin": [
 				46,
 				45,
-				12,
-				35
+				58,
+				80
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0022.png": {
 			"region": [
-				3151,
-				1007,
+				905,
+				924,
 				31,
 				48
 			],
 			"margin": [
 				64,
 				27,
-				49,
-				66
+				113,
+				93
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0022.png": {
 			"region": [
-				117,
-				1023,
+				3678,
+				242,
 				36,
 				27
 			],
 			"margin": [
 				46,
 				43,
-				14,
-				39
+				60,
+				82
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0023.png": {
 			"region": [
-				1820,
-				984,
+				281,
+				922,
 				34,
 				48
 			],
 			"margin": [
 				64,
 				27,
-				46,
-				66
+				110,
+				93
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\upgrade_visual_effect\\upgrade\\frame_0023.png": {
 			"region": [
-				3562,
-				1006,
+				4070,
+				450,
 				13,
 				11
 			],
 			"margin": [
 				66,
 				53,
-				17,
-				45
+				83,
+				98
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0024.png": {
 			"region": [
-				3966,
-				1004,
+				3344,
+				922,
 				34,
 				48
 			],
 			"margin": [
 				64,
 				27,
-				46,
-				66
+				110,
+				93
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0025.png": {
 			"region": [
-				3584,
-				1001,
+				2991,
+				836,
 				38,
 				50
 			],
 			"margin": [
 				64,
 				25,
-				42,
-				66
+				106,
+				91
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0026.png": {
 			"region": [
-				3624,
-				1001,
+				959,
+				845,
 				38,
 				50
 			],
 			"margin": [
 				64,
 				25,
-				42,
-				66
+				106,
+				91
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0027.png": {
 			"region": [
-				1558,
-				1004,
+				1133,
+				902,
 				38,
 				50
 			],
 			"margin": [
 				64,
 				25,
-				42,
-				66
+				106,
+				91
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0028.png": {
 			"region": [
-				1598,
-				1004,
+				1173,
+				921,
 				38,
 				49
 			],
 			"margin": [
 				64,
 				25,
-				42,
-				67
+				106,
+				92
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0029.png": {
 			"region": [
-				3887,
-				1004,
+				1213,
+				921,
 				38,
 				49
 			],
 			"margin": [
 				64,
 				25,
-				42,
-				67
+				106,
+				92
 			],
-			"alias": []
+			"aliases": []
 		},
 		"sprite_frames\\cursor\\rally\\frame_0030.png": {
 			"region": [
-				3927,
-				1004,
+				2058,
+				767,
 				37,
 				49
 			],
 			"margin": [
 				65,
 				25,
-				42,
-				67
+				107,
+				92
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\info_bar\\info_bar_icons\\health.png": {
+		"atlas_textures\\info_bar\\icons\\health.png": {
 			"region": [
-				273,
-				1026,
+				3804,
+				242,
 				29,
 				25
 			],
@@ -2479,314 +2464,284 @@
 				0,
 				2,
 				0,
-				2
+				4
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\hub\\hero_portrait.png": {
 			"region": [
-				3629,
-				370,
+				3907,
+				3,
 				178,
 				185
 			],
 			"margin": [
 				7,
 				3,
-				6,
-				0
+				13,
+				3
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\hub\\hero_portrait_selected.png": {
 			"region": [
-				1980,
-				644,
+				3535,
+				461,
 				119,
 				118
 			],
 			"margin": [
 				36,
 				27,
-				36,
-				43
+				72,
+				70
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\info_bar\\info_bar_icons\\life_cost.png": {
+		"atlas_textures\\info_bar\\icons\\life_cost.png": {
 			"region": [
-				729,
-				1027,
+				3360,
+				548,
 				27,
 				25
 			],
 			"margin": [
 				1,
 				2,
-				1,
-				2
+				2,
+				4
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\upgrade_icons\\locked.png": {
+		"atlas_textures\\select_menu\\icons\\upgrade\\locked.png": {
 			"region": [
-				1547,
-				756,
-				109,
-				97
+				169,
+				776,
+				80,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				1
+				15,
+				11,
+				29,
+				21
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\info_bar\\info_bar_icons\\magical_armor.png": {
+		"atlas_textures\\info_bar\\icons\\magical_armor.png": {
 			"region": [
-				3703,
-				1012,
+				3876,
+				160,
 				27,
 				28
 			],
 			"margin": [
 				1,
 				1,
-				1,
-				0
-			],
-			"alias": []
-		},
-		"atlas_textures\\info_bar\\info_bar_icons\\damage\\magical_damage.png": {
-			"region": [
-				994,
-				1027,
-				24,
-				28
-			],
-			"margin": [
-				3,
-				1,
 				2,
-				0
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_archers\\upgrade_icons\\musketeer.png": {
-			"region": [
-				565,
-				795,
-				109,
-				97
-			],
-			"margin": [
-				0,
-				0,
-				0,
 				1
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_archers\\skill_upgrade_icons\\musketeer_shrapnel.png": {
+		"atlas_textures\\info_bar\\icons\\damage\\melee_skill_physical_damage.png": {
 			"region": [
-				2600,
-				747,
-				109,
-				101
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				0
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_archers\\skill_upgrade_icons\\musketeer_sniper.png": {
-			"region": [
-				807,
-				756,
-				109,
-				101
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				0
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_barracks\\upgrade_icons\\paladin.png": {
-			"region": [
-				2711,
-				791,
-				109,
-				97
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				1
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_barracks\\skill_upgrade_icons\\paladin_healing.png": {
-			"region": [
-				3527,
-				720,
-				109,
-				101
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				0
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_barracks\\skill_upgrade_icons\\paladin_holystrike.png": {
-			"region": [
-				2267,
-				723,
-				109,
-				101
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				0
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_barracks\\skill_upgrade_icons\\paladin_shield.png": {
-			"region": [
-				1800,
-				728,
-				109,
-				101
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				0
-			],
-			"alias": []
-		},
-		"atlas_textures\\hub\\pause_button.png": {
-			"region": [
-				3,
-				969,
-				72,
-				67
-			],
-			"margin": [
-				4,
-				2,
-				3,
-				2
-			],
-			"alias": []
-		},
-		"atlas_textures\\hub\\pause_button_hover.png": {
-			"region": [
-				2626,
-				969,
-				72,
-				67
-			],
-			"margin": [
-				4,
-				2,
-				3,
-				2
-			],
-			"alias": []
-		},
-		"atlas_textures\\info_bar\\info_bar_icons\\physical_armor.png": {
-			"region": [
-				1356,
-				1013,
-				27,
-				28
-			],
-			"margin": [
-				1,
-				1,
-				1,
-				0
-			],
-			"alias": []
-		},
-		"atlas_textures\\info_bar\\info_bar_icons\\damage\\physical_damage.png": {
-			"region": [
-				1046,
-				1027,
+				3468,
+				548,
 				22,
 				27
 			],
 			"margin": [
 				4,
 				1,
-				3,
+				7,
+				2
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\tower_archers\\upgrade\\musketeer.png": {
+			"region": [
+				1470,
+				829,
+				80,
+				77
+			],
+			"margin": [
+				15,
+				11,
+				29,
+				21
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\tower_archers\\skill_upgrade\\musketeer_shrapnel.png": {
+			"region": [
+				1632,
+				847,
+				78,
+				77
+			],
+			"margin": [
+				16,
+				11,
+				31,
+				24
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\tower_archers\\skill_upgrade\\musketeer_sniper.png": {
+			"region": [
+				1804,
+				848,
+				78,
+				77
+			],
+			"margin": [
+				16,
+				11,
+				31,
+				24
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\tower_barracks\\upgrade\\paladin.png": {
+			"region": [
+				3278,
+				808,
+				80,
+				77
+			],
+			"margin": [
+				15,
+				11,
+				29,
+				21
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\tower_barracks\\skill_upgrade\\paladin_healing.png": {
+			"region": [
+				596,
+				841,
+				78,
+				77
+			],
+			"margin": [
+				16,
+				11,
+				31,
+				24
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\tower_barracks\\skill_upgrade\\paladin_holystrike.png": {
+			"region": [
+				1176,
+				842,
+				78,
+				77
+			],
+			"margin": [
+				16,
+				11,
+				31,
+				24
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\tower_barracks\\skill_upgrade\\paladin_shield.png": {
+			"region": [
+				251,
+				843,
+				78,
+				77
+			],
+			"margin": [
+				16,
+				11,
+				31,
+				24
+			],
+			"aliases": []
+		},
+		"atlas_textures\\hub\\pause_button.png": {
+			"region": [
+				3196,
+				887,
+				72,
+				67
+			],
+			"margin": [
+				4,
+				2,
+				7,
+				4
+			],
+			"aliases": []
+		},
+		"atlas_textures\\hub\\pause_button_hover.png": {
+			"region": [
+				3270,
+				887,
+				72,
+				67
+			],
+			"margin": [
+				4,
+				2,
+				7,
+				4
+			],
+			"aliases": []
+		},
+		"atlas_textures\\info_bar\\icons\\physical_armor.png": {
+			"region": [
+				3716,
+				242,
+				27,
+				28
+			],
+			"margin": [
+				1,
+				1,
+				2,
 				1
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\select_menu\\price_tag.png": {
 			"region": [
-				3408,
-				999,
+				2230,
+				832,
 				65,
 				40
 			],
 			"margin": [
 				1,
 				0,
-				1,
+				2,
 				1
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\special_icons\\rally.png": {
+		"atlas_textures\\select_menu\\icons\\special\\rally.png": {
 			"region": [
-				494,
-				894,
-				86,
-				82
+				1960,
+				918,
+				60,
+				58
 			],
 			"margin": [
-				2,
-				3,
-				2,
-				5
+				15,
+				14,
+				30,
+				32
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_archers\\upgrade_icons\\rander.png": {
+		"atlas_textures\\info_bar\\icons\\range.png": {
 			"region": [
-				676,
-				795,
-				109,
-				97
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				1
-			],
-			"alias": []
-		},
-		"atlas_textures\\info_bar\\info_bar_icons\\range.png": {
-			"region": [
-				804,
-				1018,
+				3745,
+				242,
 				28,
 				27
 			],
@@ -2794,159 +2749,159 @@
 				0,
 				1,
 				1,
-				1
+				2
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\info_bar\\info_bar_icons\\damage\\ranged_damage.png": {
+		"atlas_textures\\select_menu\\icons\\tower_archers\\upgrade\\ranger.png": {
 			"region": [
-				3223,
-				1008,
+				3696,
+				831,
+				80,
+				77
+			],
+			"margin": [
+				15,
+				11,
 				29,
-				29
+				21
 			],
-			"margin": [
-				0,
-				0,
-				0,
-				0
-			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_archers\\skill_upgrade_icons\\ranger_poison.png": {
+		"atlas_textures\\select_menu\\icons\\tower_archers\\skill_upgrade\\ranger_poison.png": {
 			"region": [
-				918,
-				756,
-				109,
-				101
+				1256,
+				851,
+				78,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				0
+				16,
+				11,
+				31,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_archers\\skill_upgrade_icons\\ranger_thorn.png": {
+		"atlas_textures\\select_menu\\icons\\tower_archers\\skill_upgrade\\ranger_thorn.png": {
 			"region": [
-				1029,
-				756,
-				109,
-				101
+				3,
+				853,
+				78,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				0
+				16,
+				11,
+				31,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\power_buttons\\ready_door_left.png": {
 			"region": [
-				1174,
-				983,
+				752,
+				874,
 				41,
 				83
 			],
 			"margin": [
 				17,
 				17,
-				59,
-				17
+				76,
+				34
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\power_buttons\\ready_door_right.png": {
 			"region": [
-				362,
-				980,
+				1336,
+				851,
 				42,
 				83
 			],
 			"margin": [
 				58,
 				17,
-				17,
-				17
+				75,
+				34
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\cursors\\reinforce.png": {
 			"region": [
-				2889,
-				668,
+				1899,
+				644,
 				97,
 				121
 			],
 			"margin": [
 				9,
 				7,
-				11,
-				5
+				20,
+				12
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\power_buttons\\reinforce_button.png": {
 			"region": [
-				3196,
-				668,
+				2206,
+				644,
 				107,
 				107
 			],
 			"margin": [
 				5,
 				5,
-				5,
-				5
+				10,
+				10
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\power_buttons\\reinforce_button_hover.png": {
 			"region": [
-				3821,
-				646,
+				3537,
+				581,
 				113,
 				113
 			],
 			"margin": [
 				2,
 				2,
-				2,
-				2
+				4,
+				4
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\info_bar\\info_bar_icons\\respawn_time.png": {
+		"atlas_textures\\info_bar\\icons\\respawn_time.png": {
 			"region": [
-				334,
-				1026,
+				3389,
+				548,
 				25,
 				27
 			],
 			"margin": [
 				2,
 				1,
-				2,
-				1
+				4,
+				2
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\victory_screen\\restart_button_chains.png": {
 			"region": [
-				3809,
-				370,
+				3638,
+				160,
 				236,
 				80
 			],
 			"margin": [
 				26,
 				0,
-				30,
+				56,
 				5
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\select_menu\\ring.png": {
 			"region": [
@@ -2958,30 +2913,180 @@
 			"margin": [
 				1,
 				2,
+				2,
+				3
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\tower_barracks\\upgrade\\sasquatch.png": {
+			"region": [
+				2665,
+				810,
+				80,
+				77
+			],
+			"margin": [
+				15,
+				11,
+				29,
+				21
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\special\\sell.png": {
+			"region": [
+				1380,
+				919,
+				56,
+				55
+			],
+			"margin": [
+				9,
+				7,
+				18,
+				12
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\special\\sell_locked.png": {
+			"region": [
+				3777,
+				919,
+				56,
+				55
+			],
+			"margin": [
+				9,
+				7,
+				18,
+				12
+			],
+			"aliases": []
+		},
+		"atlas_textures\\info_bar\\icons\\damage\\skill_explosion_damage.png": {
+			"region": [
+				3775,
+				242,
+				27,
+				28
+			],
+			"margin": [
 				1,
+				1,
+				2,
 				1
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_barracks\\upgrade_icons\\sasquash.png": {
+		"atlas_textures\\info_bar\\icons\\damage\\skill_magical_damage.png": {
 			"region": [
-				2822,
+				3416,
+				548,
+				24,
+				28
+			],
+			"margin": [
+				3,
+				1,
+				5,
+				1
+			],
+			"aliases": []
+		},
+		"atlas_textures\\info_bar\\icons\\damage\\skill_physical_damage.png": {
+			"region": [
+				4057,
+				240,
+				29,
+				29
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				0
+			],
+			"aliases": []
+		},
+		"atlas_textures\\info_bar\\icons\\damage\\skill_true_damage.png": {
+			"region": [
+				3442,
+				548,
+				24,
+				25
+			],
+			"margin": [
+				3,
+				3,
+				5,
+				4
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\tower_mages\\upgrade\\sorcerer.png": {
+			"region": [
+				3859,
 				791,
-				109,
-				97
+				80,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				1
+				15,
+				11,
+				29,
+				21
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\special_icons\\sell.png": {
+		"atlas_textures\\select_menu\\icons\\tower_mages\\skill_upgrade\\sorcerer_elemental.png": {
 			"region": [
-				3256,
-				959,
+				3532,
+				838,
+				78,
+				77
+			],
+			"margin": [
+				16,
+				11,
+				31,
+				24
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\tower_mages\\skill_upgrade\\sorcerer_polymorph.png": {
+			"region": [
+				3612,
+				838,
+				78,
+				77
+			],
+			"margin": [
+				16,
+				11,
+				31,
+				24
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\special\\special_boder_circle.png": {
+			"region": [
+				1382,
+				756,
+				86,
+				82
+			],
+			"margin": [
+				2,
+				3,
+				4,
+				8
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\special\\special_boder_rect.png": {
+			"region": [
+				676,
+				874,
 				74,
 				67
 			],
@@ -2991,127 +3096,67 @@
 				0,
 				0
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\special_icons\\sell_locked.png": {
+		"atlas_textures\\select_menu\\icons\\tower_mages\\upgrade\\sunray.png": {
 			"region": [
-				3332,
-				959,
-				74,
-				67
+				3941,
+				791,
+				80,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				0
+				15,
+				11,
+				29,
+				21
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_mages\\upgrade_icons\\sorcerer.png": {
+		"atlas_textures\\select_menu\\icons\\tower_artilleries\\upgrade\\tesla.png": {
 			"region": [
-				3749,
-				761,
-				109,
-				97
+				2542,
+				813,
+				80,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				1
+				15,
+				11,
+				29,
+				21
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_mages\\skill_upgrade_icons\\sorcerer_elemental.png": {
+		"atlas_textures\\select_menu\\icons\\tower_artilleries\\skill_upgrade\\tesla_bolt.png": {
 			"region": [
-				474,
-				692,
-				109,
-				101
+				879,
+				845,
+				78,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				0
+				16,
+				11,
+				31,
+				24
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_mages\\skill_upgrade_icons\\sorcerer_polymorph.png": {
+		"atlas_textures\\select_menu\\icons\\tower_artilleries\\skill_upgrade\\tesla_overcharge.png": {
 			"region": [
-				585,
-				692,
-				109,
-				101
+				2455,
+				846,
+				78,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				0
+				16,
+				11,
+				31,
+				24
 			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_mages\\upgrade_icons\\sunray.png": {
-			"region": [
-				1911,
-				764,
-				109,
-				97
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				1
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_artilleries\\upgrade_icons\\tesla.png": {
-			"region": [
-				343,
-				795,
-				109,
-				97
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				1
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_artilleries\\skill_upgrade_icons\\tesla_bolt.png": {
-			"region": [
-				2378,
-				739,
-				109,
-				101
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				0
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_artilleries\\skill_upgrade_icons\\tesla_overcharge.png": {
-			"region": [
-				2489,
-				739,
-				109,
-				101
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				0
-			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\hub\\top_left.png": {
 			"region": [
@@ -3123,105 +3168,105 @@
 			"margin": [
 				41,
 				0,
-				41,
+				82,
 				5
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\cursors\\tower_mage_sunray_ray_skill.png": {
 			"region": [
-				2988,
-				668,
+				1998,
+				644,
 				97,
 				121
 			],
 			"margin": [
 				9,
 				7,
+				20,
+				12
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\upgrade\\upgrade.png": {
+			"region": [
+				3450,
+				782,
+				80,
+				77
+			],
+			"margin": [
+				15,
 				11,
-				5
+				29,
+				21
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\info_bar\\info_bar_icons\\damage\\true_damage.png": {
+		"atlas_textures\\select_menu\\icons\\tower_mages\\upgrade\\upgrade.png": {
 			"region": [
-				1020,
-				1027,
-				24,
-				25
-			],
-			"margin": [
-				3,
-				3,
-				2,
-				1
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\upgrade_icons\\upgrade.png": {
-			"region": [
-				1658,
-				756,
-				109,
-				97
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				1
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_mages\\upgrade_icons\\upgrade.png": {
-			"region": [
-				3087,
-				777,
-				109,
-				97
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				1
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_barracks\\upgrade_icons\\upgrade.png": {
-			"region": [
-				2933,
-				791,
-				109,
-				97
-			],
-			"margin": [
-				0,
-				0,
-				0,
-				1
-			],
-			"alias": []
-		},
-		"atlas_textures\\select_menu\\tower_artilleries\\upgrade_icons\\upgrade.png": {
-			"region": [
-				454,
+				717,
 				795,
-				109,
-				97
+				80,
+				77
 			],
 			"margin": [
-				0,
-				0,
-				0,
-				1
+				15,
+				11,
+				29,
+				21
 			],
-			"alias": []
+			"aliases": []
 		},
-		"atlas_textures\\select_menu\\tower_archers\\upgrade_icons\\upgrade.png": {
+		"atlas_textures\\select_menu\\icons\\tower_barracks\\upgrade\\upgrade.png": {
 			"region": [
-				3198,
-				812,
+				2747,
+				810,
+				80,
+				77
+			],
+			"margin": [
+				15,
+				11,
+				29,
+				21
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\tower_artilleries\\upgrade\\upgrade.png": {
+			"region": [
+				1002,
+				823,
+				80,
+				77
+			],
+			"margin": [
+				15,
+				11,
+				29,
+				21
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\tower_archers\\upgrade\\upgrade.png": {
+			"region": [
+				3041,
+				831,
+				80,
+				77
+			],
+			"margin": [
+				15,
+				11,
+				29,
+				21
+			],
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\upgrade_border.png": {
+			"region": [
+				3652,
+				666,
 				109,
 				97
 			],
@@ -3231,7 +3276,22 @@
 				0,
 				1
 			],
-			"alias": []
+			"aliases": []
+		},
+		"atlas_textures\\select_menu\\icons\\upgrade_skill_border.png": {
+			"region": [
+				2433,
+				644,
+				109,
+				101
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				0
+			],
+			"aliases": []
 		},
 		"atlas_textures\\victory_screen\\victory_badges_campaign.png": {
 			"region": [
@@ -3243,10 +3303,10 @@
 			"margin": [
 				11,
 				49,
-				21,
-				27
+				32,
+				76
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\victory_screen\\victory_badges_heroic.png": {
 			"region": [
@@ -3259,9 +3319,9 @@
 				0,
 				48,
 				20,
-				24
+				72
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\victory_screen\\victory_badges_iron.png": {
 			"region": [
@@ -3273,10 +3333,10 @@
 			"margin": [
 				12,
 				5,
-				21,
-				23
+				33,
+				28
 			],
-			"alias": []
+			"aliases": []
 		}
 	}
 }

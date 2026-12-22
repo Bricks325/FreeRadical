@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="AtlasToolkitSpriteFramesDataAnimationData" format=3 uid="uid://yviekclw7xjd"]
+
+[ext_resource type="Script" uid="uid://cjd4iew6x14ax" path="res://addons/atlas_toolkit/animation_data.gd" id="1_cx0ds"]
+
+[resource]
+script = ExtResource("1_cx0ds")
+loop_mode = 1
+metadata/_custom_type_script = "uid://cjd4iew6x14ax"

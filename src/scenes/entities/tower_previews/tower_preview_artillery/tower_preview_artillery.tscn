@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://dnp44u8703gud" path="res://ecs/entity.gd" id="1_3ndva"]
 [ext_resource type="Resource" uid="uid://cqqdcvhlsh5t6" path="res://scenes/entities/tower_previews/tower_preview_artillery/template/node_config_template.tres" id="2_c3aho"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/towers/tower_preview_artillery.tres" id="2_cly38"]
 [ext_resource type="Script" uid="uid://bsc0okjq4yvxq" path="res://ecs/components/sprite_component.gd" id="4_i6hgr"]
 [ext_resource type="Resource" uid="uid://c2gke7tllhka3" path="res://scenes/entities/tower_previews/tower_preview_artillery/template/sprite_component/sprite_component.tres" id="4_neq2q"]
+[ext_resource type="Texture2D" uid="uid://8fxrb5ybfekn" path="res://assets/atlas/game/atlas_textures/towers/tower_artilleries/level1/upgrade_preview.tres" id="5_js0ro"]
 
 [node name="TowerPreviewArtillery" type="Node2D" unique_id=869103732]
 script = ExtResource("1_3ndva")
@@ -20,4 +20,4 @@ config = ExtResource("4_neq2q")
 metadata/_custom_type_script = "uid://bsc0okjq4yvxq"
 
 [node name="Sprite2D" type="Sprite2D" parent="SpriteComponent" unique_id=1097269827]
-texture = ExtResource("2_cly38")
+texture = ExtResource("5_js0ro")

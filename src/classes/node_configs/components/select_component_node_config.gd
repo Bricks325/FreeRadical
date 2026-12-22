@@ -8,13 +8,13 @@ class_name SelectComponentNodeConfig
 
 ## 选择矩形大小。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var select_rect := Rect2(-16, -16, 32, 32):
-	set(v):
-		select_rect = v
+	set(new_select_rect):
+		select_rect = new_select_rect
 		emit_changed()
 ## 是否可以选择。
 @export var can_select: bool = true:
-	set(v):
-		can_select = v
+	set(new_can_select):
+		can_select = new_can_select
 		emit_changed()
 
 ## 信息栏类型。
@@ -25,6 +25,6 @@ class_name SelectComponentNodeConfig
 @export_custom(PROPERTY_HINT_GROUP_ENABLE, "") var select_menu_enabled: bool = false
 ## 选择菜单偏移。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var select_menu_offset := Vector2.ZERO:
-	set(v):
-		select_menu_offset = v
+	set(new_select_menu_offset):
+		select_menu_offset = new_select_menu_offset
 		emit_changed()

@@ -10,18 +10,18 @@ class_name ExternalScrollContainer
 	#region 导出属性
 ## 绑定的水平滚动条。
 @export var h_scroll_bar: HScrollBar:
-	set(v):
-		SignalUtils.reconnect_signal(h_scroll_bar, v, "value_changed", _on_h_scroll_bar_value_changed)
-		h_scroll_bar = v
+	set(new_h_scroll_bar):
+		SignalUtils.reconnect_signal(h_scroll_bar, new_h_scroll_bar, "value_changed", _on_h_scroll_bar_value_changed)
+		h_scroll_bar = new_h_scroll_bar
 		_refresh_scroll_bar_max_values()
 		_refresh_scroll_bar_pages()
 		horizontal_scroll = -h_scroll_bar.value
 		update_configuration_warnings()
 ## 绑定的垂直滚动条。
 @export var v_scroll_bar: VScrollBar:
-	set(v):
-		SignalUtils.reconnect_signal(v_scroll_bar, v, "value_changed", _on_v_scroll_bar_value_changed)
-		v_scroll_bar = v
+	set(new_v_scroll_bar):
+		SignalUtils.reconnect_signal(v_scroll_bar, new_v_scroll_bar, "value_changed", _on_v_scroll_bar_value_changed)
+		v_scroll_bar = new_v_scroll_bar
 		_refresh_scroll_bar_max_values()
 		_refresh_scroll_bar_pages()
 		vertical_scroll = -v_scroll_bar.value
@@ -32,16 +32,16 @@ class_name ExternalScrollContainer
 @export var vertical_scroll: float = 0.0
 ## 是否自动调整大小以适应子控件，启用后请通过 [member custom_maximum_size] 来限制滚动容器大小。
 @export var auto_adjust_size: bool = false:
-	set(v):
-		auto_adjust_size = v
+	set(new_auto_adjust_size):
+		auto_adjust_size = new_auto_adjust_size
 		update_minimum_size()
 	#endregion
 
 ## 第一个子项引用。
 @onready var first_child: Control = get_child(0) if get_child_count() > 0 else null:
-	set(v):
-		SignalUtils.reconnect_signal(first_child, v, "resized", _on_first_child_resized)
-		first_child = v
+	set(new_first_child):
+		SignalUtils.reconnect_signal(first_child, new_first_child, "resized", _on_first_child_resized)
+		first_child = new_first_child
 		update_configuration_warnings()
 #endregion
 

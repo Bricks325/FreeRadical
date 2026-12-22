@@ -40,19 +40,19 @@ enum SearchFlag {
 
 ## 搜索中心偏移量。
 @export var center_offsets: FacingOffsetSet = null:
-	set(v):
-		SignalUtils.reconnect_resource_changed(center_offsets, v, emit_changed)
-		center_offsets = v
+	set(new_center_offsets):
+		SignalUtils.reconnect_resource_changed(center_offsets, new_center_offsets, emit_changed)
+		center_offsets = new_center_offsets
 		emit_changed()
 ## 搜索最小半径。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var min_radius: float = 0.0:
-	set(v):
-		min_radius = v
+	set(new_min_radius):
+		min_radius = new_min_radius
 		emit_changed()
 ## 搜索最大半径。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var max_radius: float = 0.0:
-	set(v):
-		max_radius = v
+	set(new_max_radius):
+		max_radius = new_max_radius
 		emit_changed()
 ## 最大搜索目标数量，-1 表示不限制。
 @export var max_search: int = Constants.UNSET
@@ -109,11 +109,11 @@ func search_target(center: Vector2, search_entity: Entity = null, filter := Call
 ## 绘制搜索范围。
 func draw_search_range(drawer: CanvasItem, center: Vector2) -> void:
 	if center_offsets:
-		DrawUtils.draw_elliptical_annulus(drawer, center + center_offsets.right, min_radius, max_radius)
+		DrawUtils.draw_elliptical_ring(drawer, center + center_offsets.right, min_radius, max_radius)
 
 		center_offsets.draw_offset_group(drawer)
 	else:
-		DrawUtils.draw_elliptical_annulus(drawer, center, min_radius, max_radius)
+		DrawUtils.draw_elliptical_ring(drawer, center, min_radius, max_radius)
 
 
 ## 搜索目标。
@@ -131,7 +131,7 @@ func search_targets(center: Vector2, entity: Entity = null, filter := Callable()
 
 	filter = _get_packed_filter(entity, interact_policy_c, filter)
 	var targets: Array[Entity] = (
-		EntitySpatialHashManager.search_entities_in_elliptical_annulus_filtered(
+		EntitySpatialHashManager.search_entities_in_elliptical_ring_filtered(
 			center,
 			max_radius,
 			min_radius,
@@ -139,7 +139,7 @@ func search_targets(center: Vector2, entity: Entity = null, filter := Callable()
 			target_entity_types,
 			filter,
 		) if filter.is_valid()
-		else EntitySpatialHashManager.search_entities_in_elliptical_annulus(
+		else EntitySpatialHashManager.search_entities_in_elliptical_ring(
 			center,
 			max_radius,
 			min_radius,

@@ -12,9 +12,9 @@ class_name BulletComponentNodeConfig
 @export var flight_animation: FacingAnimationSet = null
 ## 影响资源。
 @export var influence: Influence = null:
-	set(v):
-		SignalUtils.reconnect_resource_changed(influence, v, emit_changed)
-		influence = v
+	set(new_influence):
+		SignalUtils.reconnect_resource_changed(influence, new_influence, emit_changed)
+		influence = new_influence
 		emit_changed()
 
 @export_group("Rotation")
@@ -22,8 +22,8 @@ class_name BulletComponentNodeConfig
 @export_range(-1440.0, 1440.0, 1.0, "radians_as_degrees", "or_less", "or_greater", "suffix: °/s") var rotation_speed: float = 0.0
 ## 是否启用看向目标点，启用后会忽略 [member rotation_speed]。
 @export var facing_enabled: bool = true:
-	set(v):
-		facing_enabled = v
+	set(new_facing_enabled):
+		facing_enabled = new_facing_enabled
 		notify_property_list_changed()
 
 @export_group("Hit")

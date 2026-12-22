@@ -36,14 +36,14 @@ enum Flag {
 
 ## 当前模式。
 var mode: Mode = Mode.SELECT:
-	set(v):
-		mode = v
-		mode_changed.emit(v)
+	set(new_mode):
+		mode = new_mode
+		mode_changed.emit(new_mode)
 ## 当前标志。
 var flags: int = Flag.SNAP:
-	set(v):
-		flags = v
-		flags_changed.emit(v)
+	set(new_flags):
+		flags = new_flags
+		flags_changed.emit(new_flags)
 ## 临时切换模式前打开的模式。
 var mode_before_temporary_switched: Mode = Mode.SELECT
 ## 临时切换标志前打开的标志。

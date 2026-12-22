@@ -25,7 +25,7 @@ static func open_dir(path: String) -> DirAccess:
 
 
 ## 递归获取目录下所有文件。
-static func glob(dir_path: String, match_pattern: String = "*") -> PackedStringArray:
+static func recursive_glob(dir_path: String, pattern: String = "*") -> PackedStringArray:
 	var file_path_list := PackedStringArray()
 	var dir: DirAccess = open_dir(dir_path)
 
@@ -35,8 +35,8 @@ static func glob(dir_path: String, match_pattern: String = "*") -> PackedStringA
 		var item_path: String = dir_path.path_join(item)
 
 		if dir.dir_exists(item_path):
-			file_path_list.append_array(glob(item_path, match_pattern))
-		elif dir.file_exists(item_path) and item_path.match(match_pattern):
+			file_path_list.append_array(recursive_glob(item_path, pattern))
+		elif dir.file_exists(item_path) and item_path.match(pattern):
 			file_path_list.append(item_path)
 
 		item = dir.get_next()

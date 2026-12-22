@@ -2,9 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://btvuol38n5gp" path="res://game/select_menu/buttons/select_menu_button.tscn" id="1_tx736"]
 [ext_resource type="Script" uid="uid://htwblywokptt" path="res://game/select_menu/buttons/select_menu_upgrade_button.gd" id="2_8n25n"]
-[ext_resource type="Texture2D" uid="uid://cb85n5q3ecm2o" path="res://assets/atlas/atlas_textures/icon/main_icons_0005.tres" id="3_reiag"]
-[ext_resource type="Texture2D" uid="uid://ddc54mxs33wae" path="res://assets/atlas/atlas_textures/icon/glow_ico_main.tres" id="4_iekpr"]
 [ext_resource type="PackedScene" uid="uid://cyvvk445spspa" path="res://game/select_menu/price_tag.tscn" id="4_k7aj5"]
+[ext_resource type="Texture2D" uid="uid://c8f8ku3aur2cx" path="res://assets/atlas/game_gui/atlas_textures/select_menu/icons/upgrade_border.tres" id="4_oyms0"]
 
 [node name="SelectMenuUpgradeButton" unique_id=614263521 node_paths=PackedStringArray("price_tag") instance=ExtResource("1_tx736")]
 script = ExtResource("2_8n25n")
@@ -16,16 +15,9 @@ offset_left = -58.5
 offset_top = -53.0
 offset_right = 58.5
 offset_bottom = 53.0
-icon = ExtResource("3_reiag")
 
-[node name="Glow" parent="Button" index="0" unique_id=1711401767]
-offset_left = -59.0
-offset_top = -54.5
-offset_right = 61.0
-offset_bottom = 54.5
-texture = ExtResource("4_iekpr")
-
-[node name="PriceTag" parent="Button" index="1" unique_id=1309840442 instance=ExtResource("4_k7aj5")]
+[node name="PriceTag" parent="Button" index="0" unique_id=1309840442 instance=ExtResource("4_k7aj5")]
+instance_shader_parameters/strength = 1.0
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -38,3 +30,6 @@ offset_right = 34.5
 offset_bottom = 10.0
 grow_horizontal = 2
 grow_vertical = 0
+
+[node name="Border" parent="." index="1" unique_id=138686185]
+texture = ExtResource("4_oyms0")

@@ -5,9 +5,9 @@
 
 [node name="SettingCanvasLayer" unique_id=1317014737 instance=ExtResource("1_rveu2")]
 
-[node name="ExitLabeledTextureButton" parent="PanelContainer/CenterContainer/PausePanel/HBoxContainer" parent_id_path=PackedInt32Array(1870947683) index="0" unique_id=1893071714]
+[node name="ExitLabeledTextureButton" parent="PanelContainer/CenterContainer/Background/HBoxContainer" parent_id_path=PackedInt32Array(1870947683) index="0" unique_id=1893071714]
 script = ExtResource("2_egja7")
 text = "退出游戏"
 
-[node name="ResumeLabeledTextureButton" parent="PanelContainer/CenterContainer/PausePanel/HBoxContainer" parent_id_path=PackedInt32Array(1870947683) index="1" unique_id=1235633796]
+[node name="ResumeLabeledTextureButton" parent="PanelContainer/CenterContainer/Background/HBoxContainer" parent_id_path=PackedInt32Array(1870947683) index="1" unique_id=1235633796]
 text = "关闭"

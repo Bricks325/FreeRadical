@@ -8,14 +8,14 @@ class_name BarrackRecord
 
 ## 默认集结点局部位置。
 @export var default_rally_center_position := Vector2.ZERO:
-	set(v):
-		default_rally_center_position = v
+	set(new_default_rally_center_position):
+		default_rally_center_position = new_default_rally_center_position
 		queue_redraw()
 
 ## 集结点全局位置。
 var rally_center_global_position := Vector2.ZERO:
-	set(v):
-		rally_center_global_position = v
+	set(new_rally_center_global_position):
+		rally_center_global_position = new_rally_center_global_position
 		queue_redraw()
 ## 生成的士兵 ID 列表。
 var soldier_ids := PackedInt32Array()

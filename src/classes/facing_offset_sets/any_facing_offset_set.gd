@@ -8,8 +8,8 @@ class_name AnyFacingOffsetSet
 
 ## 任意方向的偏移。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var any := Vector2.ZERO:
-	set(v):
-		any = v
+	set(new_any):
+		any = new_any
 		emit_changed()
 
 

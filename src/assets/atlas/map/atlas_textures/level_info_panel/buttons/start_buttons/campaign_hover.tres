@@ -1,0 +1,9 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://e18aoaw8mbpl"]
+
+[ext_resource type="Texture2D" uid="uid://cgfaiukbl4hcd" path="res://assets/atlas/map_01.png" id="1_ddas6"]
+
+[resource]
+atlas = ExtResource("1_ddas6")
+region = Rect2(3647, 379, 153, 132)
+margin = Rect2(6, 6, 9, 19)
+filter_clip = true

@@ -8,9 +8,9 @@ class_name AreaSkillNodeConfig
 
 ## 影响资源，用于对目标造成伤害或治愈目标。
 @export var influence: Influence = null:
-	set(v):
-		SignalUtils.reconnect_resource_changed(influence, v, emit_changed)
-		influence = v
+	set(new_influence):
+		SignalUtils.reconnect_resource_changed(influence, new_influence, emit_changed)
+		influence = new_influence
 		emit_changed()
 
 

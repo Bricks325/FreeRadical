@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dhvwgkbjyuayy"]
+
+[ext_resource type="SpriteFrames" uid="uid://d1j64qdavnvvc" path="res://assets/atlas/map/sprite_frames/level_flags/level_flag_bullet.tres" id="2_ao0p4"]
+
+[node name="LevelFlagBullet" type="Node2D" unique_id=1426610057]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=890170394]
+sprite_frames = ExtResource("2_ao0p4")
+animation = &"idle"

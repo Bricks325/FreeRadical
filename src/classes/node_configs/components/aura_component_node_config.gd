@@ -12,9 +12,9 @@ class_name AuraComponentNodeConfig
 @export var track_target: bool = true
 ## 搜索资源，用于搜索目标。
 @export var searcher: Searcher = null:
-	set(v):
-		SignalUtils.reconnect_resource_changed(searcher, v, emit_changed)
-		searcher = v
+	set(new_searcher):
+		SignalUtils.reconnect_resource_changed(searcher, new_searcher, emit_changed)
+		searcher = new_searcher
 		emit_changed()
 
 @export_group("Apply Policy")
@@ -48,9 +48,9 @@ class_name AuraComponentNodeConfig
 @export var influence_action_timing: ActionTiming = null
 ## 影响资源，用于对目标造成伤害或治愈目标。
 @export var influence: Influence = null:
-	set(v):
-		SignalUtils.reconnect_resource_changed(influence, v, emit_changed)
-		influence = v
+	set(new_influence):
+		SignalUtils.reconnect_resource_changed(influence, new_influence, emit_changed)
+		influence = new_influence
 		emit_changed()
 
 

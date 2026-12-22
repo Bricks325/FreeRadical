@@ -1,14 +1,20 @@
 [gd_scene format=3 uid="uid://cyvvk445spspa"]
 
-[ext_resource type="Texture2D" uid="uid://22ehl4f2j0bs" path="res://assets/atlas/atlas_textures/game_gui/price_tag.tres" id="1_krpku"]
+[ext_resource type="Texture2D" uid="uid://dkmd6k2bu5tlp" path="res://assets/atlas/game_gui/atlas_textures/select_menu/price_tag.tres" id="1_1wpc8"]
+[ext_resource type="Shader" uid="uid://bqy6h2oewjemq" path="res://assets/shaders/gray.gdshader" id="2_rugt6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1wpc8"]
+shader = ExtResource("2_rugt6")
 
 [node name="PriceTag" type="TextureRect" unique_id=1309840442]
+z_index = 1
 offset_right = 67.0
 offset_bottom = 41.0
 mouse_filter = 2
-texture = ExtResource("1_krpku")
+texture = ExtResource("1_1wpc8")
 
 [node name="Label" type="Label" parent="." unique_id=910041984]
+material = SubResource("ShaderMaterial_1wpc8")
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5

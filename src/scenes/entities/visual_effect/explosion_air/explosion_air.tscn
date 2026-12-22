@@ -4,8 +4,8 @@
 [ext_resource type="Resource" uid="uid://bm81ngdyrfyo6" path="res://scenes/entities/visual_effect/explosion_air/template/node_config_template.tres" id="2_4blvt"]
 [ext_resource type="Script" uid="uid://h0vi2yntn7hg" path="res://ecs/components/animated_sprite_component.gd" id="3_qp855"]
 [ext_resource type="Script" uid="uid://bvipq6dw3lalv" path="res://ecs/components/fx_component.gd" id="4_4blvt"]
-[ext_resource type="SpriteFrames" path="res://assets/atlas/sprite_frames/commons/explosion_air.tres" id="4_fjwbf"]
 [ext_resource type="Resource" uid="uid://b1hcx07pwuoni" path="res://scenes/entities/visual_effect/explosion_air/template/animated_sprite_component/animated_sprite_component.tres" id="4_mk8s3"]
+[ext_resource type="SpriteFrames" uid="uid://c61yhxym8sow0" path="res://assets/atlas/game/sprite_frames/visual_effects/explosion_air.tres" id="5_e6u16"]
 [ext_resource type="Resource" uid="uid://dhhe7lqbeqxqp" path="res://scenes/entities/visual_effect/explosion_air/template/fx_component/fx_component.tres" id="9_yhq1s"]
 
 [node name="ExplosionAir" type="Node2D" unique_id=1041664771]
@@ -19,8 +19,10 @@ config = ExtResource("4_mk8s3")
 metadata/_custom_type_script = "uid://h0vi2yntn7hg"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AnimatedSpriteComponent" unique_id=172993599]
-sprite_frames = ExtResource("4_fjwbf")
-animation = &"idle"
+sprite_frames = ExtResource("5_e6u16")
+animation = &"explode"
+frame = 17
+frame_progress = 1.0
 
 [node name="FXComponent" type="Node2D" parent="." unique_id=1925955380]
 process_mode = 4

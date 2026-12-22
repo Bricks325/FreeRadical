@@ -92,7 +92,7 @@ folder_colors={
 "res://scenes/entities/towers/": "teal",
 "res://scenes/main/": "gray",
 "res://scenes/map/": "green",
-"res://scenes/map/flag/": "gray",
+"res://scenes/map/level_flags/": "gray",
 "res://scenes/map/map_ui_canvas_layer/": "gray",
 "res://tools/": "teal"
 }

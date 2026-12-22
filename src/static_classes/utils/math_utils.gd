@@ -51,7 +51,7 @@ static func is_in_circle(center: Vector2, point: Vector2, radius: float) -> bool
 
 
 ## 判断点是否在圆环内，包含圆环的边界上的点。
-static func is_in_annulus(center: Vector2, point: Vector2, inner_radius: float, outer_radius: float) -> bool:
+static func is_in_ring(center: Vector2, point: Vector2, inner_radius: float, outer_radius: float) -> bool:
 	var dist_squared: float = center.distance_squared_to(point)
 	return (
 		dist_squared <= outer_radius ** 2
@@ -60,7 +60,7 @@ static func is_in_annulus(center: Vector2, point: Vector2, inner_radius: float, 
 
 
 ## 映射点到圆环内，包含圆环的边界上的点。
-static func remap_to_annulus(
+static func remap_to_ring(
 		center: Vector2,
 		point: Vector2,
 		outer_radius: float,
@@ -96,7 +96,7 @@ static func is_in_ellipse(center: Vector2, point: Vector2, radius: float, aspect
 
 
 ## 判断点是否位于椭圆环内，包含椭圆环的边界上的点。
-static func is_in_elliptical_annulus(
+static func is_in_elliptical_ring(
 		center: Vector2, point: Vector2, outer_radius: float, inner_radius: float = 0.0, aspect: float = 0.7
 	) -> bool:
 	var dx: float = point.x - center.x
@@ -109,7 +109,7 @@ static func is_in_elliptical_annulus(
 
 
 ## 映射点到椭圆环内，包含椭圆环的边界上的点。
-static func remap_to_elliptical_annulus(
+static func remap_to_elliptical_ring(
 		center: Vector2,
 		point: Vector2,
 		outer_radius: float,

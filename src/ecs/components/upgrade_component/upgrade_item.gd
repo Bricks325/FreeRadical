@@ -12,4 +12,4 @@ class_name UpgradeItem
 ## 升级价格。
 @export var price: float = 0.0
 ## 升级项选择菜单按钮数据。
-@export var select_menu_upgrade_item_button_data: SelectMenuButtonData = null
+@export var select_menu_button_data: SelectMenuButtonData = null

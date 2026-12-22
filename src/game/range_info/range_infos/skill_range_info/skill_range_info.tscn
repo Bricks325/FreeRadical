@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://73k1k0ndm1ea"]
+
+[ext_resource type="PackedScene" uid="uid://frjkwtph1ejr" path="res://game/range_info/range_infos/range_info.tscn" id="1_q1la0"]
+[ext_resource type="Script" uid="uid://bgp5vryq5407g" path="res://game/range_info/range_infos/skill_range_info/skill_range_info.gd" id="2_p3of5"]
+[ext_resource type="Material" uid="uid://bl4fu7n626mhc" path="res://game/range_info/range_infos/skill_range_info/skill_range_info_shader_material.tres" id="4_dvec4"]
+
+[node name="RangeInfo" unique_id=1039592159 instance=ExtResource("1_q1la0")]
+script = ExtResource("2_p3of5")
+
+[node name="MinRangeCircle" parent="." index="0" unique_id=998817870]
+material = ExtResource("4_dvec4")
+
+[node name="MaxRangeCircle" parent="." index="1" unique_id=41509049]
+material = ExtResource("4_dvec4")

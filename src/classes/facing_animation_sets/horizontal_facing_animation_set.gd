@@ -11,8 +11,8 @@ class_name HorizontalFacingAnimationSet
 ## 朝左时是否镜像播放右方向的动画（而非使用独立的左动画）。[br][br]
 ## [b]注意[/b]：如果启用此选项，左方向的动画名将被忽略。
 @export var flip_right_for_left: bool = false:
-	set(v):
-		flip_right_for_left = v
+	set(new_flip_right_for_left):
+		flip_right_for_left = new_flip_right_for_left
 		notify_property_list_changed()
 ## 左方向的动画名。
 @export var left: StringName = &""

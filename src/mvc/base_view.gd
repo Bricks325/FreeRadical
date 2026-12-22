@@ -15,15 +15,20 @@ var _has_refresh_requested: bool = false
 func on_refresh(model: BaseModel) -> void
 
 
+## 刷新视图。
+func refresh(model: BaseModel) -> void:
+	on_refresh(model)
+
+
 ## 请求刷新视图。
 func request_refresh(model: BaseModel) -> void:
 	if _has_refresh_requested:
 		return
 
 	_has_refresh_requested = true
-	call_deferred("refresh", model)
+	call_deferred("_on_request_refresh", model)
 
 
 func _on_request_refresh(model: BaseModel) -> void:
 	_has_refresh_requested = false
-	on_refresh(model)
+	refresh(model)

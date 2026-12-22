@@ -92,10 +92,10 @@ func _try_create_sell_button() -> void:
 	if config.disabled:
 		return
 
-	if not config.select_menu_sell_button_data:
+	if not config.select_menu_button_data:
 		return
 
-	_create_button(config.select_menu_sell_button_data, sell_button_scene)
+	_create_button(config.select_menu_button_data, sell_button_scene)
 
 
 func _try_create_upgrade_button() -> void:
@@ -109,10 +109,10 @@ func _try_create_upgrade_button() -> void:
 		if upgrade_item.disabled:
 			continue
 
-		if not upgrade_item.select_menu_upgrade_item_button_data:
+		if not upgrade_item.select_menu_button_data:
 			continue
 
-		var button: SelectMenuUpgradeButton = _create_button(upgrade_item.select_menu_upgrade_item_button_data, upgrade_button_scene)
+		var button: SelectMenuUpgradeButton = _create_button(upgrade_item.select_menu_button_data, upgrade_button_scene)
 		button.upgrade_item_index = i
 
 
@@ -125,10 +125,10 @@ func _try_create_rally_button() -> void:
 	if config.disabled:
 		return
 
-	if not config.select_menu_rally_button_data:
+	if not config.select_menu_button_data:
 		return
 
-	_create_button(config.select_menu_rally_button_data, rally_button_scene)
+	_create_button(config.select_menu_button_data, rally_button_scene)
 
 
 func _create_button(button_data: SelectMenuButtonData, button_scene: PackedScene) -> SelectMenuButton:

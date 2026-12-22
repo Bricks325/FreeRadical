@@ -2,21 +2,21 @@
 
 [ext_resource type="Script" uid="uid://drujx836dqhq3" path="res://scenes/map/map_ui_canvas_layer/map_ui_canvas_layer.gd" id="1_p1qwd"]
 [ext_resource type="Texture2D" uid="uid://53ffcq83gxj7" path="res://scenes/map/map_ui_canvas_layer/border.tres" id="3_lvsak"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/map/mapButtons-notxt_0001.tres" id="10_mcavn"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/gui/map_configBtn_0001.tres" id="10_tsvym"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/map/mapButtons-notxt_0003.tres" id="11_jpn0e"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/gui/map_configBtn_0003.tres" id="11_l61cl"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/map/mapButtons-notxt_0002.tres" id="12_60vsd"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/gui/map_configBtn_0002.tres" id="12_v0olx"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/map/mapButtons-notxt_0010.tres" id="13_tsvym"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/map/mapButtons-notxt_0012.tres" id="14_l61cl"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/map/mapButtons-notxt_0011.tres" id="15_v0olx"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/map/mapButtons-notxt_0007.tres" id="16_balyu"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/map/mapButtons-notxt_0009.tres" id="17_rn4k0"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/map/mapButtons-notxt_0008.tres" id="18_dvfrp"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/map/mapButtons-notxt_0004.tres" id="19_fn1rl"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/map/mapButtons-notxt_0006.tres" id="20_48gv4"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/map/mapButtons-notxt_0005.tres" id="21_r4o05"]
+[ext_resource type="Texture2D" uid="uid://btma43887ti5r" path="res://assets/atlas/gui/atlas_textures/setting_panel/setting_button.tres" id="3_v2qql"]
+[ext_resource type="Texture2D" uid="uid://d11abkyfi3mud" path="res://assets/atlas/gui/atlas_textures/setting_panel/setting_button_down.tres" id="4_14eqw"]
+[ext_resource type="Texture2D" uid="uid://sblprco3fddx" path="res://assets/atlas/gui/atlas_textures/setting_panel/setting_button_hover.tres" id="5_ipxmu"]
+[ext_resource type="Texture2D" uid="uid://dxgyp6bxi71m5" path="res://assets/atlas/map/atlas_textures/map_buttons/hero_room.tres" id="6_2k56q"]
+[ext_resource type="Texture2D" uid="uid://cau6dywbu20vp" path="res://assets/atlas/map/atlas_textures/map_buttons/hero_room_down.tres" id="7_ep1hs"]
+[ext_resource type="Texture2D" uid="uid://dj6c61u5g3evr" path="res://assets/atlas/map/atlas_textures/map_buttons/hero_room_hover.tres" id="8_pj7wu"]
+[ext_resource type="Texture2D" uid="uid://c1vxxjf1igqmg" path="res://assets/atlas/map/atlas_textures/map_buttons/technology_tree.tres" id="9_2k56q"]
+[ext_resource type="Texture2D" uid="uid://badhhq0i3cwqy" path="res://assets/atlas/map/atlas_textures/map_buttons/encyclopedia.tres" id="9_6m63r"]
+[ext_resource type="Texture2D" uid="uid://h17uqqkf1csq" path="res://assets/atlas/map/atlas_textures/map_buttons/technology_tree_down.tres" id="10_ep1hs"]
+[ext_resource type="Texture2D" uid="uid://dlxjs361qaq1f" path="res://assets/atlas/map/atlas_textures/map_buttons/encyclopedia_down.tres" id="10_lens4"]
+[ext_resource type="Texture2D" uid="uid://6ocxq3wqijys" path="res://assets/atlas/map/atlas_textures/map_buttons/technology_tree_hover.tres" id="11_pj7wu"]
+[ext_resource type="Texture2D" uid="uid://bj750lyjuft26" path="res://assets/atlas/map/atlas_textures/map_buttons/encyclopedia_hover.tres" id="11_vlvf7"]
+[ext_resource type="Texture2D" uid="uid://cmtt74n5itcpg" path="res://assets/atlas/map/atlas_textures/map_buttons/achievement.tres" id="12_sbt7f"]
+[ext_resource type="Texture2D" uid="uid://cqbnt34xwutcg" path="res://assets/atlas/map/atlas_textures/map_buttons/achievement_down.tres" id="13_2r485"]
+[ext_resource type="Texture2D" uid="uid://jbq3hakx4r38" path="res://assets/atlas/map/atlas_textures/map_buttons/achievement_hover.tres" id="14_r2h5j"]
 
 [node name="MapUICanvasLayer" type="CanvasLayer" unique_id=1640298559]
 script = ExtResource("1_p1qwd")
@@ -46,8 +46,6 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = -2430.0
-offset_bottom = -1310.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -59,42 +57,40 @@ layout_mode = 2
 
 [node name="SettingTextureButton" type="TextureButton" parent="Control/MarginContainer/VBoxContainer/TopHBoxContainer" unique_id=1132652813]
 layout_mode = 2
-texture_normal = ExtResource("10_tsvym")
-texture_pressed = ExtResource("11_l61cl")
-texture_hover = ExtResource("12_v0olx")
+texture_normal = ExtResource("3_v2qql")
+texture_pressed = ExtResource("4_14eqw")
+texture_hover = ExtResource("5_ipxmu")
 
 [node name="Spacer" type="Control" parent="Control/MarginContainer/VBoxContainer" unique_id=1992788273]
-visible = false
 layout_mode = 2
 size_flags_vertical = 3
 
 [node name="BottomHBoxContainer" type="HBoxContainer" parent="Control/MarginContainer/VBoxContainer" unique_id=800831573]
-visible = false
 layout_mode = 2
 alignment = 2
 
-[node name="TextureButton" type="TextureButton" parent="Control/MarginContainer/VBoxContainer/BottomHBoxContainer" unique_id=365222173]
+[node name="HeroRoomTextureButton" type="TextureButton" parent="Control/MarginContainer/VBoxContainer/BottomHBoxContainer" unique_id=365222173]
 layout_mode = 2
-texture_normal = ExtResource("10_mcavn")
-texture_pressed = ExtResource("11_jpn0e")
-texture_hover = ExtResource("12_60vsd")
+texture_normal = ExtResource("6_2k56q")
+texture_pressed = ExtResource("7_ep1hs")
+texture_hover = ExtResource("8_pj7wu")
 
-[node name="TextureButton2" type="TextureButton" parent="Control/MarginContainer/VBoxContainer/BottomHBoxContainer" unique_id=1542443689]
+[node name="TechnologyTreeTextureButton" type="TextureButton" parent="Control/MarginContainer/VBoxContainer/BottomHBoxContainer" unique_id=924191869]
 layout_mode = 2
-texture_normal = ExtResource("13_tsvym")
-texture_pressed = ExtResource("14_l61cl")
-texture_hover = ExtResource("15_v0olx")
+texture_normal = ExtResource("9_2k56q")
+texture_pressed = ExtResource("10_ep1hs")
+texture_hover = ExtResource("11_pj7wu")
 
-[node name="TextureButton3" type="TextureButton" parent="Control/MarginContainer/VBoxContainer/BottomHBoxContainer" unique_id=1155741568]
+[node name="EncyclopediaTextureButton" type="TextureButton" parent="Control/MarginContainer/VBoxContainer/BottomHBoxContainer" unique_id=1542443689]
 layout_mode = 2
-texture_normal = ExtResource("16_balyu")
-texture_pressed = ExtResource("17_rn4k0")
-texture_hover = ExtResource("18_dvfrp")
+texture_normal = ExtResource("9_6m63r")
+texture_pressed = ExtResource("10_lens4")
+texture_hover = ExtResource("11_vlvf7")
 
-[node name="TextureButton4" type="TextureButton" parent="Control/MarginContainer/VBoxContainer/BottomHBoxContainer" unique_id=924191869]
+[node name="AchievementTextureButton" type="TextureButton" parent="Control/MarginContainer/VBoxContainer/BottomHBoxContainer" unique_id=1155741568]
 layout_mode = 2
-texture_normal = ExtResource("19_fn1rl")
-texture_pressed = ExtResource("20_48gv4")
-texture_hover = ExtResource("21_r4o05")
+texture_normal = ExtResource("12_sbt7f")
+texture_pressed = ExtResource("13_2r485")
+texture_hover = ExtResource("14_r2h5j")
 
 [connection signal="pressed" from="Control/MarginContainer/VBoxContainer/TopHBoxContainer/SettingTextureButton" to="." method="_on_setting_texture_button_pressed"]

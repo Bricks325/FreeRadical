@@ -7,9 +7,9 @@ class_name BarrackComponent
 
 
 @export var config: BarrackComponentNodeConfig:
-	set(v): 
-		SignalUtils.reconnect_resource_changed(config, v, _on_config_changed)
-		config = v
+	set(new_config): 
+		SignalUtils.reconnect_resource_changed(config, new_config, _on_config_changed)
+		config = new_config
 		update_configuration_warnings()
 		queue_redraw()
 
@@ -28,7 +28,7 @@ func _draw() -> void:
 			config.spawn_offsets.draw_offset_group(self)
 		
 	if DebugDrawManager.is_drawer_visible(DebugDrawer.Type.RANGE):
-		DrawUtils.draw_elliptical_annulus(self, position, config.rally_min_radius, config.rally_max_radius, Color(0.201, 0.431, 1.0, 0.2))
+		DrawUtils.draw_elliptical_ring(self, position, config.rally_min_radius, config.rally_max_radius, Color(0.201, 0.431, 1.0, 0.2))
 
 	if DebugDrawManager.is_drawer_visible(DebugDrawer.Type.POINT):
 		var barrack_record: BarrackRecord = parent.get_node_or_null(StringConstants.BARRACK_RECORD_NODE_PATH)

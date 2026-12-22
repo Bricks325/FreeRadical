@@ -2,33 +2,33 @@
 	"gui_01.png": {
 		"atlas_textures\\setting_panel\\arrow_left.png": {
 			"region": [
-				3906,
-				52,
+				2919,
+				49,
 				22,
 				34
 			],
 			"margin": [
 				7,
 				3,
-				10,
-				2
+				17,
+				5
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\setting_panel\\arrow_right.png": {
 			"region": [
-				3881,
-				52,
+				2894,
+				49,
 				23,
 				34
 			],
 			"margin": [
 				10,
 				3,
-				6,
-				2
+				16,
+				5
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\setting_panel\\background.png": {
 			"region": [
@@ -40,29 +40,14 @@
 			"margin": [
 				11,
 				25,
-				21,
-				21
+				32,
+				46
 			],
-			"alias": []
-		},
-		"atlas_textures\\loading_screen\\background.png": {
-			"region": [
-				930,
-				3,
-				1448,
-				260
-			],
-			"margin": [
-				78,
-				8,
-				70,
-				0
-			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\setting_panel\\bar_background.png": {
 			"region": [
-				2915,
+				2424,
 				3,
 				560,
 				44
@@ -71,13 +56,13 @@
 				0,
 				1,
 				1,
-				0
+				1
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\button.png": {
 			"region": [
-				2649,
+				2158,
 				3,
 				264,
 				107
@@ -86,13 +71,13 @@
 				0,
 				7,
 				8,
-				0
+				7
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\button_hover.png": {
 			"region": [
-				2380,
+				1889,
 				3,
 				267,
 				111
@@ -101,13 +86,13 @@
 				0,
 				3,
 				5,
-				0
+				3
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\combo_box.png": {
 			"region": [
-				3753,
+				3262,
 				3,
 				249,
 				47
@@ -115,60 +100,75 @@
 			"margin": [
 				1,
 				0,
-				0,
+				1,
 				0
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\combo_box_item.png": {
 			"region": [
-				2915,
-				49,
+				3513,
+				3,
 				248,
 				47
 			],
 			"margin": [
 				1,
 				0,
-				1,
+				2,
 				0
 			],
-			"alias": []
+			"aliases": []
+		},
+		"atlas_textures\\loading_screen\\loading_bar_background.png": {
+			"region": [
+				930,
+				3,
+				957,
+				116
+			],
+			"margin": [
+				29,
+				14,
+				64,
+				14
+			],
+			"aliases": []
 		},
 		"atlas_textures\\setting_panel\\music_button.png": {
 			"region": [
-				3573,
-				52,
+				2586,
+				49,
 				75,
 				75
 			],
 			"margin": [
 				1,
 				3,
-				3,
-				1
+				4,
+				4
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\setting_panel\\music_button_down.png": {
 			"region": [
-				3650,
-				52,
+				2663,
+				49,
 				75,
 				75
 			],
 			"margin": [
 				1,
 				3,
-				3,
-				1
+				4,
+				4
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\setting_panel\\music_button_hover.png": {
 			"region": [
-				4004,
-				3,
+				2424,
+				49,
 				79,
 				78
 			],
@@ -178,11 +178,11 @@
 				0,
 				1
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\select_bg.png": {
 			"region": [
-				3477,
+				2986,
 				3,
 				274,
 				47
@@ -190,90 +190,90 @@
 			"margin": [
 				1,
 				2,
-				1,
-				1
+				2,
+				3
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\setting_panel\\setting_button.png": {
 			"region": [
-				3165,
-				49,
+				3763,
+				3,
 				108,
 				107
 			],
 			"margin": [
 				11,
 				13,
-				11,
-				10
+				22,
+				23
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\setting_panel\\setting_button_down.png": {
 			"region": [
-				3385,
-				52,
+				3983,
+				3,
 				105,
 				105
 			],
 			"margin": [
 				13,
 				14,
-				12,
-				11
+				25,
+				25
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\setting_panel\\setting_button_hover.png": {
 			"region": [
-				3275,
-				49,
+				3873,
+				3,
 				108,
 				107
 			],
 			"margin": [
 				11,
 				13,
-				11,
-				10
+				22,
+				23
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\setting_panel\\sound_effect_button.png": {
 			"region": [
-				3727,
-				52,
+				2740,
+				49,
 				75,
 				75
 			],
 			"margin": [
 				1,
 				3,
-				3,
-				1
+				4,
+				4
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\setting_panel\\sound_effect_button_down.png": {
 			"region": [
-				3804,
-				52,
+				2817,
+				49,
 				75,
 				75
 			],
 			"margin": [
 				1,
 				3,
-				3,
-				1
+				4,
+				4
 			],
-			"alias": []
+			"aliases": []
 		},
 		"atlas_textures\\setting_panel\\sound_effect_button_hover.png": {
 			"region": [
-				3492,
-				52,
+				2505,
+				49,
 				79,
 				78
 			],
@@ -283,7 +283,7 @@
 				0,
 				1
 			],
-			"alias": []
+			"aliases": []
 		}
 	}
 }

@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://dnp44u8703gud" path="res://ecs/entity.gd" id="1_i37dg"]
 [ext_resource type="Resource" uid="uid://b78kckjug60kh" path="res://scenes/entities/tower_builds/tower_build_archer/template/node_config_template.tres" id="2_pggbm"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/towers/tower_constructing_0004.tres" id="3_jldj6"]
 [ext_resource type="Script" uid="uid://fi7qlgp26a6l" path="res://ecs/components/birth_component.gd" id="3_lrjtu"]
 [ext_resource type="Script" uid="uid://dnmvx5m0u5a8m" path="res://ecs/components/record_component/records/price_record.gd" id="4_gk5kv"]
 [ext_resource type="Resource" uid="uid://b220tnss1jgp1" path="res://scenes/entities/tower_builds/tower_build_archer/template/birth_component/birth_component.tres" id="4_i3s1e"]
@@ -14,6 +13,7 @@
 [ext_resource type="Resource" uid="uid://dlrviakyrj5kl" path="res://scenes/entities/tower_builds/tower_build_archer/template/build_component/build_component.tres" id="6_nd28u"]
 [ext_resource type="Script" uid="uid://wwnvcleqo7tf" path="res://ecs/components/build_component/build_component.gd" id="9_i3s1e"]
 [ext_resource type="PackedScene" uid="uid://dxujx8f27haia" path="res://ecs/components/build_component/build_texture_progress_bar.tscn" id="11_ag85v"]
+[ext_resource type="Texture2D" uid="uid://di434tm1amoc" path="res://assets/atlas/game/atlas_textures/towers/tower_archers/level1/building.tres" id="11_jbxuf"]
 
 [node name="TowerBuildArcher" type="Node2D" unique_id=1530244974]
 script = ExtResource("1_i37dg")
@@ -54,7 +54,7 @@ config = ExtResource("4_nyh2p")
 metadata/_custom_type_script = "uid://bsc0okjq4yvxq"
 
 [node name="Sprite2D" type="Sprite2D" parent="SpriteComponent" unique_id=1433762339]
-texture = ExtResource("3_jldj6")
+texture = ExtResource("11_jbxuf")
 
 [node name="BuildComponent" type="Node2D" parent="." unique_id=838809041]
 process_mode = 4
@@ -63,3 +63,4 @@ config = ExtResource("6_nd28u")
 metadata/_custom_type_script = "uid://wwnvcleqo7tf"
 
 [node name="BuildTextureProgressBar" parent="BuildComponent" unique_id=917597271 instance=ExtResource("11_ag85v")]
+texture_under = null

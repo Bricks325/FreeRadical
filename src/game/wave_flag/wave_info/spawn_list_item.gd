@@ -7,10 +7,10 @@ class_name SpawnListItem
 @export var spawn_count_label: Label
 
 var spawn_entity_text: String = "":
-	set(v):
-		spawn_entity_text = v
-		spawn_entity_label.text = v
+	set(new_spawn_entity_text):
+		spawn_entity_text = new_spawn_entity_text
+		spawn_entity_label.text = new_spawn_entity_text
 var spawn_count_text: String = "":
-	set(v):
-		spawn_count_text = v
-		spawn_count_label.text = v
+	set(new_count_text):
+		spawn_count_text = new_count_text
+		spawn_count_label.text = new_count_text

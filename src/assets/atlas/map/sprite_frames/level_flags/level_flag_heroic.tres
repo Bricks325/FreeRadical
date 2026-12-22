@@ -1,0 +1,151 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c4hvpxiglygpd"]
+
+[ext_resource type="Texture2D" uid="uid://cgfaiukbl4hcd" path="res://assets/atlas/map_01.png" id="1_1h774"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_po1tp"]
+atlas = ExtResource("1_1h774")
+region = Rect2(3028, 1266, 81, 46)
+margin = Rect2(15, 50, 28, 100)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a2ar7"]
+atlas = ExtResource("1_1h774")
+region = Rect2(3601, 1337, 88, 49)
+margin = Rect2(11, 49, 21, 97)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_51hfc"]
+atlas = ExtResource("1_1h774")
+region = Rect2(3702, 1313, 92, 52)
+margin = Rect2(10, 47, 17, 94)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_urtcq"]
+atlas = ExtResource("1_1h774")
+region = Rect2(3451, 307, 92, 53)
+margin = Rect2(10, 47, 17, 93)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_udnnq"]
+atlas = ExtResource("1_1h774")
+region = Rect2(2864, 1258, 92, 53)
+margin = Rect2(10, 47, 17, 93)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ucj2c"]
+atlas = ExtResource("1_1h774")
+region = Rect2(3702, 1258, 92, 53)
+margin = Rect2(10, 47, 17, 93)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_44kul"]
+atlas = ExtResource("1_1h774")
+region = Rect2(3314, 1263, 92, 53)
+margin = Rect2(10, 47, 17, 93)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_286hk"]
+atlas = ExtResource("1_1h774")
+region = Rect2(2864, 1313, 92, 53)
+margin = Rect2(10, 47, 17, 93)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lqocm"]
+atlas = ExtResource("1_1h774")
+region = Rect2(3233, 1318, 92, 52)
+margin = Rect2(10, 47, 17, 94)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gft1f"]
+atlas = ExtResource("1_1h774")
+region = Rect2(4001, 130, 90, 52)
+margin = Rect2(10, 47, 19, 94)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38keo"]
+atlas = ExtResource("1_1h774")
+region = Rect2(3327, 1318, 90, 52)
+margin = Rect2(10, 47, 19, 94)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qm0cy"]
+atlas = ExtResource("1_1h774")
+region = Rect2(3932, 1320, 89, 52)
+margin = Rect2(11, 47, 20, 94)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rsoxv"]
+atlas = ExtResource("1_1h774")
+region = Rect2(3419, 1335, 89, 52)
+margin = Rect2(11, 47, 20, 94)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qq8cw"]
+atlas = ExtResource("1_1h774")
+region = Rect2(3510, 1335, 89, 52)
+margin = Rect2(11, 47, 20, 94)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wqy0h"]
+atlas = ExtResource("1_1h774")
+region = Rect2(3796, 1336, 88, 50)
+margin = Rect2(11, 49, 21, 96)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_po1tp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a2ar7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_51hfc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_urtcq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_udnnq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ucj2c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_44kul")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_286hk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lqocm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gft1f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_38keo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qm0cy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rsoxv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qq8cw")
+}],
+"loop": 0,
+"name": &"fade_in",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wqy0h")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 30.0
+}]

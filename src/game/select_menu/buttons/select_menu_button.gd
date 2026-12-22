@@ -2,19 +2,19 @@ extends Control
 class_name SelectMenuButton
 
 
-@export var disabled_color := Color(0.725, 0.725, 0.725)
-
 @export_group("Reference")
+## 按钮引用。
 @export var button: Button
-@export var glow: TextureRect
 
 ## 是否禁用。
 var disabled: bool = false
-## 选择菜单引用
+## 选择菜单引用。
 var select_menu: TowerUpgradeSelectMenu = null
-## 选择的实体
+## 选择的实体。
 var selected_entity: Entity = null
+## 预览实体场景。
 var preview_entity_scene: String = ""
+## 预览实体引用
 var preview_entity: Entity = null
 
 
@@ -22,8 +22,6 @@ func _ready() -> void:
 	button.pressed.connect(_on_pressed)
 	mouse_entered.connect(_on_mouse_entered)
 	mouse_exited.connect(_on_mouse_exited)
-	
-	glow.visible = false
 		
 	_update()
 		
@@ -39,28 +37,20 @@ func _update() -> void: pass
 
 		
 func _disable() -> void:
-	if disabled:
-		return
-
 	disabled = true
 	button.disabled = true
-	modulate = disabled_color
+	set_instance_shader_parameter("strength", 1.0)
 	
 	
 func _enable() -> void:
-	if not disabled:
-		return
-
 	disabled = false
 	button.disabled = false
-	modulate = Color.WHITE
+	set_instance_shader_parameter("strength", 0)
 
 	
 func _on_mouse_entered() -> void:
 	if disabled:
 		return
-	
-	glow.visible = true
 	
 	if preview_entity_scene:
 		if selected_entity:
@@ -72,8 +62,6 @@ func _on_mouse_entered() -> void:
 	
 	
 func _on_mouse_exited() -> void:
-	glow.visible = false
-
 	_hide_preview()
 		
 		

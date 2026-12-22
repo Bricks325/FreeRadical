@@ -7,8 +7,6 @@ func _ready() -> void:
 	
 
 func _on_pressed() -> void:
-	var v: float = spin_box.value
-
-	GameManager.cash += v
+	GameManager.cash += spin_box.value
 		
 	

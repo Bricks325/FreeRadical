@@ -5,16 +5,16 @@ class_name TowerEntity
 
 ## 塔位场景路径。
 @export_file("*.tscn") var tower_holder: String:
-	set(v): 
-		tower_holder = v
+	set(new_tower_holder): 
+		tower_holder = new_tower_holder
 		if tower_record:
-			tower_record.tower_holder = v
+			tower_record.tower_holder = new_tower_holder
 ## 默认集结点局部位置。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var default_rally_center_position := Vector2.ZERO:
-	set(v): 
-		default_rally_center_position = v
+	set(new_default_rally_center_position): 
+		default_rally_center_position = new_default_rally_center_position
 		if barrack_record:
-			barrack_record.default_rally_center_position = v
+			barrack_record.default_rally_center_position = new_default_rally_center_position
 		update_configuration_warnings()
 		
 @onready var barrack_record: BarrackRecord = get_node_or_null(StringConstants.BARRACK_RECORD_NODE_PATH)

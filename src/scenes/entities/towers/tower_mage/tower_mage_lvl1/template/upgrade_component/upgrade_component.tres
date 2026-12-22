@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="UpgradeComponentNodeConfig" format=3 uid="uid://bjuqh3pvo62i4"]
+
+[ext_resource type="Script" uid="uid://c7mwv7g7rnjds" path="res://classes/node_configs/components/upgrade_component_node_config.gd" id="1_h6xfd"]
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("1_h6xfd")

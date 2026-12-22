@@ -3,15 +3,14 @@
 [ext_resource type="Script" uid="uid://dnp44u8703gud" path="res://ecs/entity.gd" id="1_yklxl"]
 [ext_resource type="Resource" uid="uid://bwbtdvm1v1x76" path="res://scenes/entities/enemies/enemy_gargoyle/template/node_config_template.tres" id="2_t74y0"]
 [ext_resource type="Script" uid="uid://dh6veol4k3e2e" path="res://ecs/components/interact_policy_component.gd" id="3_dmhfo"]
-[ext_resource type="SpriteFrames" path="res://assets/atlas/sprite_frames/enemies_common/enemy_gargoyle.tres" id="3_jm5r2"]
 [ext_resource type="Resource" uid="uid://dm0vkhl7jciwy" path="res://scenes/entities/enemies/enemy_gargoyle/template/sprite_component/sprite_component.tres" id="3_np4wq"]
 [ext_resource type="Resource" uid="uid://hay8343a7h7e" path="res://scenes/entities/enemies/enemy_gargoyle/template/health_component/health_component.tres" id="4_j5hxj"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/decals/decal_flying_shadow.tres" id="4_jm5r2"]
 [ext_resource type="Script" uid="uid://ly8ldtphpxmy" path="res://ecs/components/health_component/health_component.gd" id="4_lksol"]
 [ext_resource type="Resource" uid="uid://rv3j84id6lna" path="res://scenes/entities/enemies/enemy_gargoyle/template/interact_policy_component/interact_policy_component.tres" id="4_oac4d"]
 [ext_resource type="Resource" uid="uid://dmauw547d03np" path="res://scenes/entities/enemies/enemy_gargoyle/template/nav_path_component/nav_path_component.tres" id="5_t74y0"]
 [ext_resource type="Resource" uid="uid://t2ngm0pt8wbe" path="res://scenes/entities/enemies/enemy_gargoyle/template/select_component/select_component.tres" id="6_dmhfo"]
 [ext_resource type="PackedScene" uid="uid://c2a35msevnk4d" path="res://ecs/components/health_component/health_bar.tscn" id="6_np4wq"]
+[ext_resource type="SpriteFrames" uid="uid://yejbl3yqfee4" path="res://assets/atlas/enemies_common/sprite_frames/enemy_gargoyle.tres" id="7_irhtn"]
 [ext_resource type="Script" uid="uid://bsefx8rn7ytcj" path="res://ecs/components/select_component.gd" id="7_j5hxj"]
 [ext_resource type="Script" uid="uid://bsc0okjq4yvxq" path="res://ecs/components/sprite_component.gd" id="9_t74y0"]
 [ext_resource type="Script" uid="uid://h0vi2yntn7hg" path="res://ecs/components/animated_sprite_component.gd" id="13_np4wq"]
@@ -39,8 +38,9 @@ metadata/_custom_type_script = "uid://h0vi2yntn7hg"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AnimatedSpriteComponent" unique_id=814028893]
 position = Vector2(0, -68)
-sprite_frames = ExtResource("3_jm5r2")
-animation = &"idle_left_right"
+sprite_frames = ExtResource("7_irhtn")
+animation = &"walk_down"
+frame_progress = 0.5166544
 
 [node name="SpriteComponent" type="Node2D" parent="." unique_id=1501262804]
 process_mode = 4
@@ -50,7 +50,6 @@ config = ExtResource("3_np4wq")
 metadata/_custom_type_script = "uid://bsc0okjq4yvxq"
 
 [node name="Sprite2D" type="Sprite2D" parent="SpriteComponent" unique_id=1265356523]
-texture = ExtResource("4_jm5r2")
 
 [node name="HealthComponent" type="Node2D" parent="." unique_id=93345552]
 process_mode = 4

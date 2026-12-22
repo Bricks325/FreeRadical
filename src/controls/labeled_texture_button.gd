@@ -10,10 +10,10 @@ signal pressed
 @export_category("Label")
 ## 标签文本。
 @export var text: String = "":
-	set(v): 
-		text = v
+	set(new_text): 
+		text = new_text
 		if label:
-			label.text = v
+			label.text = new_text
 
 @export_group("Reference")
 ## 选项按钮引用。

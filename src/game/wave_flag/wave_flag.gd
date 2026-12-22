@@ -8,19 +8,19 @@ class_name WaveFlag
 
 ## 绑定的 [Pathway]。
 @export var pathway: Pathway:
-	set(v):
-		pathway = v
+	set(new_pathway):
+		pathway = new_pathway
 		update_configuration_warnings()
 
 ## 箭头旋转角度
 @export_range(-180, 180, 0.1, "radians_as_degrees") var arrow_rotation: float = 0.0:
-	set(v):
-		arrow_rotation = v
+	set(new_rotation):
+		arrow_rotation = new_rotation
 		
 		if arrow:
-			arrow.rotation = v
+			arrow.rotation = new_rotation
 		if arrow_glow:
-			arrow_glow.rotation = v
+			arrow_glow.rotation = new_rotation
 		
 		update_configuration_warnings()
 

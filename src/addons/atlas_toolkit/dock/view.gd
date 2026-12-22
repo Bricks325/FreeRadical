@@ -43,9 +43,10 @@ func _ready() -> void:
 
 
 func on_refresh(model: BaseModel) -> void:
+	model = model as AtlasToolkitModel
 	atlas_list.clear()
-	for atlas_file: String in model.atlas_data_files:
-		atlas_list.add_item(atlas_file.get_basename())
+	for atlas_stem: String in model.atlas_data_stem_names:
+		atlas_list.add_item(atlas_stem)
 
 	for i: int in model.selected_atlas_data_indexes.keys():
 		if i >= atlas_list.item_count:
@@ -56,18 +57,8 @@ func on_refresh(model: BaseModel) -> void:
 	target_dir_line_edit.text = model.target_dir
 	
 	output_dir_line_edit.text = model.output_dir
-
-
-func _on_select_all_button_pressed() -> void:
-	for i: int in atlas_list.item_count:
-		atlas_list.select(i, false)
-		atlas_list.multi_selected.emit(i, true)
-
-
-func _on_deselect_all_button_pressed() -> void:
-	for i: int in atlas_list.item_count:
-		atlas_list.deselect(i)
-		atlas_list.multi_selected.emit(i, false)
+	generate_atlas_texture_check_button.button_pressed = model.generate_atlas_texture
+	generate_sprite_frames_check_button.button_pressed = model.generate_sprite_frames
 
 
 func _on_target_dir_browse_button_pressed() -> void:

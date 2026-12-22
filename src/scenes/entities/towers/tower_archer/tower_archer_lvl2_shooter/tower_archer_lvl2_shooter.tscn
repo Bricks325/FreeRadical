@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://bt5cby21sk5sc"]
+
+[ext_resource type="Script" uid="uid://dnp44u8703gud" path="res://ecs/entity.gd" id="1_ek1bb"]
+[ext_resource type="Resource" uid="uid://g2wl1pt34u4i" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2_shooter/template/node_config_template.tres" id="2_lgyhh"]
+[ext_resource type="Script" uid="uid://h0vi2yntn7hg" path="res://ecs/components/animated_sprite_component.gd" id="3_dchg2"]
+[ext_resource type="Script" uid="uid://7hja048qjkj0" path="res://ecs/components/skill_component.gd" id="4_c56lb"]
+[ext_resource type="Resource" uid="uid://sd6mnhxb3bht" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2_shooter/template/animated_sprite_component/animated_sprite_component.tres" id="4_ek1bb"]
+[ext_resource type="SpriteFrames" uid="uid://ci56lhv1jsu0d" path="res://assets/atlas/game/sprite_frames/towers/tower_archers/level2_shooter.tres" id="5_vxu6h"]
+[ext_resource type="Script" uid="uid://covaxdshxnvkn" path="res://ecs/components/skills/search_skills/ranged_skill.gd" id="6_6fean"]
+[ext_resource type="Resource" uid="uid://f072rhvharj3" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2_shooter/template/skill_component/skill_component.tres" id="9_lt6xr"]
+[ext_resource type="Resource" uid="uid://dnan01ta6xtdg" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2_shooter/template/skill_component/ranged_skill/ranged_skill.tres" id="11_xo58i"]
+
+[node name="TowerArcherLvl2Shooter" type="Node2D" unique_id=2011504655]
+script = ExtResource("1_ek1bb")
+node_config_template = ExtResource("2_lgyhh")
+metadata/_custom_type_script = "uid://dnp44u8703gud"
+
+[node name="AnimatedSpriteComponent" type="Node2D" parent="." unique_id=416344581]
+position = Vector2(3, -22)
+script = ExtResource("3_dchg2")
+config = ExtResource("4_ek1bb")
+metadata/_custom_type_script = "uid://h0vi2yntn7hg"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AnimatedSpriteComponent" unique_id=1785141033]
+sprite_frames = ExtResource("5_vxu6h")
+animation = &"idle_down"
+
+[node name="SkillComponent" type="Node2D" parent="." unique_id=1615484677]
+process_mode = 4
+script = ExtResource("4_c56lb")
+config = ExtResource("9_lt6xr")
+metadata/_custom_type_script = "uid://7hja048qjkj0"
+
+[node name="RangedSkill" type="Node2D" parent="SkillComponent" unique_id=1939030855]
+process_mode = 4
+script = ExtResource("6_6fean")
+config = ExtResource("11_xo58i")
+metadata/_custom_type_script = "uid://covaxdshxnvkn"

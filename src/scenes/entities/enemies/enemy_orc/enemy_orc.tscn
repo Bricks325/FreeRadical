@@ -4,11 +4,11 @@
 [ext_resource type="Resource" uid="uid://dtmeklt75aaau" path="res://scenes/entities/enemies/enemy_orc/template/node_config_template.tres" id="2_kc3w8"]
 [ext_resource type="Script" uid="uid://dh6veol4k3e2e" path="res://ecs/components/interact_policy_component.gd" id="3_anbe7"]
 [ext_resource type="Script" uid="uid://h0vi2yntn7hg" path="res://ecs/components/animated_sprite_component.gd" id="3_rla7y"]
-[ext_resource type="SpriteFrames" path="res://assets/atlas/sprite_frames/enemies_grass/enemy_orc.tres" id="4_2yp6p"]
 [ext_resource type="Script" uid="uid://ly8ldtphpxmy" path="res://ecs/components/health_component/health_component.gd" id="4_6j7h8"]
 [ext_resource type="Resource" uid="uid://ds4fmbs7fmwc2" path="res://scenes/entities/enemies/enemy_orc/template/animated_sprite_component/animated_sprite_component.tres" id="4_lv7qq"]
 [ext_resource type="Resource" uid="uid://b5cgsjiu358ro" path="res://scenes/entities/enemies/enemy_orc/template/interact_policy_component/interact_policy_component.tres" id="4_wo6jc"]
 [ext_resource type="PackedScene" uid="uid://c2a35msevnk4d" path="res://ecs/components/health_component/health_bar.tscn" id="6_kj085"]
+[ext_resource type="SpriteFrames" uid="uid://cxnpqwmbkm0d8" path="res://assets/atlas/enemies_grass/sprite_frames/enemy_orc.tres" id="7_1otv2"]
 [ext_resource type="Script" uid="uid://bsefx8rn7ytcj" path="res://ecs/components/select_component.gd" id="7_anbe7"]
 [ext_resource type="Resource" uid="uid://dp77s24onsne7" path="res://scenes/entities/enemies/enemy_orc/template/health_component/health_component.tres" id="8_pube2"]
 [ext_resource type="Script" uid="uid://c1n4jgx6pmhfo" path="res://ecs/components/melee_component.gd" id="8_t6npt"]
@@ -40,8 +40,8 @@ metadata/_custom_type_script = "uid://h0vi2yntn7hg"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AnimatedSpriteComponent" unique_id=814028893]
 position = Vector2(0, -25)
-sprite_frames = ExtResource("4_2yp6p")
-animation = &"idle_left_right"
+sprite_frames = ExtResource("7_1otv2")
+animation = &"die_left_right_recovery"
 
 [node name="HealthComponent" type="Node2D" parent="." unique_id=93345552]
 process_mode = 4

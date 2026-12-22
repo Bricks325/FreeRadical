@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://biweduwpjvth6" path="res://scenes/map/map.gd" id="1_724gr"]
 [ext_resource type="Script" uid="uid://b2b214g352w4u" path="res://classes/audio_group.gd" id="3_pu1n1"]
-[ext_resource type="Texture2D" uid="uid://svqsjk8u7rkl" path="res://assets/map_background.png" id="4_brb1y"]
+[ext_resource type="Texture2D" uid="uid://dgk4ha8dx0kd6" path="res://assets/atlas/map/atlas_textures/map_background.tres" id="3_sqgf4"]
 [ext_resource type="Script" uid="uid://dkcjwrd81mf1p" path="res://classes/camera.gd" id="5_7lyie"]
-[ext_resource type="PackedScene" uid="uid://ju7hsbp0pev4" path="res://scenes/map/flag/flag.tscn" id="5_pu1n1"]
-[ext_resource type="PackedScene" uid="uid://dhvwgkbjyuayy" path="res://scenes/map/flag/flag_bullet.tscn" id="7_5jdw0"]
+[ext_resource type="PackedScene" uid="uid://ju7hsbp0pev4" path="res://scenes/map/level_flags/level_flag.gd.tscn" id="5_pu1n1"]
+[ext_resource type="PackedScene" uid="uid://dhvwgkbjyuayy" path="res://scenes/map/level_flags/level_flag_bullet.tscn" id="7_5jdw0"]
 [ext_resource type="PackedScene" uid="uid://b0b7ojrx17j3s" path="res://scenes/map/setting_canvas_layer/setting_canvas_layer.tscn" id="8_e8e5r"]
 [ext_resource type="PackedScene" uid="uid://c0r2koooh4jee" path="res://scenes/map/map_ui_canvas_layer/map_ui_canvas_layer.tscn" id="8_kxmgb"]
 
@@ -21,7 +21,7 @@ music = SubResource("Resource_igyvp")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1291214235]
 position = Vector2(1277, 718)
-texture = ExtResource("4_brb1y")
+texture = ExtResource("3_sqgf4")
 
 [node name="Camera" type="Camera2D" parent="." unique_id=1516315118]
 position = Vector2(1280, 720)
@@ -32,55 +32,55 @@ limit_bottom = 1440
 script = ExtResource("5_7lyie")
 metadata/_custom_type_script = "uid://dkcjwrd81mf1p"
 
-[node name="FlagController" type="Node2D" parent="." unique_id=1786673521]
+[node name="LevelFlagController" type="Node2D" parent="." unique_id=1786673521]
 y_sort_enabled = true
 
-[node name="Flag" parent="FlagController" unique_id=698417457 instance=ExtResource("5_pu1n1")]
+[node name="LevelFlag" parent="LevelFlagController" unique_id=698417457 instance=ExtResource("5_pu1n1")]
 position = Vector2(395, 1122)
 level_scene_path = "uid://6u3i4l2ycnsj"
 
-[node name="FlagBullet" parent="FlagController/Flag" unique_id=1426610057 instance=ExtResource("7_5jdw0")]
+[node name="LevelFlagBullet" parent="LevelFlagController/LevelFlag" unique_id=1426610057 instance=ExtResource("7_5jdw0")]
 position = Vector2(16, -14)
 
-[node name="FlagBullet2" parent="FlagController/Flag" unique_id=17866381 instance=ExtResource("7_5jdw0")]
+[node name="LevelFlagBullet2" parent="LevelFlagController/LevelFlag" unique_id=17866381 instance=ExtResource("7_5jdw0")]
 position = Vector2(26, -24)
 
-[node name="FlagBullet3" parent="FlagController/Flag" unique_id=1693912104 instance=ExtResource("7_5jdw0")]
+[node name="LevelFlagBullet3" parent="LevelFlagController/LevelFlag" unique_id=1693912104 instance=ExtResource("7_5jdw0")]
 position = Vector2(28, -38)
 
-[node name="FlagBullet4" parent="FlagController/Flag" unique_id=183130287 instance=ExtResource("7_5jdw0")]
+[node name="LevelFlagBullet4" parent="LevelFlagController/LevelFlag" unique_id=183130287 instance=ExtResource("7_5jdw0")]
 position = Vector2(43, -45)
 
-[node name="Flag2" parent="FlagController" unique_id=2107266607 instance=ExtResource("5_pu1n1")]
+[node name="LevelFlag2" parent="LevelFlagController" unique_id=2107266607 instance=ExtResource("5_pu1n1")]
 position = Vector2(455, 1064)
 level_scene_path = "uid://6u3i3l2ycnsj"
 
-[node name="FlagBullet" parent="FlagController/Flag2" unique_id=2061449260 instance=ExtResource("7_5jdw0")]
+[node name="LevelFlagBullet" parent="LevelFlagController/LevelFlag2" unique_id=2061449260 instance=ExtResource("7_5jdw0")]
 position = Vector2(16, -24)
 
-[node name="FlagBullet2" parent="FlagController/Flag2" unique_id=364536951 instance=ExtResource("7_5jdw0")]
+[node name="LevelFlagBullet2" parent="LevelFlagController/LevelFlag2" unique_id=364536951 instance=ExtResource("7_5jdw0")]
 position = Vector2(172, -29)
 
-[node name="Flag3" parent="FlagController" unique_id=1154152721 instance=ExtResource("5_pu1n1")]
+[node name="LevelFlag3" parent="LevelFlagController" unique_id=1154152721 instance=ExtResource("5_pu1n1")]
 position = Vector2(654, 1040)
 level_scene_path = "uid://cqxh203e5mu8g"
 
-[node name="FlagBullet" parent="FlagController/Flag3" unique_id=2067787307 instance=ExtResource("7_5jdw0")]
+[node name="LevelFlagBullet" parent="LevelFlagController/LevelFlag3" unique_id=2067787307 instance=ExtResource("7_5jdw0")]
 position = Vector2(31, 4)
 
-[node name="FlagBullet2" parent="FlagController/Flag3" unique_id=883187662 instance=ExtResource("7_5jdw0")]
+[node name="LevelFlagBullet2" parent="LevelFlagController/LevelFlag3" unique_id=883187662 instance=ExtResource("7_5jdw0")]
 position = Vector2(57, 15)
 
-[node name="FlagBullet3" parent="FlagController/Flag3" unique_id=1054957361 instance=ExtResource("7_5jdw0")]
+[node name="LevelFlagBullet3" parent="LevelFlagController/LevelFlag3" unique_id=1054957361 instance=ExtResource("7_5jdw0")]
 position = Vector2(86, 11)
 
-[node name="FlagBullet4" parent="FlagController/Flag3" unique_id=587132134 instance=ExtResource("7_5jdw0")]
+[node name="LevelFlagBullet4" parent="LevelFlagController/LevelFlag3" unique_id=587132134 instance=ExtResource("7_5jdw0")]
 position = Vector2(143, -27)
 
-[node name="FlagBullet5" parent="FlagController/Flag3" unique_id=242340909 instance=ExtResource("7_5jdw0")]
+[node name="LevelFlagBullet5" parent="LevelFlagController/LevelFlag3" unique_id=242340909 instance=ExtResource("7_5jdw0")]
 position = Vector2(145, -45)
 
-[node name="Flag4" parent="FlagController" unique_id=1438375650 instance=ExtResource("5_pu1n1")]
+[node name="LevelFlag4" parent="LevelFlagController" unique_id=1438375650 instance=ExtResource("5_pu1n1")]
 position = Vector2(735, 934)
 level_scene_path = "uid://ha3ty12nnta3"
 

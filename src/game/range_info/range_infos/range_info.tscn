@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://frjkwtph1ejr"]
+
+[ext_resource type="Texture2D" uid="uid://cae3li7n2ql51" path="res://game/range_info/range_infos/range_circle_gradient_texture.tres" id="2_hmd1o"]
+[ext_resource type="Script" uid="uid://c55tnaxc7lwmp" path="res://game/range_info/range_infos/range_info.gd" id="2_xrkrr"]
+[ext_resource type="Script" uid="uid://dwfq8ydsvelbm" path="res://game/range_info/range_infos/range_circle.gd" id="3_a7tnm"]
+
+[node name="RangeInfo" type="Control" unique_id=1039592159]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("2_xrkrr")
+
+[node name="MinRangeCircle" type="TextureRect" parent="." unique_id=998817870]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -50.0
+offset_right = 50.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1e-05, 1e-05)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+mouse_filter = 2
+texture = ExtResource("2_hmd1o")
+script = ExtResource("3_a7tnm")
+
+[node name="MaxRangeCircle" type="TextureRect" parent="." unique_id=41509049]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -50.0
+offset_right = 50.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+mouse_filter = 2
+texture = ExtResource("2_hmd1o")
+script = ExtResource("3_a7tnm")

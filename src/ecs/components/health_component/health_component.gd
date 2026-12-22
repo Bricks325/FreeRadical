@@ -11,16 +11,16 @@ const health_bar_path: NodePath = ^"HealthBar"
 
 
 @export var config: HealthComponentNodeConfig:
-	set(v): 
-		SignalUtils.reconnect_resource_changed(config, v, _on_config_changed)
-		config = v
+	set(new_config): 
+		SignalUtils.reconnect_resource_changed(config, new_config, _on_config_changed)
+		config = new_config
 		update_configuration_warnings()
 		queue_redraw()
 
 ## 当前血量。
 var hp: float = 0.0:
-	set(v): 
-		hp = clampf(v, 0, config.hp_max)
+	set(new_hp): 
+		hp = clampf(new_hp, 0, config.hp_max)
 		hp_percent = hp / config.hp_max * 100
 		health_bar.value = hp_percent
 		queue_redraw()

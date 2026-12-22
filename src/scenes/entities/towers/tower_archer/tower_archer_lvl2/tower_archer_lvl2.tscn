@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://71s0bo3xbapv"]
+
+[ext_resource type="Script" uid="uid://8h13iyechbed" path="res://scenes/entities/towers/tower.gd" id="1_ru6qe"]
+[ext_resource type="Resource" uid="uid://basq75gitlnn4" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/node_config_template.tres" id="2_fqoy4"]
+[ext_resource type="Script" uid="uid://fi7qlgp26a6l" path="res://ecs/components/birth_component.gd" id="3_w0fcp"]
+[ext_resource type="Script" uid="uid://dh6veol4k3e2e" path="res://ecs/components/interact_policy_component.gd" id="3_xwafi"]
+[ext_resource type="Resource" uid="uid://bwwum0i25lc4r" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/birth_component/birth_component.tres" id="4_1xtpg"]
+[ext_resource type="Script" uid="uid://dnmvx5m0u5a8m" path="res://ecs/components/record_component/records/price_record.gd" id="4_i03ab"]
+[ext_resource type="PackedScene" uid="uid://bt5cby21sk5sc" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2_shooter/tower_archer_lvl_2_shooter.tscn" id="4_s0mgi"]
+[ext_resource type="Script" uid="uid://cmsakrqf2ax88" path="res://ecs/components/record_component/record_component.gd" id="4_w0fcp"]
+[ext_resource type="Resource" uid="uid://cyu06w5111tt4" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/interact_policy_component/interact_policy_component.tres" id="4_wt6jn"]
+[ext_resource type="Script" uid="uid://bg7rfgwsb54q0" path="res://ecs/components/record_component/records/barrack_record.gd" id="5_1xtpg"]
+[ext_resource type="Script" uid="uid://bsh34v046mn3y" path="res://ecs/components/record_component/records/tower_record.gd" id="5_ru6qe"]
+[ext_resource type="Texture2D" uid="uid://b0v161j76cy6h" path="res://assets/atlas/game/atlas_textures/towers/tower_archers/level2/tower.tres" id="5_x6x6o"]
+[ext_resource type="Script" uid="uid://bsefx8rn7ytcj" path="res://ecs/components/select_component.gd" id="6_itwkp"]
+[ext_resource type="Resource" uid="uid://brlxnb8t33by2" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/sprite_component/sprite_component.tres" id="7_ru6qe"]
+[ext_resource type="Script" uid="uid://bsc0okjq4yvxq" path="res://ecs/components/sprite_component.gd" id="8_w0fcp"]
+[ext_resource type="Resource" uid="uid://d0cl231x0xlqr" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/tower_component/tower_component.tres" id="10_itwkp"]
+[ext_resource type="Script" uid="uid://btc4d4qsa05kv" path="res://ecs/components/upgrade_component/upgrade_component.gd" id="10_rx0by"]
+[ext_resource type="Script" uid="uid://d104itkl6l02e" path="res://ecs/components/tower_component.gd" id="11_1xtpg"]
+[ext_resource type="Resource" uid="uid://muic7m7pj5vt" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/upgrade_component/upgrade_component.tres" id="11_nlkfq"]
+[ext_resource type="Script" uid="uid://dvuc76kx7pdb4" path="res://ecs/components/sell_component.gd" id="12_6s5nc"]
+[ext_resource type="Resource" uid="uid://dawfxvenud0qp" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/sell_component/sell_component.tres" id="13_fqoy4"]
+[ext_resource type="Resource" uid="uid://drjn2yiohoyl6" path="res://scenes/entities/towers/tower_archer/tower_archer_lvl_2/template/select_component/select_component.tres" id="16_xwafi"]
+
+[node name="TowerArcherLvl2" type="Node2D" unique_id=1010851235]
+script = ExtResource("1_ru6qe")
+node_config_template = ExtResource("2_fqoy4")
+metadata/_custom_type_script = "uid://dnp44u8703gud"
+
+[node name="SpriteComponent" type="Node2D" parent="." unique_id=40235501]
+process_mode = 4
+position = Vector2(0, -49)
+script = ExtResource("8_w0fcp")
+config = ExtResource("7_ru6qe")
+metadata/_custom_type_script = "uid://bsc0okjq4yvxq"
+
+[node name="Sprite2D" type="Sprite2D" parent="SpriteComponent" unique_id=708564869]
+texture = ExtResource("5_x6x6o")
+
+[node name="InteractPolicyComponent" type="Node2D" parent="." unique_id=955754117]
+process_mode = 4
+script = ExtResource("3_xwafi")
+config = ExtResource("4_wt6jn")
+metadata/_custom_type_script = "uid://dh6veol4k3e2e"
+
+[node name="BirthComponent" type="Node2D" parent="." unique_id=1098594592]
+process_mode = 4
+script = ExtResource("3_w0fcp")
+config = ExtResource("4_1xtpg")
+metadata/_custom_type_script = "uid://fi7qlgp26a6l"
+
+[node name="RecordComponent" type="Node2D" parent="." unique_id=1028840481]
+process_mode = 4
+script = ExtResource("4_w0fcp")
+metadata/_custom_type_script = "uid://cmsakrqf2ax88"
+
+[node name="BarrackRecord" type="Node2D" parent="RecordComponent" unique_id=1274133496]
+process_mode = 4
+script = ExtResource("5_1xtpg")
+metadata/_custom_type_script = "uid://bg7rfgwsb54q0"
+
+[node name="PriceRecord" type="Node2D" parent="RecordComponent" unique_id=979424814]
+process_mode = 4
+script = ExtResource("4_i03ab")
+metadata/_custom_type_script = "uid://dnmvx5m0u5a8m"
+
+[node name="TowerRecord" type="Node2D" parent="RecordComponent" unique_id=772611295]
+process_mode = 4
+script = ExtResource("5_ru6qe")
+metadata/_custom_type_script = "uid://bsh34v046mn3y"
+
+[node name="SelectComponent" type="Node2D" parent="." unique_id=1451324403]
+process_mode = 4
+script = ExtResource("6_itwkp")
+config = ExtResource("16_xwafi")
+metadata/_custom_type_script = "uid://bsefx8rn7ytcj"
+
+[node name="TowerComponent" type="Node2D" parent="." unique_id=1705871166]
+script = ExtResource("11_1xtpg")
+config = ExtResource("10_itwkp")
+metadata/_custom_type_script = "uid://d104itkl6l02e"
+
+[node name="TowerArcherLvl2Shooter" parent="TowerComponent" unique_id=2011504655 instance=ExtResource("4_s0mgi")]
+position = Vector2(-15, -60)
+
+[node name="TowerArcherLvl2Shooter2" parent="TowerComponent" unique_id=334249118 instance=ExtResource("4_s0mgi")]
+position = Vector2(16, -59)
+
+[node name="SellComponent" type="Node2D" parent="." unique_id=1064710943]
+process_mode = 4
+script = ExtResource("12_6s5nc")
+config = ExtResource("13_fqoy4")
+metadata/_custom_type_script = "uid://dvuc76kx7pdb4"
+
+[node name="UpgradeComponent" type="Node2D" parent="." unique_id=1808094239]
+process_mode = 4
+script = ExtResource("10_rx0by")
+config = ExtResource("11_nlkfq")
+metadata/_custom_type_script = "uid://btc4d4qsa05kv"

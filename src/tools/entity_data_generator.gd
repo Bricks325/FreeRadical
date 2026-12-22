@@ -11,7 +11,7 @@ const DATA_DIR: String = "res://data/"
 func _run() -> void:
 	var entity_scene_states: Array[SceneState] = []
 	
-	for file: String in PathUtils.glob(ENTITY_SCENES_DIR, "*.tscn"):
+	for file: String in PathUtils.recursive_glob(ENTITY_SCENES_DIR, "*.tscn"):
 		var scene: PackedScene = load(file)
 		var state: SceneState = scene.get_state()
 		entity_scene_states.append(state)

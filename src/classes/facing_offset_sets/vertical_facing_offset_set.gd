@@ -8,18 +8,18 @@ class_name VerticalFacingOffsetSet
 
 ## 上方向的偏移。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var up := Vector2.ZERO:
-	set(v):
-		up = v
+	set(new_up):
+		up = new_up
 		emit_changed()
 ## 下方向的偏移。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var down := Vector2.ZERO:
-	set(v):
-		down = v
+	set(new_down):
+		down = new_down
 		emit_changed()
 ## 是否启用朝向左方向时镜像。
 @export var flip_on_left: bool = false:
-	set(v):
-		flip_on_left = v
+	set(new_flip_on_left):
+		flip_on_left = new_flip_on_left
 		notify_property_list_changed()
 
 

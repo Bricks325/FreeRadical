@@ -30,9 +30,9 @@ atlas_list = NodePath("../VBoxContainer/AtlasListVBoxContainer/AtlasList")
 output_dir_line_edit = NodePath("../VBoxContainer/OutputDirHBoxContainer/OutputDirLineEdit")
 output_dir_browse_button = NodePath("../VBoxContainer/OutputDirHBoxContainer/OutputDirBrowseButton")
 output_dir_dialog = NodePath("../VBoxContainer/OutputDirHBoxContainer/OutputDirDialog")
-start_button = NodePath("../VBoxContainer/GenerateHBoxContainer/StartButton")
-generate_atlas_texture_check_button = NodePath("../VBoxContainer/GenerateHBoxContainer/GenerateAtlasTextureCheckButton")
-generate_sprite_frames_check_button = NodePath("../VBoxContainer/GenerateHBoxContainer/GenerateSpriteFramesCheckButton")
+start_button = NodePath("../VBoxContainer/GenerateVBoxContainer/StartButton")
+generate_atlas_texture_check_button = NodePath("../VBoxContainer/GenerateVBoxContainer/GenerateAtlasTextureCheckButton")
+generate_sprite_frames_check_button = NodePath("../VBoxContainer/GenerateVBoxContainer/GenerateSpriteFramesCheckButton")
 metadata/_custom_type_script = "uid://dkvvc1tjtrt43"
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2062730582]
@@ -46,8 +46,8 @@ layout_mode = 2
 text = "目标目录"
 
 [node name="TargetDirLineEdit" type="LineEdit" parent="VBoxContainer/TargetDirHBoxContainer" unique_id=821946829]
-custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
+size_flags_horizontal = 3
 
 [node name="TargetDirBrowseButton" type="Button" parent="VBoxContainer/TargetDirHBoxContainer" unique_id=777913689]
 layout_mode = 2
@@ -105,8 +105,8 @@ layout_mode = 2
 text = "输出目录"
 
 [node name="OutputDirLineEdit" type="LineEdit" parent="VBoxContainer/OutputDirHBoxContainer" unique_id=2002094292]
-custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
+size_flags_horizontal = 3
 
 [node name="OutputDirBrowseButton" type="Button" parent="VBoxContainer/OutputDirHBoxContainer" unique_id=1320135413]
 layout_mode = 2
@@ -120,20 +120,20 @@ initial_position = 1
 size = Vector2i(939, 360)
 file_mode = 2
 
-[node name="GenerateHBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1556734825]
+[node name="GenerateVBoxContainer" type="VBoxContainer" parent="VBoxContainer" unique_id=2060826046]
 layout_mode = 2
 
-[node name="StartButton" type="Button" parent="VBoxContainer/GenerateHBoxContainer" unique_id=972069339]
-layout_mode = 2
-tooltip_text = "开始处理所选图集"
-text = "开始处理图集"
-
-[node name="GenerateAtlasTextureCheckButton" type="CheckButton" parent="VBoxContainer/GenerateHBoxContainer" unique_id=1782594936]
+[node name="GenerateAtlasTextureCheckButton" type="CheckButton" parent="VBoxContainer/GenerateVBoxContainer" unique_id=1782594936]
 layout_mode = 2
 button_pressed = true
 text = "生成 AtlasTexture"
 
-[node name="GenerateSpriteFramesCheckButton" type="CheckButton" parent="VBoxContainer/GenerateHBoxContainer" unique_id=659087492]
+[node name="GenerateSpriteFramesCheckButton" type="CheckButton" parent="VBoxContainer/GenerateVBoxContainer" unique_id=659087492]
 layout_mode = 2
 button_pressed = true
 text = "生成 SpriteFrames"
+
+[node name="StartButton" type="Button" parent="VBoxContainer/GenerateVBoxContainer" unique_id=972069339]
+layout_mode = 2
+tooltip_text = "开始处理所选图集"
+text = "开始处理图集"

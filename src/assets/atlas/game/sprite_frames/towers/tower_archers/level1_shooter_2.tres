@@ -1,0 +1,81 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://yjsg6x8pfun3"]
+
+[ext_resource type="Texture2D" uid="uid://ism63upo5mam" path="res://assets/atlas/game_01.png" id="1_a68dq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k08ml"]
+atlas = ExtResource("1_a68dq")
+region = Rect2(1880, 3, 214, 223)
+margin = Rect2(92, 61, 126, 113)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5inxx"]
+atlas = ExtResource("1_a68dq")
+region = Rect2(1488, 3, 194, 251)
+margin = Rect2(94, 61, 146, 85)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_208l3"]
+atlas = ExtResource("1_a68dq")
+region = Rect2(3554, 219, 188, 234)
+margin = Rect2(102, 61, 152, 102)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uees1"]
+atlas = ExtResource("1_a68dq")
+region = Rect2(2732, 3, 197, 234)
+margin = Rect2(102, 61, 143, 102)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4xnf5"]
+atlas = ExtResource("1_a68dq")
+region = Rect2(2931, 3, 197, 234)
+margin = Rect2(102, 61, 143, 102)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7txb"]
+atlas = ExtResource("1_a68dq")
+region = Rect2(1684, 3, 194, 251)
+margin = Rect2(94, 61, 146, 85)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k08ml")
+}],
+"loop": 1,
+"name": &"idle_left_right",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5inxx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_208l3")
+}],
+"loop": 0,
+"name": &"skill_basic_left_right_recovery",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uees1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4xnf5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4xnf5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7txb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7txb")
+}],
+"loop": 0,
+"name": &"skill_basic_left_right_startup",
+"speed": 30.0
+}]

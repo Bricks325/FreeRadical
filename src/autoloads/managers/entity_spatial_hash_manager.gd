@@ -75,7 +75,7 @@ func get_cell_by_grid_position(grid_x: int, grid_y: int) -> SpaceIndexCell:
 
 
 ## 通过空间哈希网格搜索椭圆环范围内目标。
-func search_entities_in_elliptical_annulus(
+func search_entities_in_elliptical_ring(
 		search_global_position: Vector2,
 		outer_radius: float,
 		inner_radius: float,
@@ -98,7 +98,7 @@ func search_entities_in_elliptical_annulus(
 
 			var pending_entities: Array[Entity] = cell.get_entity_group(faction, entity_type)
 			for entity: Entity in pending_entities:
-				if not MathUtils.is_in_elliptical_annulus(search_global_position, entity.global_position, outer_radius, inner_radius, aspect):
+				if not MathUtils.is_in_elliptical_ring(search_global_position, entity.global_position, outer_radius, inner_radius, aspect):
 					continue
 					
 				entities.append(entity)
@@ -108,8 +108,8 @@ func search_entities_in_elliptical_annulus(
 
 ## 通过空间哈希网格搜索椭圆环范围内目标。[br][br]
 ## [param filter]: 过滤函数。返回 [code]false[/code] 表示被过滤。[br][br]
-## 与 [method EntityManager.search_entities_in_elliptical_annulus] 不同的是，支持过滤函数。
-func search_entities_in_elliptical_annulus_filtered(
+## 与 [method EntityManager.search_entities_in_elliptical_ring] 不同的是，支持过滤函数。
+func search_entities_in_elliptical_ring_filtered(
 		search_global_position: Vector2,
 		outer_radius: float,
 		inner_radius: float,
@@ -133,7 +133,7 @@ func search_entities_in_elliptical_annulus_filtered(
 
 			var pending_entities: Array[Entity] = cell.get_entity_group(faction, entity_type)
 			for entity: Entity in pending_entities:
-				if not MathUtils.is_in_elliptical_annulus(search_global_position, entity.global_position, outer_radius, inner_radius, aspect):
+				if not MathUtils.is_in_elliptical_ring(search_global_position, entity.global_position, outer_radius, inner_radius, aspect):
 					continue
 					
 				if not filter.call(entity):

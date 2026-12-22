@@ -1,0 +1,19 @@
+{
+	"main_01.png": {
+		"atlas_textures\\main_background.png": {
+			"region": [
+				3,
+				3,
+				2554,
+				1436
+			],
+			"margin": [
+				0,
+				0,
+				0,
+				0
+			],
+			"aliases": []
+		}
+	}
+}

@@ -1,0 +1,9 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://c8f8ku3aur2cx"]
+
+[ext_resource type="Texture2D" uid="uid://b5pymabcshe18" path="res://assets/atlas/game_gui_01.png" id="1_183fy"]
+
+[resource]
+atlas = ExtResource("1_183fy")
+region = Rect2(3652, 666, 109, 97)
+margin = Rect2(0, 0, 0, 1)
+filter_clip = true

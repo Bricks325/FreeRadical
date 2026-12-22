@@ -1,0 +1,85 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dswm6xggh6i0h"]
+
+[ext_resource type="Texture2D" uid="uid://ism63upo5mam" path="res://assets/atlas/game_01.png" id="1_lr5gg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_io686"]
+atlas = ExtResource("1_lr5gg")
+region = Rect2(1081, 2059, 114, 109)
+margin = Rect2(27, 6, 51, 23)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8h183"]
+atlas = ExtResource("1_lr5gg")
+region = Rect2(1991, 2050, 119, 113)
+margin = Rect2(26, 5, 46, 19)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7uqwi"]
+atlas = ExtResource("1_lr5gg")
+region = Rect2(154, 2047, 121, 116)
+margin = Rect2(24, 3, 44, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_apvxx"]
+atlas = ExtResource("1_lr5gg")
+region = Rect2(1212, 2639, 57, 52)
+margin = Rect2(55, 51, 108, 80)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3f8sq"]
+atlas = ExtResource("1_lr5gg")
+region = Rect2(3, 2488, 71, 75)
+margin = Rect2(48, 33, 94, 57)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8a8wo"]
+atlas = ExtResource("1_lr5gg")
+region = Rect2(2465, 2233, 97, 103)
+margin = Rect2(34, 11, 68, 29)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_io686")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_io686")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8h183")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8h183")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7uqwi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7uqwi")
+}],
+"loop": 0,
+"name": &"affect_recovery",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_apvxx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3f8sq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3f8sq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8a8wo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8a8wo")
+}],
+"loop": 0,
+"name": &"affect_startup",
+"speed": 30.0
+}]

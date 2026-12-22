@@ -1,1 +1,0 @@
-godot -s --headless .\texture_generator.gd

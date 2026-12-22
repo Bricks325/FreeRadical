@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://dnp44u8703gud" path="res://ecs/entity.gd" id="1_cj7rq"]
 [ext_resource type="Resource" uid="uid://bd74jpxu7te5b" path="res://scenes/entities/tower_previews/tower_preview_archer/template/node_config_template.tres" id="2_7plas"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/towers/tower_preview_archer.tres" id="2_gq2ev"]
 [ext_resource type="Script" uid="uid://bsc0okjq4yvxq" path="res://ecs/components/sprite_component.gd" id="4_k1q31"]
 [ext_resource type="Resource" uid="uid://be47sceugb5ui" path="res://scenes/entities/tower_previews/tower_preview_archer/template/sprite_component/sprite_component.tres" id="4_tc1wd"]
+[ext_resource type="Texture2D" uid="uid://b6sxs2idap07" path="res://assets/atlas/game/atlas_textures/towers/tower_archers/level1/upgrade_preview.tres" id="5_u8a4m"]
 
 [node name="TowerPreviewArcher" type="Node2D" unique_id=869103732]
 script = ExtResource("1_cj7rq")
@@ -20,4 +20,4 @@ config = ExtResource("4_tc1wd")
 metadata/_custom_type_script = "uid://bsc0okjq4yvxq"
 
 [node name="Sprite2D" type="Sprite2D" parent="SpriteComponent" unique_id=1097269827]
-texture = ExtResource("2_gq2ev")
+texture = ExtResource("5_u8a4m")

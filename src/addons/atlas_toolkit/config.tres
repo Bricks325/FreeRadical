@@ -4,4 +4,10 @@
 
 [resource]
 script = ExtResource("1_rgyma")
+target_dir = "res://assets/atlas"
+selected_atlas_data_indexes = Dictionary[int, bool]({
+0: true
+})
+output_dir = "res://assets/atlas"
+generate_sprite_frames = false
 metadata/_custom_type_script = "uid://br6086fwpgjh3"

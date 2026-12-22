@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://dnp44u8703gud" path="res://ecs/entity.gd" id="1_sul5g"]
 [ext_resource type="Resource" uid="uid://b20plg1pfxkue" path="res://scenes/entities/tower_builds/tower_build_artillery/template/node_config_template.tres" id="2_rvqrk"]
 [ext_resource type="Script" uid="uid://fi7qlgp26a6l" path="res://ecs/components/birth_component.gd" id="3_dyc0f"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/towers/tower_constructing_0001.tres" id="3_h0uha"]
 [ext_resource type="Script" uid="uid://cmsakrqf2ax88" path="res://ecs/components/record_component/record_component.gd" id="4_4146w"]
 [ext_resource type="Resource" uid="uid://dh6m2aybxmis" path="res://scenes/entities/tower_builds/tower_build_artillery/template/birth_component/birth_component.tres" id="4_actha"]
 [ext_resource type="Resource" uid="uid://b18v6oku601hl" path="res://scenes/entities/tower_builds/tower_build_artillery/template/sprite_component/sprite_component.tres" id="4_avtf4"]
@@ -14,6 +13,7 @@
 [ext_resource type="Resource" uid="uid://xxnde7xfumoe" path="res://scenes/entities/tower_builds/tower_build_artillery/template/build_component/build_component.tres" id="6_gtoq1"]
 [ext_resource type="Script" uid="uid://wwnvcleqo7tf" path="res://ecs/components/build_component/build_component.gd" id="9_actha"]
 [ext_resource type="PackedScene" uid="uid://dxujx8f27haia" path="res://ecs/components/build_component/build_texture_progress_bar.tscn" id="11_8b2s6"]
+[ext_resource type="Texture2D" uid="uid://dab4g3cbvk36v" path="res://assets/atlas/game/atlas_textures/towers/tower_artilleries/level1/building.tres" id="11_nhjxw"]
 
 [node name="TowerBuildArtillery" type="Node2D" unique_id=1530244974]
 script = ExtResource("1_sul5g")
@@ -54,7 +54,7 @@ config = ExtResource("4_avtf4")
 metadata/_custom_type_script = "uid://bsc0okjq4yvxq"
 
 [node name="Sprite2D" type="Sprite2D" parent="SpriteComponent" unique_id=1433762339]
-texture = ExtResource("3_h0uha")
+texture = ExtResource("11_nhjxw")
 
 [node name="BuildComponent" type="Node2D" parent="." unique_id=838809041]
 process_mode = 4
@@ -67,3 +67,5 @@ offset_left = -44.0
 offset_top = -58.0
 offset_right = 46.0
 offset_bottom = -42.0
+texture_under = null
+texture_progress = null

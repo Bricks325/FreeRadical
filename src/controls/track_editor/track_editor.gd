@@ -31,19 +31,19 @@ const STYLE_TYPE_NAME: StringName = &"TrackEditor"
 #region 导出属性
 ## 是否启用鼠标工具栏。
 @export var mouse_tool_bar_enabled: bool = false:
-	set(v):
-		mouse_tool_bar_enabled = v
+	set(new_mouse_tool_bar_enabled):
+		mouse_tool_bar_enabled = new_mouse_tool_bar_enabled
 		if mouse_tool_bar:
-			_set_mouse_tool_bar_visible(v)
+			_set_mouse_tool_bar_visible(new_mouse_tool_bar_enabled)
 
 	#region 轨道属性
 @export_group("Track")
 ## 是否启用多轨道模式。
 @export var multiple_track_enabled: bool = true:
-	set(v):
-		multiple_track_enabled = v
+	set(new_multiple_track_enabled):
+		multiple_track_enabled = new_multiple_track_enabled
 		if add_track_button:
-			_set_multiple_track_section_visible(v)
+			_set_multiple_track_section_visible(new_multiple_track_enabled)
 ## 项拖动时的吸附阈值。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var snap_threshold: float = 4.0
 
@@ -51,42 +51,42 @@ const STYLE_TYPE_NAME: StringName = &"TrackEditor"
 @export_subgroup("Tick Length")
 ## 轨道刻度像素长度。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var tick_length_pixel: float = 75.0:
-	set(v):
-		tick_length_pixel = v
+	set(new_tick_length_pixel):
+		tick_length_pixel = new_tick_length_pixel
 		if ruler:
 			_refresh_ruler()
 ## 最小轨道刻度长度。
 @export var min_tick_length: float = 0.1:
-	set(v):
-		min_tick_length = v
+	set(new_min_tick_length):
+		min_tick_length = new_min_tick_length
 		if tick_length_spin_box:
-			tick_length_spin_box.min_value = v
+			tick_length_spin_box.min_value = new_min_tick_length
 		if tick_length_slider:
-			tick_length_slider.min_value = v
+			tick_length_slider.min_value = new_min_tick_length
 ## 最大轨道刻度长度。
 @export var max_tick_length: float = 100.0:
-	set(v):
-		max_tick_length = v
+	set(new_max_tick_length):
+		max_tick_length = new_max_tick_length
 		if tick_length_spin_box:
-			tick_length_spin_box.max_value = v
+			tick_length_spin_box.max_value = new_max_tick_length
 		if tick_length_slider:
-			tick_length_slider.max_value = v
+			tick_length_slider.max_value = new_max_tick_length
 ## 轨道刻度长度步长。
 @export var tick_length_step: float = 0.1:
-	set(v):
-		tick_length_step = v
+	set(new_tick_length_step):
+		tick_length_step = new_tick_length_step
 		if tick_length_spin_box:
-			tick_length_spin_box.step = v
+			tick_length_spin_box.step = new_tick_length_step
 		if tick_length_slider:
-			tick_length_slider.step = v
+			tick_length_slider.step = new_tick_length_step
 ## 轨道刻度长度。
 @export var tick_length: float = 10:
-	set(v):
-		tick_length = v
+	set(new_tick_length):
+		tick_length = new_tick_length
 		if tick_length_spin_box:
-			tick_length_spin_box.value = v
+			tick_length_spin_box.value = new_tick_length
 		if tick_length_slider:
-			tick_length_slider.value = v
+			tick_length_slider.value = new_tick_length
 		#endregion
 	#endregion
 #endregion

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://nvbnnvwovpao"]
 
 [ext_resource type="Script" uid="uid://h30p1th8hx0x" path="res://scenes/main/main.gd" id="1_7n028"]
-[ext_resource type="Texture2D" uid="uid://bpgiiva7q52y5" path="res://assets/main_background.png" id="3_ubw8e"]
+[ext_resource type="Texture2D" uid="uid://cuou3bnd3mr5f" path="res://assets/atlas/main/atlas_textures/main_background.tres" id="3_ow5a4"]
 [ext_resource type="Script" uid="uid://dkcjwrd81mf1p" path="res://classes/camera.gd" id="4_kfbq2"]
 [ext_resource type="Script" uid="uid://b2b214g352w4u" path="res://classes/audio_group.gd" id="4_tun4x"]
 [ext_resource type="PackedScene" uid="uid://ipk3bcsxqxn0" path="res://scenes/main/main_ui_canvas_layer/main_ui_canvas_layer.tscn" id="5_3wy1v"]
@@ -19,7 +19,7 @@ music = SubResource("Resource_gw48u")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1089183861]
 position = Vector2(1280, 720)
-texture = ExtResource("3_ubw8e")
+texture = ExtResource("3_ow5a4")
 
 [node name="Camera" type="Camera2D" parent="." unique_id=1240186076]
 limit_left = 0

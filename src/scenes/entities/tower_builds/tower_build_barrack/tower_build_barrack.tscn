@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://dnp44u8703gud" path="res://ecs/entity.gd" id="1_q238n"]
 [ext_resource type="Resource" uid="uid://vh7rr4dp8p2o" path="res://scenes/entities/tower_builds/tower_build_barrack/template/node_config_template.tres" id="2_yll3a"]
-[ext_resource type="Texture2D" path="res://assets/atlas/atlas_textures/towers/tower_constructing_0002.tres" id="3_ditd3"]
 [ext_resource type="Script" uid="uid://fi7qlgp26a6l" path="res://ecs/components/birth_component.gd" id="3_yc7jy"]
 [ext_resource type="Resource" uid="uid://dmp8omxwqth4n" path="res://scenes/entities/tower_builds/tower_build_barrack/template/birth_component/birth_component.tres" id="4_hnp1g"]
 [ext_resource type="Script" uid="uid://dnmvx5m0u5a8m" path="res://ecs/components/record_component/records/price_record.gd" id="4_hp0a8"]
@@ -13,6 +12,7 @@
 [ext_resource type="Resource" uid="uid://ch3jhlf452wqg" path="res://scenes/entities/tower_builds/tower_build_barrack/template/build_component/build_component.tres" id="6_nfrwa"]
 [ext_resource type="Script" uid="uid://bsc0okjq4yvxq" path="res://ecs/components/sprite_component.gd" id="6_yc7jy"]
 [ext_resource type="Script" uid="uid://wwnvcleqo7tf" path="res://ecs/components/build_component/build_component.gd" id="9_hnp1g"]
+[ext_resource type="Texture2D" uid="uid://dixebw6emoh71" path="res://assets/atlas/game/atlas_textures/towers/tower_barracks/level1/building.tres" id="11_jt4qt"]
 [ext_resource type="PackedScene" uid="uid://dxujx8f27haia" path="res://ecs/components/build_component/build_texture_progress_bar.tscn" id="11_n7e41"]
 
 [node name="TowerBuildBarrack" type="Node2D" unique_id=1530244974]
@@ -54,7 +54,7 @@ config = ExtResource("4_ojpkc")
 metadata/_custom_type_script = "uid://bsc0okjq4yvxq"
 
 [node name="Sprite2D" type="Sprite2D" parent="SpriteComponent" unique_id=1433762339]
-texture = ExtResource("3_ditd3")
+texture = ExtResource("11_jt4qt")
 
 [node name="BuildComponent" type="Node2D" parent="." unique_id=838809041]
 process_mode = 4
@@ -67,3 +67,5 @@ offset_left = -42.0
 offset_top = -56.0
 offset_right = 48.0
 offset_bottom = -40.0
+texture_under = null
+texture_progress = null

@@ -68,8 +68,8 @@ enum SourceType {
 @export_tool_button("设置与更新节点配置模板") var set_and_update_config_template: Callable = _set_and_update_config_template
 ## 节点配置模板。
 @export var node_config_template: NodeConfigTemplateNode:
-	set(v):
-		node_config_template = v
+	set(new_node_config_template):
+		node_config_template = new_node_config_template
 		update_configuration_warnings()
 
 ## 实体场景名称。

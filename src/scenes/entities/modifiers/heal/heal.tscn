@@ -5,8 +5,8 @@
 [ext_resource type="Script" uid="uid://h0vi2yntn7hg" path="res://ecs/components/animated_sprite_component.gd" id="3_vvmdy"]
 [ext_resource type="Script" uid="uid://dj5pmhne1ihna" path="res://ecs/components/modifier_component.gd" id="4_llis2"]
 [ext_resource type="Resource" uid="uid://wclawvtx1lea" path="res://scenes/entities/modifiers/heal/template/animated_sprite_component/animated_sprite_component.tres" id="4_pehpu"]
-[ext_resource type="SpriteFrames" path="res://assets/atlas/sprite_frames/commons/healing_small.tres" id="5_0xtce"]
 [ext_resource type="Resource" uid="uid://2rev4xwcmmrq" path="res://scenes/entities/modifiers/heal/template/modifier_component/modifier_component.tres" id="5_aypc8"]
+[ext_resource type="SpriteFrames" uid="uid://ceclcf02jyrxk" path="res://assets/atlas/game/sprite_frames/modifiers/heal.tres" id="5_j6q0b"]
 
 [node name="Heal" type="Node2D" unique_id=797095383]
 z_index = 500
@@ -21,9 +21,9 @@ config = ExtResource("4_pehpu")
 metadata/_custom_type_script = "uid://h0vi2yntn7hg"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AnimatedSpriteComponent" unique_id=1375230973]
-sprite_frames = ExtResource("5_0xtce")
-animation = &"idle"
-frame_progress = 0.41130558
+sprite_frames = ExtResource("5_j6q0b")
+animation = &"loop"
+frame_progress = 0.20587553
 
 [node name="ModifierComponent" type="Node2D" parent="." unique_id=1650612069]
 process_mode = 4

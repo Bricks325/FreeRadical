@@ -8,9 +8,9 @@
 [ext_resource type="Resource" uid="uid://w7tt6xkqtpis" path="res://scenes/entities/enemies/enemy_goblin/template/interact_policy_component/interact_policy_component.tres" id="4_g3d7t"]
 [ext_resource type="Script" uid="uid://ly8ldtphpxmy" path="res://ecs/components/health_component/health_component.gd" id="4_pvliu"]
 [ext_resource type="PackedScene" uid="uid://c2a35msevnk4d" path="res://ecs/components/health_component/health_bar.tscn" id="6_ujhgg"]
-[ext_resource type="SpriteFrames" path="res://assets/atlas/sprite_frames/enemies_grass/enemy_goblin.tres" id="6_wqawv"]
 [ext_resource type="Script" uid="uid://bsefx8rn7ytcj" path="res://ecs/components/select_component.gd" id="7_g3d7t"]
 [ext_resource type="Script" uid="uid://c1n4jgx6pmhfo" path="res://ecs/components/melee_component.gd" id="7_idosn"]
+[ext_resource type="SpriteFrames" uid="uid://crhgryehkq87k" path="res://assets/atlas/enemies_grass/sprite_frames/enemy_goblin.tres" id="7_uackv"]
 [ext_resource type="Resource" uid="uid://buel7ygo8boyq" path="res://scenes/entities/enemies/enemy_goblin/template/health_component/health_component.tres" id="7_wqawv"]
 [ext_resource type="Script" uid="uid://bqbrh6n3im1ii" path="res://ecs/components/skills/melee_skill.gd" id="9_ppcjn"]
 [ext_resource type="Resource" uid="uid://b4bdkja6fbthr" path="res://scenes/entities/enemies/enemy_goblin/template/nav_path_component/nav_path_component.tres" id="9_ujhgg"]
@@ -40,8 +40,9 @@ metadata/_custom_type_script = "uid://h0vi2yntn7hg"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AnimatedSpriteComponent" unique_id=814028893]
 position = Vector2(0, -19)
-sprite_frames = ExtResource("6_wqawv")
-animation = &"idle_left_right"
+sprite_frames = ExtResource("7_uackv")
+animation = &"walk_down"
+frame_progress = 0.48280734
 
 [node name="HealthComponent" type="Node2D" parent="." unique_id=93345552]
 process_mode = 4

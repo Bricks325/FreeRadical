@@ -36,5 +36,3 @@ func _on_loading_progress_changed(progress: float) -> void:
 
 func _on_loading_finished() -> void:
 	_is_loading_finished = true
-
-

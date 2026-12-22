@@ -14,9 +14,9 @@ class_name MeleeComponentNodeConfig
 @export var motion_animation: FacingAnimationSet = null
 ## 近战位置偏移组。
 @export var block_position_offsets: FacingOffsetSet = null:
-	set(v):
-		SignalUtils.reconnect_resource_changed(block_position_offsets, v, emit_changed)
-		block_position_offsets = v
+	set(new_block_position_offsets):
+		SignalUtils.reconnect_resource_changed(block_position_offsets, new_block_position_offsets, emit_changed)
+		block_position_offsets = new_block_position_offsets
 		emit_changed()
 ## 拦截成本。
 @export var block_cost: int = 1
@@ -24,9 +24,9 @@ class_name MeleeComponentNodeConfig
 @export_group("Blocker")
 ## 搜索资源，用于搜索目标。
 @export var searcher: Searcher:
-	set(v):
-		SignalUtils.reconnect_resource_changed(searcher, v, emit_changed)
-		searcher = v
+	set(new_searcher):
+		SignalUtils.reconnect_resource_changed(searcher, new_searcher, emit_changed)
+		searcher = new_searcher
 		emit_changed()
 ## 最大可以拦截的目标数量。
 @export var max_target_count: int = 1

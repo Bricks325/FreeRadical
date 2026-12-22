@@ -15,4 +15,4 @@ class_name SellComponentNodeConfig
 ## 出售后创建的实体类型。
 @export var created_entity_type: SellComponent.CreatedEntityType = SellComponent.CreatedEntityType.TOWER_HOLDER
 ## 出售按钮数据。
-@export var select_menu_sell_button_data: SelectMenuButtonData = null
+@export var select_menu_button_data: SelectMenuButtonData = null

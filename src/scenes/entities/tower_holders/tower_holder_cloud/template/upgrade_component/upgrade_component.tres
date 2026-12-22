@@ -4,5 +4,6 @@
 [ext_resource type="Resource" uid="uid://gnoev38g8chv" path="res://scenes/entities/tower_holders/tower_holder_common_upgrade_items.tres" id="2_xxrrs"]
 
 [resource]
+resource_local_to_scene = true
 script = ExtResource("1_xxrrs")
 upgrade_items = ExtResource("2_xxrrs")

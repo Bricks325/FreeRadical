@@ -8,9 +8,9 @@ class_name MeleeSkill
 
 
 @export var config: MeleeSkillNodeConfig:
-	set(v):
-		SignalUtils.reconnect_resource_changed(config, v, _on_config_changed)
-		config = v
+	set(new_config):
+		SignalUtils.reconnect_resource_changed(config, new_config, _on_config_changed)
+		config = new_config
 		update_configuration_warnings()
 		queue_redraw()
 

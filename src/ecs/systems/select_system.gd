@@ -71,7 +71,7 @@ func _process_select_mode() -> void:
 			var rally_max_radius: float = barrack_c.config.rally_max_radius
 			var rally_min_radius: float = barrack_c.config.rally_min_radius
 	
-			if MathUtils.is_in_elliptical_annulus(
+			if MathUtils.is_in_elliptical_ring(
 				entity_global_position,
 				mouse_global_position,
 				rally_max_radius,
@@ -82,7 +82,7 @@ func _process_select_mode() -> void:
 				var angle: float = entity_global_position.angle_to_point(mouse_global_position)
 				
 				var rally_center_global_position: Vector2 = entity_global_position
-				if MathUtils.is_in_elliptical_annulus(
+				if MathUtils.is_in_elliptical_ring(
 					entity_global_position,
 					mouse_global_position,
 					rally_min_radius

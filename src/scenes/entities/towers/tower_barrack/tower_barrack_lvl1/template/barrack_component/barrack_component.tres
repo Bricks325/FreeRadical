@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="BarrackComponentNodeConfig" format=3 uid="uid://bm4wperattgdb"]
+
+[ext_resource type="Resource" uid="uid://clhshesmvk8at" path="res://scenes/entities/towers/tower_barrack/birth_audio_group.tres" id="1_kc2t1"]
+[ext_resource type="Script" uid="uid://t3k6wl7of3fr" path="res://classes/node_configs/components/barrack_component_node_config.gd" id="2_1jjeq"]
+[ext_resource type="Resource" uid="uid://br3xlagaeimgi" path="res://scenes/entities/resources/select_menu_button_data/rally.tres" id="3_i7vqs"]
+[ext_resource type="Resource" uid="uid://bbe2angsmvg4h" path="res://scenes/entities/towers/tower_barrack/spawn_action_timing.tres" id="4_n2gdk"]
+[ext_resource type="Script" uid="uid://2lrtb66sm36i" path="res://classes/facing_offset_sets/any_facing_offset_set.gd" id="5_wymlq"]
+
+[sub_resource type="Resource" id="Resource_2u03i"]
+script = ExtResource("5_wymlq")
+any = Vector2(0, 17.55)
+metadata/_custom_type_script = "uid://2lrtb66sm36i"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("2_1jjeq")
+select_menu_button_data = ExtResource("3_i7vqs")
+formation_radius = 45.0
+rally_audio = ExtResource("1_kc2t1")
+soldier_scene = "uid://f30rl46i8akx"
+spawn_offsets = SubResource("Resource_2u03i")
+max_soldier_count = 2
+spawn_action_timing = ExtResource("4_n2gdk")

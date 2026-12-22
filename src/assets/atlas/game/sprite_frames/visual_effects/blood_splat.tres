@@ -1,0 +1,77 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dko8nk75kh3rk"]
+
+[ext_resource type="Texture2D" uid="uid://ism63upo5mam" path="res://assets/atlas/game_01.png" id="1_6rwk2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xhjnj"]
+atlas = ExtResource("1_6rwk2")
+region = Rect2(1856, 396, 22, 26)
+margin = Rect2(0, 7, 5, 17)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vr1ak"]
+atlas = ExtResource("1_6rwk2")
+region = Rect2(3744, 328, 20, 30)
+margin = Rect2(3, 5, 7, 13)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n8jch"]
+atlas = ExtResource("1_6rwk2")
+region = Rect2(3744, 294, 19, 32)
+margin = Rect2(6, 5, 8, 11)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iaukg"]
+atlas = ExtResource("1_6rwk2")
+region = Rect2(3744, 360, 17, 35)
+margin = Rect2(9, 3, 10, 8)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6kdv4"]
+atlas = ExtResource("1_6rwk2")
+region = Rect2(3744, 219, 17, 39)
+margin = Rect2(6, 2, 10, 4)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ndvci"]
+atlas = ExtResource("1_6rwk2")
+region = Rect2(1856, 352, 14, 42)
+margin = Rect2(3, 0, 13, 1)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xhjnj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vr1ak")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n8jch")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n8jch")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iaukg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iaukg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6kdv4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6kdv4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ndvci")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ndvci")
+}],
+"loop": 0,
+"name": &"once",
+"speed": 30.0
+}]

@@ -37,9 +37,9 @@ enum GetValueMode {
 @export var center_at_target: bool = false
 ## 搜索资源，用于搜索目标。
 @export var searcher: Searcher = null:
-	set(v): 
-		SignalUtils.reconnect_resource_changed(searcher, v, emit_changed)
-		searcher = v
+	set(new_searcher): 
+		SignalUtils.reconnect_resource_changed(searcher, new_searcher, emit_changed)
+		searcher = new_searcher
 		emit_changed()
 
 ## 当前值，根据取值模式计算，已有值跳过计算。
@@ -96,7 +96,7 @@ func get_value(source: Entity, target: Entity) -> float:
 		GetValueMode.RANDOM:
 			return randf_range(min_value, max_value)
 		GetValueMode.ELLIPTICAL_FALLOFF:
-			return MathUtils.remap_to_elliptical_annulus(
+			return MathUtils.remap_to_elliptical_ring(
 				source.global_position, 
 				target.global_position, 
 				searcher.max_radius,

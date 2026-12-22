@@ -4,12 +4,12 @@
 [ext_resource type="Resource" uid="uid://ysy6bqbvt7n4" path="res://scenes/entities/enemies/enemy_ogre/template/node_config_template.tres" id="2_uwk1l"]
 [ext_resource type="Script" uid="uid://h0vi2yntn7hg" path="res://ecs/components/animated_sprite_component.gd" id="3_qm3il"]
 [ext_resource type="Script" uid="uid://dh6veol4k3e2e" path="res://ecs/components/interact_policy_component.gd" id="3_w3aui"]
-[ext_resource type="SpriteFrames" path="res://assets/atlas/sprite_frames/enemies_grass/enemy_ogre.tres" id="4_4svom"]
 [ext_resource type="Resource" uid="uid://cuhnmmb0mekgx" path="res://scenes/entities/enemies/enemy_ogre/template/interact_policy_component/interact_policy_component.tres" id="4_qy7lq"]
 [ext_resource type="Script" uid="uid://ly8ldtphpxmy" path="res://ecs/components/health_component/health_component.gd" id="4_uwk1l"]
 [ext_resource type="Resource" uid="uid://cknnnjhvrnyc4" path="res://scenes/entities/enemies/enemy_ogre/template/animated_sprite_component/animated_sprite_component.tres" id="4_xaom1"]
 [ext_resource type="Script" uid="uid://c1n4jgx6pmhfo" path="res://ecs/components/melee_component.gd" id="6_cktve"]
 [ext_resource type="PackedScene" uid="uid://c2a35msevnk4d" path="res://ecs/components/health_component/health_bar.tscn" id="6_k58om"]
+[ext_resource type="SpriteFrames" uid="uid://b4h680rbrx0dj" path="res://assets/atlas/enemies_grass/sprite_frames/enemy_ogre.tres" id="7_4abax"]
 [ext_resource type="Script" uid="uid://bsefx8rn7ytcj" path="res://ecs/components/select_component.gd" id="7_w3aui"]
 [ext_resource type="Script" uid="uid://bqbrh6n3im1ii" path="res://ecs/components/skills/melee_skill.gd" id="8_gm0c1"]
 [ext_resource type="Resource" uid="uid://dcuh2xgfnymvo" path="res://scenes/entities/enemies/enemy_ogre/template/health_component/health_component.tres" id="8_lhua2"]
@@ -40,8 +40,8 @@ metadata/_custom_type_script = "uid://h0vi2yntn7hg"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AnimatedSpriteComponent" unique_id=814028893]
 position = Vector2(0, -45)
-sprite_frames = ExtResource("4_4svom")
-animation = &"idle_left_right"
+sprite_frames = ExtResource("7_4abax")
+animation = &"die_left_right_recovery"
 
 [node name="HealthComponent" type="Node2D" parent="." unique_id=93345552]
 process_mode = 4

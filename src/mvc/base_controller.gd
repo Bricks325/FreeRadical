@@ -14,9 +14,9 @@ var model: BaseModel
 
 
 func _ready() -> void:
-    model = create_model()
-    _connect_signals()
-    refresh_view()
+	model = create_model()
+	_connect_signals()
+	refresh_view()
 
 
 ## 连接信号槽时调用的回调方法。
@@ -31,15 +31,15 @@ func create_model() -> BaseModel
 
 ## 刷新视图。
 func refresh_view() -> void:
-    view.on_refresh(model)
+	view.on_refresh(model)
 
 
 ## 请求刷新视图。
-func request_refresh() -> void:
-    view.request_refresh(model)
+func request_refresh_view() -> void:
+	view.request_refresh(model)
 
 
 ## 连接信号槽。
 func _connect_signals() -> void:
-    model.changed.connect(request_refresh)
-    on_connect_signals()
+	model.changed.connect(request_refresh_view)
+	on_connect_signals()

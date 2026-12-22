@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="NodeConfigTemplateNode" format=3 uid="uid://bix4hxwa2yv4t"]
+
+[ext_resource type="Script" uid="uid://cqykrt544dapb" path="res://classes/node_configs/node_config_template_node.gd" id="1_tpthp"]
+[ext_resource type="Resource" uid="uid://cthnqd8go0wl8" path="res://scenes/entities/towers/tower_mage/tower_mage_lvl3_bullet/template/animated_sprite_component/animated_sprite_component.tres" id="2_1i7gt"]
+[ext_resource type="Resource" uid="uid://bjmsq22bk0dxj" path="res://scenes/entities/towers/tower_mage/tower_mage_lvl3_bullet/template/bullet_component/bullet_component.tres" id="3_pw737"]
+
+[sub_resource type="Resource" id="Resource_4hmav"]
+script = ExtResource("1_tpthp")
+name = "AnimatedSpriteComponent"
+config = ExtResource("2_1i7gt")
+
+[sub_resource type="Resource" id="Resource_jv0gj"]
+script = ExtResource("1_tpthp")
+name = "BulletComponent"
+config = ExtResource("3_pw737")
+
+[resource]
+script = ExtResource("1_tpthp")
+children = Array[ExtResource("1_tpthp")]([SubResource("Resource_4hmav"), SubResource("Resource_jv0gj")])
+children_dict = Dictionary[String, ExtResource("1_tpthp")]({
+"AnimatedSpriteComponent": SubResource("Resource_4hmav"),
+"BulletComponent": SubResource("Resource_jv0gj")
+})

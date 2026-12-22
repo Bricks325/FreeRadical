@@ -8,15 +8,15 @@ class_name OffsetComponentNodeConfig
 
 ## 击中位置偏移组。
 @export var hit_offsets: FacingOffsetSet = null:
-	set(v): 
-		SignalUtils.reconnect_resource_changed(hit_offsets, v, emit_changed)
-		hit_offsets = v
+	set(new_hit_offsets): 
+		SignalUtils.reconnect_resource_changed(hit_offsets, new_hit_offsets, emit_changed)
+		hit_offsets = new_hit_offsets
 		emit_changed()
 ## 光环位置偏移组。
 @export var aura_offsets: FacingOffsetSet = null:
-	set(v): 
-		SignalUtils.reconnect_resource_changed(aura_offsets, v, emit_changed)
-		aura_offsets = v
+	set(new_aura_offsets): 
+		SignalUtils.reconnect_resource_changed(aura_offsets, new_aura_offsets, emit_changed)
+		aura_offsets = new_aura_offsets
 		emit_changed()
 
 
