@@ -1,36 +1,36 @@
 extends Control
-class_name RangeInfo
+class_name BaseRangeInfo
+## 范围信息基类。
 
-
-@export_custom(PROPERTY_HINT_NONE, "suffix: s") var size_tween_duration: float = 0.15
 
 @export_group("Reference")
+## 最小范围圆。
 @export var min_range_circle: RangeCircle
+## 最大范围圆。
 @export var max_range_circle: RangeCircle
 
-var target_entity: Entity = null
-var target_source: Entity = null
-var freed_circle_count: int = 0
+## 显示目标实体。
+var show_target: Entity = null
+## 是否已隐藏。
 var is_hidden: bool = false
 
 
 func _ready() -> void:
-	_update()
+	on_update()
 
 
-func _update() -> void: pass
+## 范围信息更新时调用的回调方法。
+func on_update() -> void: pass
 
 
-func _hide() -> void:
+## 显示范围信息。
+func show_range_info() -> void:
+	is_hidden = false
+
+
+## 隐藏范围信息。
+func hide_range_info() -> void:
 	is_hidden = true
 
 	for circle: RangeCircle in get_children():
-		circle._hide()
-
-
-func free_child(child: RangeCircle) -> void:
-	freed_circle_count += 1
-	child.queue_free()
-
-	if freed_circle_count >= get_child_count():
-		queue_free()
+		circle.hide_circle()

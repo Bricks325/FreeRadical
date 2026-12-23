@@ -1,14 +1,21 @@
-extends RangeInfo
+extends BaseRangeInfo
+## 技能范围信息。
 
 
-func _update() -> void:
-	var skill_c: SkillComponent = target_entity.get_node_or_null(StringConstants.SKILL_COMPONENT_NODE_PATH)
-	var first_skill := skill_c.get_child(0) as SearchSkill
-	if not first_skill:
-		return
+func on_update() -> void:
+	var skill_c: SkillComponent = show_target.get_node_or_null(StringConstants.SKILL_COMPONENT_NODE_PATH)
+	if skill_c:
+		for skill: BaseSkill in skill_c.get_children():
+			skill = skill as SearchSkill
+			if not skill:
+				continue
 
-	var searcher: Searcher = first_skill.config.searcher
-	global_position = first_skill.get_search_global_position(target_entity)
+			var searcher: Searcher = skill.config.searcher
 
-	min_range_circle._show(searcher.min_radius)
-	max_range_circle._show(searcher.max_radius)
+			min_range_circle.show_circle(searcher.min_radius)
+			max_range_circle.show_circle(searcher.max_radius)
+
+			global_position = skill.get_search_global_position(show_target)
+			return
+
+	hide_range_info()

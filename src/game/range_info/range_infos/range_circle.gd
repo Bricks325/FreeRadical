@@ -2,15 +2,17 @@ extends TextureRect
 class_name RangeCircle
 
 
+## 实际大小。
+@export var actual_radius: float = 100.0
 ## y 轴缩放。
 @export_custom(PROPERTY_HINT_NONE, "suffix: x") var y_scale: float = 0.7
-## 缩放补间时长。
+## 缩放缓动时长。
 @export_custom(PROPERTY_HINT_NONE, "suffix: s") var scale_tween_duration: float = 0.15
 
+## 缩放缓动补间。
 var scale_tween: Tween = null
+## 上次显示的半径。
 var last_radius: float = 0.0
-
-@onready var range_info: RangeInfo = get_parent()
 
 
 func _ready() -> void:
@@ -18,26 +20,28 @@ func _ready() -> void:
 	visible = false
 
 
-func _show(radius: float) -> void:
+## 显示圆圈。
+func show_circle(radius: float) -> void:
 	if last_radius == radius:
 		return
+	last_radius = radius
 
 	visible = true
 
 	_create_scale_tween(radius)
 
 
-func _hide() -> void:
+## 隐藏圆圈。
+func hide_circle() -> void:
 	_create_scale_tween(0.0)
 
 	await scale_tween.finished
-	range_info.free_child(self)
+	queue_free()
 
 
+## 创建缩放缓动补间。
 func _create_scale_tween(target_radius: float) -> void:
-	last_radius = target_radius
-
-	var target_scale = target_radius / (size.x / 2) * Vector2.ONE
+	var target_scale = target_radius / actual_radius * Vector2.ONE
 	target_scale.y *= y_scale
 
 	if scale_tween:

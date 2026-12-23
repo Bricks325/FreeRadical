@@ -51,7 +51,7 @@ func play_animation(
 
 	# 处理同步动画。
 	if config.sync_source:
-		var source: Entity = EntityManager.get_entity_by_id(entity.source_id)
+		var source: Entity = entity.get_source()
 		if source and not source.is_waiting():
 			var source_animated_sprite_c: AnimatedSpriteComponent = source.get_node_or_null(StringConstants.ANIMATED_SPRITE_COMPONENT_NODE_PATH)
 			var source_animation: FacingAnimationSet = source_animated_sprite_c.config.sync_animations.get(

@@ -1,10 +1,14 @@
-extends RangeInfo
+extends BaseRangeInfo
+## 兵营集结范围信息。
 
 
-func _update() -> void:
-	var barrack_c: BarrackComponent = target_entity.get_node_or_null(StringConstants.BARRACK_COMPONENT_NODE_PATH)
+func on_update() -> void:
+	var barrack_c: BarrackComponent = show_target.get_node_or_null(StringConstants.BARRACK_COMPONENT_NODE_PATH)
+	if not barrack_c:
+		hide_range_info()
+		return
 
-	global_position = target_entity.global_position
+	min_range_circle.show_circle(barrack_c.config.rally_min_range)
+	max_range_circle.show_circle(barrack_c.config.rally_max_range)
 
-	min_range_circle._show(barrack_c.config.rally_min_range)
-	max_range_circle._show(barrack_c.config.rally_max_range)
+	global_position = show_target.global_position

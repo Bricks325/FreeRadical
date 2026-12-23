@@ -127,7 +127,7 @@ func _on_remove(aura: Entity) -> bool:
 	if not aura.get_node_or_null(StringConstants.AURA_COMPONENT_NODE_PATH):
 		return true
 	
-	var source: Entity = EntityManager.get_entity_by_id(aura.source_id)
+	var source: Entity = aura.get_source()
 
 	if not source:
 		return true

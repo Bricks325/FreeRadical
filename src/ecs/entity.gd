@@ -244,3 +244,8 @@ func _build_config_template_node_recursive(node: Node, current_config_template_p
 
 		current_config_template_parent.add_child(config_template_node)
 		_build_config_template_node_recursive(child, config_template_node, template_dir)
+
+
+## 获取实体来源实体。这是 [method EntityManager.get_entity_by_id] 的便捷方法，自动传递 [Entity.source_id]。
+func get_source() -> Entity:
+	return EntityManager.get_entity_by_id(source_id)
