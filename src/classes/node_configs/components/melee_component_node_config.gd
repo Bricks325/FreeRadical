@@ -15,7 +15,7 @@ class_name MeleeComponentNodeConfig
 ## 近战位置偏移组。
 @export var block_position_offsets: FacingOffsetSet = null:
 	set(new_block_position_offsets):
-		SignalUtils.reconnect_resource_changed(block_position_offsets, new_block_position_offsets, emit_changed)
+		SignalUtils.reconnect_changed(block_position_offsets, new_block_position_offsets, emit_changed)
 		block_position_offsets = new_block_position_offsets
 		emit_changed()
 ## 拦截成本。
@@ -25,7 +25,7 @@ class_name MeleeComponentNodeConfig
 ## 搜索资源，用于搜索目标。
 @export var searcher: Searcher:
 	set(new_searcher):
-		SignalUtils.reconnect_resource_changed(searcher, new_searcher, emit_changed)
+		SignalUtils.reconnect_changed(searcher, new_searcher, emit_changed)
 		searcher = new_searcher
 		emit_changed()
 ## 最大可以拦截的目标数量。
@@ -35,5 +35,5 @@ class_name MeleeComponentNodeConfig
 func _init() -> void:
 	super()
 		
-	SignalUtils.try_connect_resource_changed(block_position_offsets, emit_changed)
-	SignalUtils.try_connect_resource_changed(searcher, emit_changed)
+	SignalUtils.try_connect_changed(block_position_offsets, emit_changed)
+	SignalUtils.try_connect_changed(searcher, emit_changed)

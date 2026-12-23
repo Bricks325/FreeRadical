@@ -9,13 +9,13 @@ class_name OffsetComponentNodeConfig
 ## 击中位置偏移组。
 @export var hit_offsets: FacingOffsetSet = null:
 	set(new_hit_offsets): 
-		SignalUtils.reconnect_resource_changed(hit_offsets, new_hit_offsets, emit_changed)
+		SignalUtils.reconnect_changed(hit_offsets, new_hit_offsets, emit_changed)
 		hit_offsets = new_hit_offsets
 		emit_changed()
 ## 光环位置偏移组。
 @export var aura_offsets: FacingOffsetSet = null:
 	set(new_aura_offsets): 
-		SignalUtils.reconnect_resource_changed(aura_offsets, new_aura_offsets, emit_changed)
+		SignalUtils.reconnect_changed(aura_offsets, new_aura_offsets, emit_changed)
 		aura_offsets = new_aura_offsets
 		emit_changed()
 
@@ -23,5 +23,5 @@ class_name OffsetComponentNodeConfig
 func _init() -> void:
 	super()
 		
-	SignalUtils.try_connect_resource_changed(hit_offsets, emit_changed)
-	SignalUtils.try_connect_resource_changed(aura_offsets, emit_changed)
+	SignalUtils.try_connect_changed(hit_offsets, emit_changed)
+	SignalUtils.try_connect_changed(aura_offsets, emit_changed)

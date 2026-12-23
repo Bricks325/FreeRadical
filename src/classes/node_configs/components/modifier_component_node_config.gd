@@ -45,7 +45,7 @@ class_name ModifierComponentNodeConfig
 ## 影响资源，用于对目标造成伤害或治愈目标。
 @export var influence: Influence = null:
 	set(new_influence):
-		SignalUtils.reconnect_resource_changed(influence, new_influence, emit_changed)
+		SignalUtils.reconnect_changed(influence, new_influence, emit_changed)
 		influence = new_influence
 		emit_changed()
 
@@ -53,7 +53,7 @@ class_name ModifierComponentNodeConfig
 func _init() -> void:
 	super()
 
-	SignalUtils.try_connect_resource_changed(influence, emit_changed)
+	SignalUtils.try_connect_changed(influence, emit_changed)
 
 
 func _validate_property(property: Dictionary) -> void:

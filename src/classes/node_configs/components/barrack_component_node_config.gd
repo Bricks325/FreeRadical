@@ -38,7 +38,7 @@ class_name BarrackComponentNodeConfig
 ## 士兵生成偏移组。
 @export var spawn_offsets: FacingOffsetSet = null:
 	set(new_spawn_offsets):
-		SignalUtils.reconnect_resource_changed(spawn_offsets, new_spawn_offsets, emit_changed)
+		SignalUtils.reconnect_changed(spawn_offsets, new_spawn_offsets, emit_changed)
 		spawn_offsets = new_spawn_offsets
 		emit_changed()
 ## 最大士兵数量。
@@ -53,4 +53,4 @@ class_name BarrackComponentNodeConfig
 func _init() -> void:
 	super()
 
-	SignalUtils.try_connect_resource_changed(spawn_offsets, emit_changed)
+	SignalUtils.try_connect_changed(spawn_offsets, emit_changed)

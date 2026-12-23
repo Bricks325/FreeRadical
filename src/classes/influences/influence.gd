@@ -38,7 +38,7 @@ enum GetValueMode {
 ## 搜索资源，用于搜索目标。
 @export var searcher: Searcher = null:
 	set(new_searcher): 
-		SignalUtils.reconnect_resource_changed(searcher, new_searcher, emit_changed)
+		SignalUtils.reconnect_changed(searcher, new_searcher, emit_changed)
 		searcher = new_searcher
 		emit_changed()
 
@@ -49,7 +49,7 @@ var value: float = Constants.UNSET
 func _init() -> void:
 	resource_local_to_scene = true
 	
-	SignalUtils.try_connect_resource_changed(searcher, emit_changed)
+	SignalUtils.try_connect_changed(searcher, emit_changed)
 
 
 @warning_ignore_start("unused_parameter")

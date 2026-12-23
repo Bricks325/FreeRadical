@@ -13,7 +13,7 @@ class_name BulletComponentNodeConfig
 ## 影响资源。
 @export var influence: Influence = null:
 	set(new_influence):
-		SignalUtils.reconnect_resource_changed(influence, new_influence, emit_changed)
+		SignalUtils.reconnect_changed(influence, new_influence, emit_changed)
 		influence = new_influence
 		emit_changed()
 
@@ -52,8 +52,8 @@ class_name BulletComponentNodeConfig
 func _init() -> void:
 	super()
 
-	SignalUtils.try_connect_resource_changed(flight_animation, emit_changed)
-	SignalUtils.try_connect_resource_changed(influence, emit_changed)
+	SignalUtils.try_connect_changed(flight_animation, emit_changed)
+	SignalUtils.try_connect_changed(influence, emit_changed)
 
 
 func _validate_property(property: Dictionary):

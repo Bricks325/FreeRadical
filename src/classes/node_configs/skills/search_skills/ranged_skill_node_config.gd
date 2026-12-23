@@ -17,7 +17,7 @@ class_name RangedSkillNodeConfig
 ## 子弹初始位置偏移组。
 @export var bullet_offsets: FacingOffsetSet = null:
 	set(new_bullet_offsets):
-		SignalUtils.reconnect_resource_changed(bullet_offsets, new_bullet_offsets, emit_changed)
+		SignalUtils.reconnect_changed(bullet_offsets, new_bullet_offsets, emit_changed)
 		bullet_offsets = new_bullet_offsets
 		emit_changed()
 ## 子弹发射的角度范围。
@@ -37,5 +37,5 @@ class_name RangedSkillNodeConfig
 func _init() -> void:
 	super()
 
-	SignalUtils.try_connect_resource_changed(searcher, emit_changed)
-	SignalUtils.try_connect_resource_changed(bullet_offsets, emit_changed)
+	SignalUtils.try_connect_changed(searcher, emit_changed)
+	SignalUtils.try_connect_changed(bullet_offsets, emit_changed)

@@ -66,6 +66,4 @@ metadata/_custom_type_script = "uid://wwnvcleqo7tf"
 offset_left = -44.0
 offset_top = -58.0
 offset_right = 46.0
-offset_bottom = -42.0
-texture_under = null
-texture_progress = null
+offset_bottom = -46.0

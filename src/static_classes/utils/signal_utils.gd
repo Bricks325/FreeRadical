@@ -6,7 +6,7 @@ class_name SignalUtils
 ## [SignalUtils] 用于存储与信号相关的工具函数。
 
 
-## 重新连接资源的 [signal Resource.changed] 信号，断开旧资源的信号连接，连接新资源的信号连接。
+## 重新连接对象的信号，断开旧对象的信号连接，连接新对象的信号连接。
 static func reconnect_signal(
 		old_object: Object, new_object: Object, signal_name: String, callable: Callable
 	) -> void:
@@ -21,7 +21,7 @@ static func reconnect_signal(
 			new_signal.connect(callable)
 
 
-## 尝试为多个属性的资源的 [signal Resource.changed] 信号连接相应的函数。
+## 尝试将信号连接到指定的函数。
 static func try_connect_signal(object: Object, signal_name: String, callable: Callable) -> void:
 	if not object:
 		return
@@ -33,13 +33,14 @@ static func try_connect_signal(object: Object, signal_name: String, callable: Ca
 	object_signal.connect(callable)
 
 
-## 重新连接资源的 [signal Resource.changed] 信号，断开旧资源的信号连接，连接新资源的信号连接。
-static func reconnect_resource_changed(
-		old_resource: Resource, new_resource: Resource, callable: Callable
+## 尝试将对象的 changed 信号连接到指定的函数。
+static func try_connect_changed(object: Object, callable: Callable) -> void:
+	try_connect_signal(object, "changed", callable)
+
+
+## 重新连接对象的 changed 信号，断开旧对象的信号连接，连接新对象的信号连接。
+static func reconnect_changed(
+		old_object: Object, new_object: Object, callable: Callable
 	) -> void:
-	reconnect_signal(old_resource, new_resource, "changed", callable)
+	reconnect_signal(old_object, new_object, "changed", callable)
 
-
-## 尝试为多个属性的资源的 [signal Resource.changed] 信号连接相应的函数。
-static func try_connect_resource_changed(resource: Resource, callable: Callable) -> void:
-	try_connect_signal(resource, "changed", callable)

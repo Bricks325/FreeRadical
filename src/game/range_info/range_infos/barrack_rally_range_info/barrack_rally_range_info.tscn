@@ -2,13 +2,68 @@
 
 [ext_resource type="PackedScene" uid="uid://frjkwtph1ejr" path="res://game/range_info/range_infos/range_info.tscn" id="1_vlkiy"]
 [ext_resource type="Script" uid="uid://cnvpbg4kplp4h" path="res://game/range_info/range_infos/barrack_rally_range_info/barrack_rally_range_info.gd" id="2_jdy6c"]
-[ext_resource type="Material" uid="uid://c8nhpif7ulwjq" path="res://game/range_info/range_infos/melee_skill_range_info/melee_skill_range_shader_material.tres" id="3_7m7v7"]
+[ext_resource type="Script" uid="uid://bcs3dg310bm0l" path="res://classes/textures/ring_data.gd" id="3_1ngnm"]
+[ext_resource type="Script" uid="uid://cwedawdg5qdnf" path="res://classes/textures/ring_texture.gd" id="4_w8nsi"]
+
+[sub_resource type="Gradient" id="Gradient_0cxmu"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(-0.7, 1)
+colors = PackedColorArray(0.07919998, 0.54633343, 0.88, 0.43137255, 0.07919998, 0.54633343, 0.88, 0)
+
+[sub_resource type="Resource" id="Resource_p4q14"]
+script = ExtResource("3_1ngnm")
+inner_radius = 100
+outer_radius = 120
+gradient_enabled = true
+gradient = SubResource("Gradient_0cxmu")
+metadata/_custom_type_script = "uid://bcs3dg310bm0l"
+
+[sub_resource type="Resource" id="Resource_b0d88"]
+script = ExtResource("3_1ngnm")
+inner_radius = 99
+outer_radius = 100
+color = Color(0.06666667, 0.47058824, 0.7607843, 1)
+metadata/_custom_type_script = "uid://bcs3dg310bm0l"
+
+[sub_resource type="ImageTexture" id="ImageTexture_c2cl7"]
+script = ExtResource("4_w8nsi")
+width = 240
+height = 240
+rings = Array[ExtResource("3_1ngnm")]([SubResource("Resource_p4q14"), SubResource("Resource_b0d88")])
+metadata/_custom_type_script = "uid://cwedawdg5qdnf"
+
+[sub_resource type="Gradient" id="Gradient_uk10p"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0, 1.7)
+colors = PackedColorArray(0.07919998, 0.54633343, 0.88, 0, 0.07919998, 0.54633343, 0.88, 0.43137255)
+
+[sub_resource type="Resource" id="Resource_30dsn"]
+script = ExtResource("3_1ngnm")
+inner_radius = 80
+outer_radius = 100
+gradient_enabled = true
+gradient = SubResource("Gradient_uk10p")
+metadata/_custom_type_script = "uid://bcs3dg310bm0l"
+
+[sub_resource type="Resource" id="Resource_kegp0"]
+script = ExtResource("3_1ngnm")
+inner_radius = 99
+outer_radius = 100
+color = Color(0.06839998, 0.4718334, 0.76, 1)
+metadata/_custom_type_script = "uid://bcs3dg310bm0l"
+
+[sub_resource type="ImageTexture" id="ImageTexture_27wi7"]
+script = ExtResource("4_w8nsi")
+width = 240
+height = 240
+rings = Array[ExtResource("3_1ngnm")]([SubResource("Resource_30dsn"), SubResource("Resource_kegp0")])
+metadata/_custom_type_script = "uid://cwedawdg5qdnf"
 
 [node name="BarrackRallyRangeInfo" unique_id=1039592159 instance=ExtResource("1_vlkiy")]
 script = ExtResource("2_jdy6c")
 
 [node name="MinRangeCircle" parent="." index="0" unique_id=998817870]
-material = ExtResource("3_7m7v7")
+texture = SubResource("ImageTexture_c2cl7")
 
 [node name="MaxRangeCircle" parent="." index="1" unique_id=41509049]
-material = ExtResource("3_7m7v7")
+texture = SubResource("ImageTexture_27wi7")

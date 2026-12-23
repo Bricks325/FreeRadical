@@ -1,175 +1,143 @@
 @tool
-extends ImageTexture
+extends ProceduralTexture
 class_name RingTexture
 ## 圆环纹理类。
 ##
-## [RingTexture] 用于程序化生成圆环纹理，支持边框与径向渐变。
+## [RingTexture] 用于程序化生成纹理，圆环默认共用纹理中心，可通过
+## [member RingData.offset] 单独移动某个圆环。圆环按 [member rings] 数组顺序
+## 从下到上叠加绘制，内径为 0 时相当于实心圆。
 
 
-## 纹理宽度。
+## 纹理宽度（像素）。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var width: int = 64:
 	set(new_width):
 		width = maxi(new_width, 1)
-		refresh()
-## 纹理高度。
+		request_refresh()
+## 纹理高度（像素）。
 @export_custom(PROPERTY_HINT_NONE, "suffix: px") var height: int = 64:
 	set(new_height):
 		height = maxi(new_height, 1)
-		refresh()
-
-@export_group("Border")
-@export_custom(PROPERTY_HINT_GROUP_ENABLE, "") var border_enabled: bool = false:
-	set(new_border_enabled):
-		border_enabled = new_border_enabled
-		refresh()
-## 边框颜色。
-@export var border_color := Color(0.271, 0.631, 0.043):
-	set(new_border_color):
-		border_color = new_border_color
-		refresh()
-## 边框外径（像素）。
-@export_custom(PROPERTY_HINT_NONE, "suffix: px") var border_outer_radius: float = 32.0:
-	set(new_border_outer_radius):
-		border_outer_radius = maxf(new_border_outer_radius, 0.0)
-		refresh()
-## 边框内径（像素）。
-@export_custom(PROPERTY_HINT_NONE, "suffix: px") var border_inner_radius: float = 31.0:
-	set(new_border_inner_radius):
-		border_inner_radius = maxf(new_border_inner_radius, 0.0)
-		refresh()
-## 是否启用抗锯齿。
-@export var antialiasing: bool = true:
-	set(new_antialiasing):
-		antialiasing = new_antialiasing
-		refresh()
-
-@export_group("Gradient")
-@export_custom(PROPERTY_HINT_GROUP_ENABLE, "") var gradient_enabled: bool = false:
-	set(new_gradient_enabled):
-		gradient_enabled = new_gradient_enabled
-		refresh()
-## 渐变颜色。
-@export var gradient_color := Color(0.427, 1.0, 0.071):
-	set(new_gradient_color):
-		gradient_color = new_gradient_color
-		refresh()
-## 渐变外径（像素）。
-@export_custom(PROPERTY_HINT_NONE, "suffix: px") var gradient_outer_radius: float = 35.0:
-	set(new_gradient_outer_radius):
-		gradient_outer_radius = maxf(new_gradient_outer_radius, 0.0)
-		refresh()
-## 渐变内径（像素）。
-@export_custom(PROPERTY_HINT_NONE, "suffix: px") var gradient_inner_radius: float = 23.0:
-	set(new_gradient_inner_radius):
-		gradient_inner_radius = maxf(new_gradient_inner_radius, 0.0)
-		refresh()
+		request_refresh()
+## 是否启用抗锯齿。关闭后圆环内外边缘为硬边。
+@export var antialiasing_enabled: bool = true:
+	set(new_antialiasing_enabled):
+		antialiasing_enabled = new_antialiasing_enabled
+		request_refresh()
+## 圆环数组。每个元素描述一个圆环，按顺序从下到上绘制。
+@export var rings: Array[RingData] = []:
+	set(new_rings):
+		for ring: RingData in rings:
+			if ring == null or not ring.changed.is_connected(request_refresh):
+				continue
+			ring.changed.disconnect(request_refresh)
+		rings = new_rings
+		for ring: RingData in rings:
+			if ring == null:
+				continue
+			ring.changed.connect(request_refresh)
+		request_refresh()
 
 
-func _init() -> void:
-	refresh()
-
-
-## 刷新圆环纹理。
-func refresh() -> void:
-	var ring_image := generate_ring_image()
-
-	if get_width() != ring_image.get_width() or get_height() != ring_image.get_height():
-		set_image(ring_image)
-		return
-
-	update(ring_image)
-
-
-# ## 生成圆环纹理。
-# func generate_ring_image() -> Image:
-# 	var ring_image := Image.create_empty(width, height, false, Image.FORMAT_RGBA8)
-
-# 	var center := Vector2(float(width) / 2.0, float(height) / 2.0)
-# 	var gradient_span: float = gradient_outer_radius - gradient_inner_radius
-# 	var inv_gradient_span: float = 1.0 / gradient_span
-
-# 	for y: int in height:
-# 		var offset_y: float = y + 0.5 - center.y
-
-# 		for x: int in width:
-# 			var offset_x: float = x + 0.5 - center.x
-# 			var dist: float = sqrt(offset_x * offset_x + offset_y * offset_y)
-
-# 			# var outer_coverage: float = 0.0
-# 			# var inner_coverage: float = 0.0
-# 			# if border_enabled:
-# 			# 	# 像素在半径方向上的过渡宽度，用于把有向距离转换成抗锯齿覆盖率。
-# 			# 	var edge_scale: float = dist / (absf(offset_x) + absf(offset_y))
-
-# 			# 	if border_outer_radius > 0.0:
-# 			# 		outer_coverage = clampf(0.5 + (border_outer_radius - dist) * edge_scale, 0.0, 1.0)
-
-# 			# 	if border_inner_radius > 0.0:
-# 			# 		inner_coverage = clampf(0.5 + (border_inner_radius - dist) * edge_scale, 0.0, 1.0)
-			
-# 			# var border_coverage := clampf(outer_coverage - inner_coverage, 0.0, 1.0)
-
-# 			# var gradient_t := 0.0
-# 			# if gradient_span > 0.0:
-# 			# 	gradient_t = clampf((dist - gradient_inner_radius) * inv_gradient_span, 0.0, 1.0)
-# 			# 	gradient_t = gradient_t * gradient_t * (3.0 - 2.0 * gradient_t)
-
-# 			# # 渐变受边框外径裁剪，边框叠加在渐变之上。
-# 			# var gradient_alpha := gradient_t * gradient_t * outer_coverage * gradient_color.a
-# 			# var border_alpha := border_coverage * border_color.a
-
-# 			# var alpha := border_alpha + gradient_alpha * (1.0 - border_alpha)
-# 			# if alpha <= 0.0:
-# 			# 	continue
-
-# 			# var gradient_weight := gradient_alpha * (1.0 - border_alpha)
-# 			# var color := Color(
-# 			# 		(border_color.r * border_alpha + gradient_color.r * gradient_weight) / alpha,
-# 			# 		(border_color.g * border_alpha + gradient_color.g * gradient_weight) / alpha,
-# 			# 		(border_color.b * border_alpha + gradient_color.b * gradient_weight) / alpha,
-# 			# 		alpha
-# 			# )
-# 			ring_image.set_pixel(x, y, color)
-
-# 	return ring_image
-
+func on_refresh() -> void:
+	apply_image(generate_ring_image())
 
 
 ## 生成圆环纹理。
 func generate_ring_image() -> Image:
 	var ring_image := Image.create_empty(width, height, false, Image.FORMAT_RGBA8)
+	var center := Vector2(width, height) * 0.5
 
-	var center := Vector2(float(width) / 2.0, float(height) / 2.0)
+	for ring: RingData in rings:
+		if ring == null:
+			continue
 
-	for y: int in height:
-		for x: int in width:
-			var dy: float = y - center.y + 0.5
-			var dx: float = x - center.x + 0.5
-			var dist: float = sqrt(dx * dx + dy * dy)
-
-			var in_border: bool = false
-			if border_enabled:
-				if dist <= border_outer_radius and dist >= border_inner_radius:
-					in_border = true
-
-			var alpha: float = 1.0 if in_border else 0.0
-			if gradient_enabled and not in_border:
-				alpha = gradient
-			var color := Color(0.0, 0.0, 0.0, 0.0)
-			if in_border:
-				color = Color(
-					border_color.r, 
-					border_color.g, 
-					border_color.b, 
-					alpha * border_color.a
-				)
-			elif gradient_enabled:
-				color = Color(
-					gradient_color.r, 
-					gradient_color.g, 
-					gradient_color.b, 
-					alpha * gradient_color.a
-				)
-			ring_image.set_pixel(x, y, color)
+		_draw_ring(ring_image, ring, center)
 
 	return ring_image
+
+
+func _draw_ring(ring_image: Image, ring: RingData, texture_center: Vector2) -> void:
+	var center := texture_center + ring.offset
+	var outer_radius := float(ring.outer_radius)
+	if outer_radius <= 0.0:
+		return
+
+	var inner_radius := float(ring.inner_radius)
+	if inner_radius >= outer_radius:
+		return
+	var has_hole := inner_radius > 0.0
+
+	var image_width := ring_image.get_width()
+	var image_height := ring_image.get_height()
+	var start_x := maxi(0, floori(center.x - outer_radius - 1.0))
+	var end_x := mini(image_width, ceili(center.x + outer_radius + 1.0))
+	var start_y := maxi(0, floori(center.y - outer_radius - 1.0))
+	var end_y := mini(image_height, ceili(center.y + outer_radius + 1.0))
+	if start_x >= end_x or start_y >= end_y:
+		return
+
+	for y: int in range(start_y, end_y):
+		var dy := float(y) + 0.5 - center.y
+		for x: int in range(start_x, end_x):
+			var dx := float(x) + 0.5 - center.x
+			var distance := sqrt(dx * dx + dy * dy)
+
+			var outer_alpha := _get_coverage(distance - outer_radius)
+			if outer_alpha <= 0.0:
+				continue
+
+			var inner_alpha := 0.0
+			if has_hole:
+				inner_alpha = _get_coverage(distance - inner_radius)
+			var coverage := outer_alpha - inner_alpha
+			if coverage <= 0.0:
+				continue
+
+			var ring_color := _get_ring_color(ring, dx, dy, distance, inner_radius, outer_radius)
+			var source_alpha := coverage * ring_color.a
+			if source_alpha <= 0.0:
+				continue
+
+			_blend_pixel(ring_image, x, y, ring_color, source_alpha)
+
+
+func _get_ring_color(ring: RingData, dx: float, dy: float, distance: float, inner_radius: float, outer_radius: float) -> Color:
+	if not ring.gradient_enabled or ring.gradient == null:
+		return ring.color
+
+	var t := 0.0
+	if ring.gradient_mode == RingData.GradientMode.ANGULAR:
+		# 以顶部为 0，顺时针增加到 1。
+		t = fposmod(atan2(dy, dx) + PI * 0.5, TAU) / TAU
+	else:
+		t = clampf((distance - inner_radius) / (outer_radius - inner_radius), 0.0, 1.0)
+	return ring.gradient.sample(t)
+
+
+func _get_coverage(distance: float) -> float:
+	if antialiasing_enabled:
+		return clampf(0.5 - distance, 0.0, 1.0)
+
+	return 1.0 if distance <= 0.0 else 0.0
+
+
+func _blend_pixel(ring_image: Image, x: int, y: int, source_color: Color, source_alpha: float) -> void:
+	var destination := ring_image.get_pixel(x, y)
+	var destination_alpha := destination.a
+
+	if destination_alpha <= 0.0:
+		ring_image.set_pixel(x, y, Color(source_color.r, source_color.g, source_color.b, source_alpha))
+		return
+
+	var out_alpha := source_alpha + destination_alpha * (1.0 - source_alpha)
+	var destination_weight := destination_alpha * (1.0 - source_alpha)
+	ring_image.set_pixel(
+			x,
+			y,
+			Color(
+					(source_color.r * source_alpha + destination.r * destination_weight) / out_alpha,
+					(source_color.g * source_alpha + destination.g * destination_weight) / out_alpha,
+					(source_color.b * source_alpha + destination.b * destination_weight) / out_alpha,
+					out_alpha
+			)
+	)

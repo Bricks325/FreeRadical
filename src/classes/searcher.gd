@@ -41,7 +41,7 @@ enum SearchFlag {
 ## 搜索中心偏移量。
 @export var center_offsets: FacingOffsetSet = null:
 	set(new_center_offsets):
-		SignalUtils.reconnect_resource_changed(center_offsets, new_center_offsets, emit_changed)
+		SignalUtils.reconnect_changed(center_offsets, new_center_offsets, emit_changed)
 		center_offsets = new_center_offsets
 		emit_changed()
 ## 搜索最小半径。
@@ -84,7 +84,7 @@ enum SearchFlag {
 
 func _init() -> void:
 	resource_local_to_scene = true
-	SignalUtils.try_connect_resource_changed(center_offsets, emit_changed)
+	SignalUtils.try_connect_changed(center_offsets, emit_changed)
 
 
 func _validate_property(property: Dictionary) -> void:

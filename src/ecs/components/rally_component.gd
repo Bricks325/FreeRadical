@@ -12,7 +12,7 @@ const navigation_agent_path: NodePath = ^"NavigationAgent2D"
 
 @export var config: RallyComponentNodeConfig:
 	set(new_config): 
-		SignalUtils.reconnect_resource_changed(config, new_config, _on_config_changed)
+		SignalUtils.reconnect_changed(config, new_config, _on_config_changed)
 		config = new_config
 		update_configuration_warnings()
 		queue_redraw()

@@ -2,7 +2,9 @@ extends TextureRect
 class_name RangeCircle
 
 
+## y 轴缩放。
 @export_custom(PROPERTY_HINT_NONE, "suffix: x") var y_scale: float = 0.7
+## 缩放补间时长。
 @export_custom(PROPERTY_HINT_NONE, "suffix: s") var scale_tween_duration: float = 0.15
 
 var scale_tween: Tween = null

@@ -2,13 +2,68 @@
 
 [ext_resource type="PackedScene" uid="uid://frjkwtph1ejr" path="res://game/range_info/range_infos/range_info.tscn" id="1_hycv0"]
 [ext_resource type="Script" uid="uid://b5fc6bcowb8xw" path="res://game/range_info/range_infos/melee_skill_range_info/melee_skill_range_info.gd" id="2_0qsgk"]
-[ext_resource type="Material" uid="uid://c8nhpif7ulwjq" path="res://game/range_info/range_infos/melee_skill_range_info/melee_skill_range_shader_material.tres" id="3_cbx3g"]
+[ext_resource type="Script" uid="uid://bcs3dg310bm0l" path="res://classes/textures/ring_data.gd" id="3_xdtkw"]
+[ext_resource type="Script" uid="uid://cwedawdg5qdnf" path="res://classes/textures/ring_texture.gd" id="4_k3obr"]
+
+[sub_resource type="Gradient" id="Gradient_xdtkw"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(-0.7, 1)
+colors = PackedColorArray(0.07919998, 0.54633343, 0.88, 0.43137255, 0.07919998, 0.54633343, 0.88, 0)
+
+[sub_resource type="Resource" id="Resource_cdw5l"]
+script = ExtResource("3_xdtkw")
+inner_radius = 100
+outer_radius = 120
+gradient_enabled = true
+gradient = SubResource("Gradient_xdtkw")
+metadata/_custom_type_script = "uid://bcs3dg310bm0l"
+
+[sub_resource type="Resource" id="Resource_x7j05"]
+script = ExtResource("3_xdtkw")
+inner_radius = 99
+outer_radius = 100
+color = Color(0.06666667, 0.47058824, 0.7607843, 1)
+metadata/_custom_type_script = "uid://bcs3dg310bm0l"
+
+[sub_resource type="ImageTexture" id="ImageTexture_dfnqd"]
+script = ExtResource("4_k3obr")
+width = 240
+height = 240
+rings = Array[ExtResource("3_xdtkw")]([SubResource("Resource_cdw5l"), SubResource("Resource_x7j05")])
+metadata/_custom_type_script = "uid://cwedawdg5qdnf"
+
+[sub_resource type="Gradient" id="Gradient_uq85t"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0, 1.7)
+colors = PackedColorArray(0.07919998, 0.54633343, 0.88, 0, 0.07919998, 0.54633343, 0.88, 0.43137255)
+
+[sub_resource type="Resource" id="Resource_67x5j"]
+script = ExtResource("3_xdtkw")
+inner_radius = 80
+outer_radius = 100
+gradient_enabled = true
+gradient = SubResource("Gradient_uq85t")
+metadata/_custom_type_script = "uid://bcs3dg310bm0l"
+
+[sub_resource type="Resource" id="Resource_tt3sa"]
+script = ExtResource("3_xdtkw")
+inner_radius = 99
+outer_radius = 100
+color = Color(0.06839998, 0.4718334, 0.76, 1)
+metadata/_custom_type_script = "uid://bcs3dg310bm0l"
+
+[sub_resource type="ImageTexture" id="ImageTexture_i5v1c"]
+script = ExtResource("4_k3obr")
+width = 240
+height = 240
+rings = Array[ExtResource("3_xdtkw")]([SubResource("Resource_67x5j"), SubResource("Resource_tt3sa")])
+metadata/_custom_type_script = "uid://cwedawdg5qdnf"
 
 [node name="MeleeSkillRangeInfo" unique_id=1039592159 instance=ExtResource("1_hycv0")]
 script = ExtResource("2_0qsgk")
 
 [node name="MinRangeCircle" parent="." index="0" unique_id=998817870]
-material = ExtResource("3_cbx3g")
+texture = SubResource("ImageTexture_dfnqd")
 
 [node name="MaxRangeCircle" parent="." index="1" unique_id=41509049]
-material = ExtResource("3_cbx3g")
+texture = SubResource("ImageTexture_i5v1c")

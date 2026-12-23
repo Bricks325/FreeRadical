@@ -7,7 +7,7 @@ class_name BaseView
 
 
 ## 是否有刷新视图请求。
-var _has_refresh_requested: bool = false
+var _has_refresh_request: bool = false
 
 
 ## 刷新视图时调用的回调方法。
@@ -22,13 +22,13 @@ func refresh(model: BaseModel) -> void:
 
 ## 请求刷新视图。
 func request_refresh(model: BaseModel) -> void:
-	if _has_refresh_requested:
+	if _has_refresh_request:
 		return
 
-	_has_refresh_requested = true
+	_has_refresh_request = true
 	call_deferred("_on_request_refresh", model)
 
 
 func _on_request_refresh(model: BaseModel) -> void:
-	_has_refresh_requested = false
+	_has_refresh_request = false
 	refresh(model)
